@@ -1,5 +1,7 @@
 # INDEX — Komentár k zákonu č. 300/2005 Z. z., Trestný zákon
 
+[Výber z judikatúry NS SR](judikatura/README.md)
+
 
 - [00-uvod.md](00-uvod.md) — Úvod, metóda, systematika zákona
 - [01-prva-hlava-posobnost-a-zaklady.md](01-prva-hlava-posobnost-a-zaklady.md) — Prvá časť — Všeobecná časť, Prvá hlava — Pôsobnosť zákona a základy trestnej zodpovednosti (§ 1 – § 30)

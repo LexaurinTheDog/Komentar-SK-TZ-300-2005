@@ -1,12 +1,14 @@
 # Komentár k zákonu č. 300/2005 Z. z., Trestný zákon
 
+[Výber z judikatúry NS SR](judikatura/README.md)
+
 > **Téma kapitoly:** Tento komentár vykladá **Trestný zákon Slovenskej republiky** — kódex hmotného trestného práva, ktorý s účinnosťou od 1. januára 2006 nahradil dovtedajší zákon č. 140/1961 Zb. Trestný zákon (recepovaný z bývalého Československa). Zákon má tri časti: **Všeobecnú časť** (§ 1 – § 143, päť hláv — pôsobnosť zákona a základy trestnej zodpovednosti, sankcie, zánik trestnosti a trestu, osobitné ustanovenia o stíhaní mladistvých, výklad pojmov), **Osobitnú časť** (§ 144 – § 435, desať hláv — jednotlivé skutkové podstaty trestných činov usporiadané podľa chráneného záujmu) a **Tretiu časť** (§ 436 – § 440, spoločné, prechodné a záverečné ustanovenia). Komentár sleduje toto vlastné členenie zákona.
 
 ## O tomto komentári
 
 Komentár vznikol **výhradne z miestne dostupných materiálov** — konsolidovaného znenia zákona stiahnutého zo štátneho portálu [Slov-Lex](https://www.slov-lex.sk/) (znenie účinné od **18. 8. 2026**, posledná novela 168/2026 Z. z.). Nevyužíva žiadnu živú právnu databázu (napr. ASPI, Beck-online, CODEXIS) a **nevymýšľa** konkrétne spisové značky judikatúry — tam, kde výklad odkazuje na súdnu prax, robí tak len všeobecne, pokiaľ citovanú vec nemožno overiť z miestneho zdroja.
 
-Táto prvá verzia komentára obsahuje **doslovné znenie každého ustanovenia** (citované ako blockquote priamo za nadpisom) a **vecný výklad** k nemu. Judikatúra, kazuistika (modelové situácie, protiargumenty, praktické závery) a systematické spracovanie zásad trestného práva budú doplnené v samostatných nasledujúcich fázach.
+Táto prvá verzia komentára obsahuje **doslovné znenie každého ustanovenia** (citované ako blockquote priamo za nadpisom) a **vecný výklad** k nemu.
 
 ## Základné údaje o predpise
 
