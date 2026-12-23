@@ -42,6 +42,11 @@
 >
 > *(14) Trestný čin je spáchaný v súvislosti s účasťou na verejnom podujatí, ak sa ho dopustí účastník verejného podujatia v čase a mieste konania verejného podujatia alebo v jeho okolí alebo na inom mieste počas premiestňovania sa na miesto konania verejného podujatia alebo z miesta konania verejného podujatia, vrátane dopravných prostriedkov alebo prevádzok služieb. Za verejné podujatie sa považuje verejné zhromaždenie, kultúrne, športové a iné podujatie prístupné verejnosti.*
 
+**Judikatúra (z miestnych zdrojov) — § 122**
+
+- <a name="jud-sk-136435"></a>*NS SR* [7Sžo/77/2016](https://www.nsud.sk/data/att/95b/644496.e4fbd4.pdf#page=10) — 2018-06-28, PDF, s. 10 · [karta rozhodnutia](judikatura/NS-SR-7Sžo-77-2016.md) · Historická citácia, [znenie ku dňu rozhodnutia](https://static.slov-lex.sk/static/SK/ZZ/2005/300/20180101.html#paragraf-122) sa líši od znenia v komentári.
+  > „Pri pokračovacom správnom delikte pri nedostatku špeciálnej úpravy je potrebné použiť „analogiae legis“ § 122 ods. 10 Trestného zákona.“
+
 **Výklad:**
 
 Toto najobsiahlejšie ustanovenie hlavy definuje kvalifikačné okolnosti spôsobu spáchania, ktoré sa ako znaky opakovane vracajú v desiatkach skutkových podstát osobitnej časti. Odsek 1 rozširuje pojem konania aj na opomenutie, ak mal páchateľ povinnosť konať (nepravé omisívne delikty). Odsek 2 definuje verejné spáchanie (médiá, počítačová sieť alebo prítomnosť viac ako dvoch osôb súčasne) — táto okolnosť je typickým znakom trestných činov proti cti, extrémizmu a šírenia poplašnej správy. Odsek 3 definuje spáchanie so zbraňou vrátane širokého pojmu zbrane („každá vec, ktorou možno urobiť útok proti telu dôraznejším") a dôležitého rozšírenia na napodobeninu zbrane používanú s úmyslom vydávať ju za pravú — postačuje teda aj hrozba atrapou.
