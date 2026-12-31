@@ -26,12 +26,13 @@ Základná skutková podstata chráni pokojné spolunažívanie obyvateľstva pr
 
 Kvalifikovaná skutková podstata v odseku 2 sprísňuje trest, ak páchateľ konal z osobitného motívu (typicky diskriminačný motív namierený proti skupine pre jej charakteristiku), závažnejším spôsobom konania alebo verejne — verejnosť činu tu zvyšuje jeho spoločenskú nebezpečnosť, keďže vyhrážka či násilie pôsobia na širší okruh adresátov a prehlbujú pocit ohrozenia v spoločnosti.
 
-**Citácia z odôvodnenia NS SR (dolovaná, nekurátorská):**
+**Vyhrážka skupine v bistre.** Súd po vrátení veci rozlíšil obsah výrokov. Hrozbu usmrtením adresovanú moslimom posúdil podľa ods. 1 a ods. 2 písm. a), c). Osobitný motív spojil s nenávisťou pre náboženské vyznanie, verejnosť s prítomnosťou ďalších osôb. Neskoršie bodnutie pred bistrom posúdil ako samostatný skutok.
 
-- *NS SR* ECLI ECLI:SK:NSSR:2020:4417010582.1, 2020-01-22
-  > „uznaný v bodoch 1/ až 3/ výrokovej časti rozsudku súdu prvého stupňa za vinného zo spáchania pokračovacieho zločinu vydierania podľa § 189 ods. 1, ods. 2 písm. a) Trestného zákona s poukazom na § 138 písm. a) Trestného zákona a v bode 4/ označeného rozsudku zo spáchania prečinu násilia proti skupine obyvateľov podľa § 359 ods. 1, ods. 2 písm. b) Trestného zákona s poukazom na § 138 písm. a) Trestného zákona na tom skutkovom základe, že: 1/ dňa 13. mája 2017 v čase o 07.50 hod."
-- *NS SR* ECLI ECLI:SK:NSSR:2020:9519100167.1, 2020-04-07
-  > „za vinného V bode I/ z prečinu násilia proti skupine obyvateľov podľa § 359 ods. 1, ods. 2 písm. a), písm. c) Trestného zákona s poukazom na § 140 písm. e) Trestného zákona a z prečinu hanobenia národa, rasy a presvedčenia podľa § 423 ods. 1 písm. b) Trestného zákona, V bode II/ zo zločinu ublíženia na zdraví v štádiu pokusu podľa § 14 ods. 1 Trestného zákona k § 155 ods. 1 Trestného zákona na tom skutkovom základe, že V bode I/ dňa 1. decembra 2018, potom ako vošiel na adrese P."
+*Špecializovaný trestný súd, rozsudok zo dňa 17. 7. 2020, [5T/7/2019](https://obcan.justice.sk/content/public/item/74b85c58-fd76-463b-8265-10263375a574), ECLI:SK:SSPK:2020:9519100167.3.*
+
+**Vyhrážky skupine po predchádzajúcom vydieraní.** V bode 4 opisu skutku obvinený obrátil plynovú zbraň proti ľuďom, ktorí vystúpili z vozidiel, a vyhrážal sa im zabitím. Tento útok súdy posúdili samostatne podľa odseku 1 a odseku 2 písm. b) v spojení s § 138 písm. a). Predchádzajúce vymáhanie peňazí pod hrozbou smerovalo proti iným adresátom. Uznesenie dokladá rozlíšenie útokov v danom prípade. Dovolací súd neurčoval všeobecnú početnú hranicu skupiny.
+
+*NS SR, uznesenie zo dňa 22. 1. 2020, [3Tdo/52/2019](https://www.nsud.sk/ws/opendata.php?getDecision&id=127743), ECLI:SK:NSSR:2020:4417010582.1.*
 
 ### § 360 — Nebezpečné vyhrážanie
 
@@ -59,16 +60,53 @@ Ide o individuálny náprotivok § 359 — chráni konkrétneho jednotlivca pred
 
 Kvalifikované okolnosti odseku 2 zahŕňajú okrem závažnejšieho spôsobu konania, spáchania na chránenej osobe, osobitného motívu a verejnosti aj špecifický účel — zmariť alebo sťažiť uplatnenie základných práv a slobôd poškodeného (písm. c). Táto skutková podstata môže úzko súvisieť s nasledujúcim § 360a, keď sa opakované vyhrážky stanú súčasťou dlhodobého prenasledovania.
 
-**Citácia z odôvodnenia NS SR (dolovaná, nekurátorská):**
+**Spôsobilosť vyhrážky vyvolať obavu.** V skutkovej vete sa už uvádzalo, že vyhrážka zabitím počas telefonátu vzbudila u poškodenej dôvodnú obavu. Dovolací súd bol týmto zistením viazaný. Nad rámec toho vysvetlil, že rozhoduje objektívna spôsobilosť vyhrážky vzhľadom na spôsob jej prednesu a okolnosti vyvolať dôvodnú obavu. Skutočný vznik takej obavy u adresáta sa nevyžaduje.
 
-- *NS SR* ECLI ECLI:SK:NSSR:2020:4116010233.1, 2020-12-09
-  > „Len pre úplnosť preto najvyšší súd podotýka, že pre naplnenie skutkovej podstaty trestného činu nebezpečného vyhrážania podľa § 360 ods. 1 Trestného zákona musí byť vyhrážka v ktorejkoľvek z tam uvedených variant (v praxi môže nastať aj kumulácia viacerých foriem vyhrážok) prednesená takým spôsobom, resp. za takých okolností, aby bola objektívne spôsobilá vzbudiť dôvodnú obavu z jej uskutočnenia, nie je však nutné, aby dôvodná obava bola v tom, komu a vyhrážalo, aj skutočne vzbudená."
-- *NS SR* ECLI ECLI:SK:NSSR:2018:4415010550.1, 2018-08-01
-  > „V týchto súvislostiach dovolací súd uzatvára, že skutkové okolnosti obsiahnuté v opise skutku rozsudku súdu prvého stupňa, poskytujú spoľahlivý podklad pre naplnenie všetkých zákonných znakov skutkovej podstaty prečinu nebezpečného vyhrážania podľa § 360 ods. 1 Trestného zákona v súbehu s prečinom výtržníctva podľa § 364 ods. 1 písm. a) Trestného zákona."
-- *NS SR* ECLI ECLI:SK:NSSR:2021:5717011098.1, 2021-07-12
-  > „Skutok mal byť kvalifikovaný miernejšie - ako prečin nebezpečného vyhrážania podľa § 360 Trestného zákona."
-- *NS SR* ECLI ECLI:SK:NSSR:2021:5819010361.1, 2021-06-22
-  > „pre prečin nebezpečného vyhrážania podľa § 360 ods. 1, ods. 2 písm. b) Trestného zákona, na neverejnom zasadnutí konanom 22. júna 2021 v Bratislave, o dovolaní obvineného P."
+*NS SR, uznesenie zo dňa 9. 12. 2020, [1Tdo/8/2020](https://www.nsud.sk/ws/opendata.php?getDecision&id=123200), ECLI:SK:NSSR:2020:4116010233.1.*
+
+**Alternatíva navrhnutá obhajobou.** Obvinený navrhoval posúdiť druhý skutok nanajvýš ako nebezpečné vyhrážanie v súbehu s porušovaním domovej slobody. Skutková veta však spájala hrozbu zabitím s požiadavkou, aby sa k nemu poškodená vrátila. Najvyšší súd vychádzal z tohto zistenia a ponechal kvalifikáciu vydierania. Všeobecné kritériá rozlíšenia oboch trestných činov osobitne nerozviedol.
+
+*NS SR, uznesenie zo dňa 7. 8. 2019, [6Tdo/60/2018](https://www.nsud.sk/ws/opendata.php?getDecision&id=129893), ECLI:SK:NSSR:2019:2218010216.1.*
+
+**Totožnosť skutku pri rozdielnom právnom označení.** Žalobca tvrdil, že obvinenie z nebezpečného vyhrážania sa týkalo iného skutku. Najvyšší súd v bode 27 zistil, že trestné stíhanie zahŕňalo aj udalosť z 19. novembra 2008, ktorú riešili priestupkové orgány. Pri preskúmaní správneho rozhodnutia vychádzal z totožnosti osoby a skutku. O trestnej vine žalobcu nerozhodoval.
+
+*NS SR, rozsudok zo dňa 28. 3. 2018, [5Sžo/1/2018](https://www.nsud.sk/ws/opendata.php?getDecision&id=138716), ECLI:SK:NSSR:2018:9013010007.1.*
+
+**Vyhrážky pri fyzickom útoku.** Podľa zistení okresného súdu obvinený zablokoval poškodenej výjazd, udrel ju do tváre a vyhrážal sa zabitím jej aj jej matky. U oboch vzbudil obavu, že vyhrážky uskutoční. Najvyšší súd považoval opis skutku za dostatočný pre záver o nebezpečnom vyhrážaní v súbehu s výtržníctvom. Vierohodnosť výpovede poškodenej v dovolacom konaní nanovo neposudzoval.
+
+*NS SR, uznesenie zo dňa 1. 8. 2018, [3Tdo/13/2018](https://www.nsud.sk/ws/opendata.php?getDecision&id=136080), ECLI:SK:NSSR:2018:4415010550.1.*
+
+**Vyhrážky v partnerskom konflikte.** Pri hodnotení prvého skutku krajský súd poukázal na striedanie slovných a fyzických útokov a na pokračovanie útoku aj po príchode ďalších osôb. Súvislosť s postavením blízkej osoby videl v tom, že útok motivovala žiarlivosť vyplývajúca z partnerského vzťahu.
+
+*Krajský súd v Prešove, rozsudok zo dňa 24. 6. 2021, [8To/3/2021](https://obcan.justice.sk/content/public/item/4ee6fad3-cd49-4ff9-90f2-84537e0de73f), ECLI:SK:KSPO:2021:8717010305.5.*
+
+**Vyhrážanie so zbraňou pri použití bežných predmetov.** Dovolateľ spochybňoval použitie noža. Najvyšší súd vychádzal zo zistenej skutkovej vety a navyše poukázal na nesporné hádzanie sklenenej misy a pohárov po poškodenom. Už tieto predmety mohli pri danom použití urobiť útok dôraznejším a naplniť znak použitia zbrane.
+
+*NS SR, rozsudok zo dňa 22. 4. 2020, [4Tdo/76/2019](https://www.nsud.sk/ws/opendata.php?getDecision&id=126774), ECLI:SK:NSSR:2020:2114012497.1.*
+
+**Preukázanie použitia noža.** V novom odvolacom konaní súd hodnotil výpoveď poškodeného spolu so zaistením noža pri obhliadke a s tým, že poškodený nôž na pojednávaní opísal a opoznal. Za týchto okolností nepovažoval skúmanie odtlačkov prstov na noži za potrebné. Zohľadnil aj ďalšie predmety použité pri útoku.
+
+*Krajský súd v Trnave, rozsudok zo dňa 9. 6. 2020, [3To/61/2020](https://obcan.justice.sk/content/public/item/d8572e65-4956-4494-8a1b-c7b76afbfe4c), ECLI:SK:KSTT:2020:2114012497.4.*
+
+**Vyhrážka smrťou a dôvodná obava.** Okresný súd vyhodnotil spôsob vyhrážania v súvislosti s násilím a obavou poškodenej o život. Použitie zbrane a postavenie blízkej osoby už zohľadnil pri znásilnení. Nebezpečné vyhrážanie podľa odseku 1 je podľa reprodukcie najvyššieho súdu súčasťou aj nového odvolacieho výroku.
+
+*Okresný súd Nitra, rozsudok zo dňa 5. 6. 2019, [33Tk/1/2019](https://obcan.justice.sk/content/public/item/22d57fcf-5709-404c-91b4-7f679751e826), ECLI:SK:OSNR:2019:4119010116.6.*
+
+**Význam fyzického útoku pre dôvodnosť obavy.** Hrozbu usmrtením súd posudzoval v spojení s prenasledovaním poškodenej, jej zrazením do kríkov a skúsenosťou z predchádzajúceho spolužitia. U bývalej manželky zistil aj skutočnú obavu o život. Výrok uvádza ods. 2 písm. b) v spojení s § 139 ods. 1 písm. c). Odôvodnenie spomína navyše písm. a) a hranicu jedného roka. Sadzba podľa ods. 2 k 9. júnu 2013 bola šesť mesiacov až tri roky.
+
+*Okresný súd Nitra, rozsudok zo dňa 21. 6. 2017, [21T/97/2014](https://obcan.justice.sk/content/public/item/fc2b50e4-b148-4473-8241-8b6c2ca9d252), ECLI:SK:OSNR:2017:4114011078.14.*
+
+**Obsah vyhrážky a dôvodnosť obavy.** Súd považoval za preukázané, že sa obžalovaný pri susedskom konflikte zahnal násadou hrablí smerom k hlave poškodenej a slovne sa jej vyhrážal. Pripustil, že sa mohla zľaknúť. V konkrétnom prejave však nezistil hrozbu smrti, ťažkej ujmy na zdraví ani inej ťažkej ujmy. Vysvetlil tiež, že skutočný vznik obavy sa nevyžaduje, no možnosť jej vzniku musí byť vzhľadom na všetky okolnosti reálna.
+
+*Okresný súd Košice okolie, uznesenie zo dňa 6. 3. 2017, [3T/169/2015](https://obcan.justice.sk/content/public/item/8ead1197-8b48-4c1f-9a8d-2266e007d782), ECLI:SK:OSKE3:2017:7515010763.6.*
+
+**Hranice hodnotenia susedského konfliktu.** Prokurátor poukazoval na strach poškodenej aj na stupňovanie konfliktov. Krajský súd vychádzal z obsahu konkrétneho skutku v obžalobe. Odmietol pričítať obžalovanému na ťarchu množstvo trestných oznámení, ktorými napádal postup orgánov činných v trestnom konaní. V opísanom konaní nezistil znaky žalovaného prečinu a ponechal v platnosti postúpenie veci.
+
+*Krajský súd Košice, uznesenie zo dňa 22. 2. 2018, [6To/68/2017](https://obcan.justice.sk/content/public/item/95b68ece-f7e6-4981-a3a1-d3f245526972), ECLI:SK:KSKE:2018:7515010763.2.*
+
+**Formálne znaky a závažnosť vyhrážok.** Najvyšší súd vychádzal z naplnenia formálnych znakov podľa § 360 ods. 1 a ods. 2 písm. b). Pravdepodobnosť, že samotné vyhrážky obvinenej vyvolajú dôvodnú obavu, hodnotil aj pri posudzovaní následku podľa § 10 ods. 2. Rozlíšil pritom vlastné vyhrážky obvinenej a neskorší nesúvisiaci telefonát tretej osoby. Záver o nepatrnej závažnosti viazal na súhrn okolností konkrétneho prípadu.
+
+*NS SR, uznesenie zo dňa 27. 3. 2019, [2Tdo/78/2018](https://www.nsud.sk/ws/opendata.php?getDecision&id=84431), ECLI:SK:NSSR:2019:4617010189.1.*
 
 ### § 360a — Nebezpečné prenasledovanie
 
@@ -106,16 +144,21 @@ Skutková podstata postihuje jav známy ako "stalking" — dlhodobé, opakované
 
 Znak "podstatným spôsobom zhoršiť kvalitu jeho života" je alternatívny k obave o život a zdravie — postačuje teda, že prenasledovanie výrazne narušilo bežné fungovanie obete (napr. zmenu zamestnania, bydliska, spôsobu dochádzania), aj keby priama obava o život či zdravie nebola preukázaná. Kvalifikované okolnosti v odseku 2 zodpovedajú okruhu okolností známemu z § 360.
 
-**Citácia z odôvodnenia NS SR (dolovaná, nekurátorská):**
+**Sledovanie a vyhrážky po skončení spolužitia.** Od júla do 11. septembra 2017 obvinený takmer denne sledoval bývalú družku pred domom, niekedy tam zostal celú noc. Vyhrážal sa jej, kontaktoval ju telefonicky aj cez sociálnu sieť a zapájal do kontaktovania i jej okolie. U poškodenej vzbudil dôvodnú obavu o seba aj o rodinu. Najvyšší súd pri takto zistenom skutku akceptoval kvalifikáciu podľa odseku 1 písm. a) až c) a odseku 2 písm. a). Námietku chýbajúceho súhlasu so stíhaním posúdil osobitne podľa obsahu vyjadrení poškodenej.
 
-- *NS SR* ECLI ECLI:SK:NSSR:2019:2218010216.1, 2019-08-07
-  > „v danej trestnej veci poškodená nedala súhlas na trestné stíhanie pre trestný čin nebezpečného prenasledovania podľa § 360a Trestného zákona proti obvinenému, hoci jej súhlas sa v zmysle cit. ustanovenia vyžaduje, Najvyšší súd Slovenskej republiky v prvom rade uvádza, že sa jedná o dispozičné právo poškodenej, ktoré sa vzťahuje na celé trestné stíhanie vrátane odvolacieho konania."
-- *NS SR* sp. zn. 6Tdo/60/2018, 2019-08-07
-  > „v danej trestnej veci poškodená nedala súhlas na trestné stíhanie pre trestný čin nebezpečného prenasledovania podľa § 360a Trestného zákona proti obvinenému, hoci jej súhlas sa v zmysle cit. ustanovenia vyžaduje, Najvyšší súd Slovenskej republiky v prvom rade uvádza, že sa jedná o dispozičné právo poškodenej, ktoré sa vzťahuje na celé trestné stíhanie vrátane odvolacieho konania."
-- *NS SR* ECLI ECLI:SK:NSSR:2021:4418010898.1, 2021-03-10
-  > „Vyslovil názor, že vzhľadom na vykonané dôkazy a z toho odvodený skutkový stav, mali OČTK a následne aj konajúci súd jeho konanie posúdiť ako nebezpečné vyhrážanie podľa § 360 Trestného zákona a v zmysle § 360a Trestného zákona ako nebezpečné prenasledovanie."
-- *NS SR* ECLI ECLI:SK:NSSR:2020:2317010125.1, 2020-08-04
-  > „pre prečin nebezpečného prenasledovania podľa § 360a ods. 1 písm. b), písm. c) Trestného zákona, na neverejnom zasadnutí konanom dňa 4. augusta 2020 v Bratislave, o dovolaní obvineného Ľ."
+*NS SR, uznesenie zo dňa 7. 8. 2019, [6Tdo/60/2018](https://www.nsud.sk/ws/opendata.php?getDecision&id=129893), ECLI:SK:NSSR:2019:2218010216.1.*
+
+**Osobný aj elektronický kontakt v skoršej veci.** V rozsudku schvaľujúcom dohodu súd zachytil opakované čakanie na ceste zo stanice aj pred domom, telefonáty, SMS a e-maily napriek odmietaniu kontaktu. Vo výroku ich spojil s narušením pracovných a rodinných vzťahov a stupňujúcim sa strachom. Použil ods. 1 písm. b) a c). Ide o skutok odlišný od neskoršieho konania riešeného pod sp. zn. 2T/26/2017.
+
+*Okresný súd Galanta, rozsudok zo dňa 27. 9. 2016, [2T/96/2016](https://obcan.justice.sk/content/public/item/9da9468a-9adc-4f90-abb1-907356252307), ECLI:SK:OSGA:2016:2316010379.1.*
+
+**Dlhodobosť po vypustení e-mailov.** Krajský súd nahradil zrušený rozsudok vlastným výrokom. Za rozhodujúce považoval opakované telefonáty aj cez nadriadenú, sledovanie cestou do práce a hrozbu pri zmienke o polícii. Poškodená musela meniť spôsob dochádzania. Pri sérii útokov súd pripustil aj tri útoky počas troch dní, zároveň rozlíšil jeden dlhodobý útok. V prejednávanej veci posudzoval obdobie od 27. septembra do 11. novembra 2016.
+
+*Krajský súd v Trnave, rozsudok zo dňa 20. 12. 2018, [5To/75/2018](https://obcan.justice.sk/content/public/item/c1e2ca46-0e4a-4ba1-94c8-9409e68e88f2), ECLI:SK:KSTT:2018:2317010125.2.*
+
+**Obava v čase konania a neskorší výsluch.** Podľa okresného súdu vyjadrenie poškodenej na pojednávaní, že sa už nebojí, bolo pochopiteľné vzhľadom na časový odstup. Spôsobilosť vyvolať obavu posudzoval podľa opakovaného kontaktovania napriek nesúhlasu, vyhrážok a zapájania ďalších osôb.
+
+*Okresný súd Dunajská Streda, rozsudok zo dňa 14. 3. 2018, [18T/2/2018](https://obcan.justice.sk/content/public/item/4c778627-188b-4967-a78a-88490faa601d), ECLI:SK:OSDS:2018:2218010216.1.*
 
 ### § 360b — Nebezpečné elektronické obťažovanie
 
@@ -173,14 +216,17 @@ Odsek 1 postihuje samotné rozširovanie nepravdivej poplašnej správy (alebo o
 
 Odsek 2 obsahuje samostatnú, prísnejšie trestanú skutkovú podstatu — vedomé oznámenie takej nepravdivej správy priamo orgánu alebo subjektu, ktorý je spôsobilý na jej základe prijať opatrenie (Policajný zbor, iný štátny orgán, právnická osoba alebo hromadný informačný prostriedok). Vyššia trestná sadzba odzrkadľuje väčšiu spoločenskú škodlivosť takého konania — vyvoláva totiž reálne úradné či prevádzkové zásahy (evakuácie, mimoriadne opatrenia), ktoré samy osebe spôsobujú škody a narúšajú fungovanie inštitúcií. Odsek 3 ďalej sprísňuje postih pri recidíve alebo pri spôsobení vážnej poruchy v hospodárskej či štátnej činnosti alebo iného obzvlášť závažného následku.
 
-**Citácia z odôvodnenia NS SR (dolovaná, nekurátorská):**
+**Od telefonátu po prerušenie práce úradov.** Pri vedome nepravdivom oznámení o bombe na súde cez linku 112 okresný súd rozlíšil nebezpečenstvo vážneho znepokojenia ľudí v dotknutých budovách a skutočný zásah do činnosti štátnych orgánov. Evakuácia narušila aj prácu polície a prokuratúry. Nízka vyčíslená škoda preto neodôvodnila vypustenie kvalifikácie podľa ods. 3 písm. b).
 
-- *NS SR* ECLI ECLI:SK:NSSR:2019:3517010408.1, 2019-12-18
-  > „Pri námietke obvineného, že nenaplnil skutkovú podstatu zločinu šírenia poplašnej správy podľa § 361 ods. 1, ods. 2, ods. 3 písm. b) Trestného zákona, dovolací súd poukazuje na už zmienené uznesenie najvyššieho súdu, sp. zn. 3Tdo/61/2018 z 21. novembra 2018, kde sa najvyšší súd zaoberal touto námietkou obvineného, pričom dovolací súd poukazuje na argumentáciu skôr vo veci rozhodujúceho najvyššieho súdu (3Tdo/61/2018)."
-- *NS SR* ECLI ECLI:SK:NSSR:2018:3517010408.1, 2018-11-21
-  > „Z vyššie uvedeného vyplýva, že skutková veta tak, ako bola ustálená, obsahuje všetky zákonné znaky trestného činu šírenia poplašnej správy podľa § 361 ods. 1, ods. 2, ods. 3 písm. b/ Trestného zákona, z ktorého bol obvinený právoplatne uznaný za vinného a jeho konanie bolo správne v súlade s príslušnými ustanoveniami hmotného práva aj následne právne posúdené."
-- *NS SR* ECLI ECLI:SK:NSSR:2018:7515010763.1, 2018-12-05
-  > „Odôvodnenie Na Okresný súd Košice - okolie (ďalej aj len ,,súd prvého stupňa“) bola podaná obžaloba prokurátorky Okresnej prokuratúry Košice - okolie z 03. decembra 2015, sp. zn. 2Pv 747/15/8806 pre skutok kvalifikovaný ako prečin nebezpečného vyhrážania podľa § 361 ods. 1, ods. 2 písm. a) Trestného zákona, ktorého sa obžalovaný mal dopustiť na skutkovom základe, že - v okrese Košice - okolie v záhradkárskej lokalite pri obci S. X."
+*Okresný súd Nové Mesto nad Váhom, rozsudok zo dňa 30. 1. 2018, [1T/175/2017](https://obcan.justice.sk/content/public/item/d68a08bc-cf9b-4c4a-80ca-59e2cfcaf0b6), ECLI:SK:OSNM:2018:3517010408.7.*
+
+**Opatrenia vyvolané správou a vážna porucha činnosti.** Oznámenie nepravdivej správy orgánu verejnej moci môže vyvolať opatrenia, ktoré vytvoria nebezpečenstvo vážneho znepokojenia viacerých ľudí. Pri ods. 3 písm. b) skúmal najvyšší súd aj závažnosť skutočného narušenia obvyklej prevádzky. Pri obzvlášť dôležitej činnosti môže postačovať aj kratšie prerušenie. V tejto veci evakuácia zasiahla chod viacerých štátnych orgánov.
+
+*NS SR, uznesenie zo dňa 21. 11. 2018, [3Tdo/61/2018](https://www.nsud.sk/ws/opendata.php?getDecision&id=133768), ECLI:SK:NSSR:2018:3517010408.1.*
+
+**Výška škody a čas oznámenia.** Pri druhom dovolaní v tej istej veci najvyšší súd nadviazal na dôvody uznesenia z 21. novembra 2018. Popoludňajší telefonát zastihol políciu, súd a prokuratúru ešte počas prevádzky. Pre posúdenie vážnej poruchy podľa ods. 3 písm. b) preto zavážilo, akú činnosť museli prerušiť. Výška uplatnenej škody nebola znakom tejto kvalifikácie.
+
+*NS SR, uznesenie zo dňa 18. 12. 2019, [3Tdo/45/2019](https://www.nsud.sk/ws/opendata.php?getDecision&id=128052), ECLI:SK:NSSR:2019:3517010408.1.*
 
 ### § 362 — Šírenie poplašnej správy (za krízovej situácie štátu)
 
@@ -191,11 +237,6 @@ Odsek 2 obsahuje samostatnú, prísnejšie trestanú skutkovú podstatu — vedo
 **Výklad:**
 
 Ide o osobitnú (a prísnejšiu, minimálna sadzba šesť mesiacov) skutkovú podstatu šírenia poplašnej správy viazanú na krízovú situáciu štátu — teda mimoriadny stav zvýšeného ohrozenia, v ktorom je spoločnosť citlivejšia na dezinformácie a v ktorom šírenie poplašných správ môže mať výrazne závažnejšie dôsledky pre obranyschopnosť, verejný poriadok či morálku obyvateľstva. Na rozdiel od § 361 ods. 1, ktorý vyžaduje úmysel, tu postačuje aj nedbanlivostné zavinenie ("čo aj z nedbanlivosti") a chránenými záujmami sú okrem vážneho znepokojenia aj malomyseľnosť a porazenecká nálada obyvateľstva — pojmy typické pre trestné právo aplikovateľné v čase krízy, keď je osobitne dôležité udržať odolnosť a súdržnosť spoločnosti.
-
-**Citácia z odôvodnenia NS SR (dolovaná, nekurátorská):**
-
-- *NS SR* sp. zn. 6 Tost 17/2015, 2015-06-30
-  > „Novelou Trestného zákona došlo k zmene ust. § 362 ods. 1 Tr. por. v tom, že odsúdený v konaní podľa tohto dielu má právo podať návrh na opätovné prejednanie svojej veci súdom v jeho prítomnosti pre nesplnenie podmienok podľa § 358 ods. 1 do uplynutia šiestich mesiacov odo dňa, keď sa dozvedel o trestnom stíhaní alebo odsúdení, najneskôr však v príslušnej premlčacej dobe ustanovenej v Trestnom zákone."
 
 ### § 363 — Opilstvo
 
@@ -213,16 +254,21 @@ Skutková podstata rieši problém tzv. "actio libera in causa" — situáciu, k
 
 Odsek 2 vylučuje aplikáciu tak § 363 ods. 1, ako aj beztrestnosti podľa § 23 (nepríčetnosť), ak sa páchateľ do stavu nepríčetnosti priviedol úmyselne práve s cieľom trestný čin spáchať — v takom prípade sa uplatní plná trestná zodpovednosť za skutočne spáchaný trestný čin podľa príslušnej skutkovej podstaty osobitnej časti, keďže zneužitie opilstva ako zámienky pre beztrestnosť by bolo v príkrom rozpore s účelom trestného práva.
 
-**Citácia z odôvodnenia NS SR (dolovaná, nekurátorská):**
+**Alternatíva navrhnutá obhajobou.** Obvinený žiadal posúdiť čin ako opilstvo. Odvolával sa na záver znalcov o znížení rozpoznávacích a ovládacích schopností až na hranicu vymiznutia a tvrdil, že pripúšťa aj záver o nepríčetnosti. Najvyšší súd takú zmenu skutkových zistení v konaní o dovolaní obvineného nepripustil. Kvalifikáciu podľa § 363 presadzovala obhajoba.
 
-- *NS SR* ECLI ECLI:SK:NSSR:2021:6116011011.1, 2021-04-27
-  > „Záver o nedostatočne kvalifikovanej obhajobe obvinený vyvodil aj zo skutočnosti, že nebol upozornený na prípadnú zlú právnu kvalifikáciu skutku, pretože aj keby sa skutku dopustil, mal byť správne kvalifikovaný ako trestný čin opilstva podľa § 363 ods. 1 Trestného zákona."
-- *NS SR* ECLI ECLI:SK:NSSR:2019:2517010267.1, 2019-09-17
-  > „Podľa § 363 ods. 1 Trestného zákona kto sa požitím alebo aplikáciou návykovej látky, hoci aj z nedbanlivosti, privedie do stavu nepríčetnosti, v ktorom sa dopustí konania, ktoré má inak znaky trestného činu, potrestá sa odňatím slobody na tri roky až osem rokov; ak sa však dopustí konania, ktoré má inak znaky trestného činu, na ktorý zákon ustanovuje miernejší trest, potrestá sa týmto miernejším trestom."
-- *NS SR* sp. zn. 4Tdo/35/2019, 2019-09-17
-  > „Podľa § 363 ods. 1 Trestného zákona kto sa požitím alebo aplikáciou návykovej látky, hoci aj z nedbanlivosti, privedie do stavu nepríčetnosti, v ktorom sa dopustí konania, ktoré má inak znaky trestného činu, potrestá sa odňatím slobody na tri roky až osem rokov; ak sa však dopustí konania, ktoré má inak znaky trestného činu, na ktorý zákon ustanovuje miernejší trest, potrestá sa týmto miernejším trestom."
-- *NS SR* ECLI ECLI:SK:NSSR:2019:3213010152.1, 2019-06-19
-  > „Výnimku tvoria prípady, keď je jednočinný súbeh vylúčený (pomer špeciality, pomer subsidiarity, faktická konzumpcia skutkových podstát trestných činov, pokračovací trestný čin, hromadný trestný čin, trváci trestný čin a trestný čin opilstva podľa § 363 Trestného zákona.) O viacčinný súbeh (reálna, materiálna, postupná konkurencia) ide vtedy, ak viacerými skutkami bolo spáchaných viac trestných činov, ktoré ohrozujú alebo porušujú rovnaký druhový objekt (rovnorodý viacčinný súbeh), resp. ohrozujú alebo porušujú rozdielny druhový objekt (rôznorodý viacčinný súbeh)."
+*NS SR, uznesenie zo dňa 25. 3. 2015, [3Tdo/77/2014](https://www.nsud.sk/ws/opendata.php?getDecision&id=165554), ECLI:SK:NSSR:2015:2212010868.1.*
+
+**Závislosť a stav vyžadovaný pri opilstve.** Podľa Najvyššieho súdu sa páchateľ musí požitím alebo aplikáciou návykovej látky priviesť, hoci aj z nedbanlivosti, do stavu nepríčetnosti. Znalkyňa taký stav pri krádeži vylúčila. Závislosť od opiátov ani ďalšie zistenia podľa nej nemali rozhodujúci vplyv na rozpoznávacie alebo ovládacie schopnosti. Námietka založená na uložení ochranného liečenia preto neuspela.
+
+*NS SR, uznesenie zo dňa 17. 9. 2019, [4Tdo/35/2019](https://www.nsud.sk/ws/opendata.php?getDecision&id=129214), ECLI:SK:NSSR:2019:2517010267.1.*
+
+**Návrh na zmenu kvalifikácie bez vecného prieskumu.** Obvinený v dovolaní žiadal posúdiť skutok ako opilstvo. Prokurátor namietal, že znalci podľa jeho vyjadrenia nezistili duševnú poruchu v čase činu. Najvyšší súd tento spor nerozhodol. Dovolanie proti rozsudku okresného súdu odmietol pre nedostatok oprávnenia dovolateľa.
+
+*NS SR, uznesenie zo dňa 27. 4. 2021, [4Tdo/39/2020](https://www.nsud.sk/ws/opendata.php?getDecision&id=172802), ECLI:SK:NSSR:2021:6116011011.1.*
+
+**Opitosť a nepríčetnosť.** Pre navrhovanú kvalifikáciu ako opilstvo chýbalo zistenie o stave nepríčetnosti, ktorý by si obvinený neprivodil v úmysle spáchať trestný čin. Dovolací súd nemohol tento skutkový predpoklad doplniť sám.
+
+*Najvyšší súd SR, uznesenie zo dňa 26. 11. 2015, [6Tdo/56/2014](https://www.nsud.sk/ws/opendata.php?getDecision&id=162422), ECLI:SK:NSSR:2015:3712010248.1.*
 
 ### § 364 — Výtržníctvo
 
@@ -264,16 +310,41 @@ Znakom výtržníctva je hrubá neslušnosť alebo výtržnosť spáchaná slovn
 
 Šírka výpočtu ukazuje, že skutková podstata slúži ako všeobecný zachytávací nástroj proti rôznorodým formám narušenia verejného poriadku, ktoré nedosahujú závažnosť samostatne postihnutých trestných činov. Kvalifikované okolnosti v odseku 2 zahŕňajú okrem obvyklých znakov (osobitný motív, závažnejší spôsob konania, chránená osoba) aj špecifický znak spáchania v prítomnosti skupiny osôb mladších ako osemnásť rokov (ochrana mladistvých pred negatívnym vzorom správania) a recidívu, kde postačuje aj predchádzajúce priestupkové postihnutie v období dvanástich mesiacov.
 
-**Citácia z odôvodnenia NS SR (dolovaná, nekurátorská):**
+**Postúpenie susedského konfliktu na priestupkové konanie.** Prvostupňový súd posúdil konanie ako výtržníctvo v jednočinnom súbehu s ublížením na zdraví. Najvyšší súd pri oboch prečinoch dospel k záveru o nepatrnej závažnosti. Za správne považoval postúpenie veci okresnému úradu, ktorý skutok prejednal ako priestupok proti občianskemu spolunažívaniu. Dovolanie generálneho prokurátora odmietol.
 
-- *NS SR* ECLI ECLI:SK:NSSR:2019:5116011337.1, 2019-12-18
-  > „Povedané inými slovami, pre dovolací súd je podstatnou výlučne tá skutočnosť, že vo veci tvoriacej predmet dovolacieho prieskumu použitú právnu kvalifikáciu odôvodňujú všetky skutkové okolnosti, ktoré sú v popise skutku zahrnuté a ktoré vyjadrujú naplnenie príslušných znakov skutkových podstát označených trestných činov, a ktoré majú zároveň tomu zodpovedajúci odraz v právnej vete, čomu zodpovedá právny záver vyjadrený v posúdení skutku ako prečinu ublíženia na zdraví podľa § 156 ods. 1 Trestného zákona v jednočinnom súbehu s prečinom výtržníctva podľa § 364 ods. 1 písm. a) Trestného zákona."
-- *NS SR* ECLI ECLI:SK:NSSR:2018:4415010550.1, 2018-08-01
-  > „V týchto súvislostiach dovolací súd uzatvára, že skutkové okolnosti obsiahnuté v opise skutku rozsudku súdu prvého stupňa, poskytujú spoľahlivý podklad pre naplnenie všetkých zákonných znakov skutkovej podstaty prečinu nebezpečného vyhrážania podľa § 360 ods. 1 Trestného zákona v súbehu s prečinom výtržníctva podľa § 364 ods. 1 písm. a) Trestného zákona."
-- *NS SR* ECLI ECLI:SK:NSSR:2014:8112010212.1, 2014-10-22
-  > „(Podľa názoru obvineného mal byť skutok správne právne kvalifikovaný ako lúpež podľa § 188 ods. 1 Trestného zákona eventuálne ako trestný čin výtržníctva podľa § 364 ods. 1 Trestného zákona.) Zisteným skutkovým stavom je však dovolací súd viazaný, ale len za predpokladu, že tzv. skutková veta uvedená vo výrokovej časti rozsudku obsahuje vyjadrenia všetkých skutkových okolností, ktoré vyžaduje použitá právna kvalifikácia skutku."
-- *NS SR* sp. zn. 3 Tdo 58/2014, 2014-10-22
-  > „(Podľa názoru obvineného mal byť skutok správne právne kvalifikovaný ako lúpež podľa § 188 ods. 1 Trestného zákona eventuálne ako trestný čin výtržníctva podľa § 364 ods. 1 Trestného zákona.) Zisteným skutkovým stavom je však dovolací súd viazaný, ale len za predpokladu, že tzv. skutková veta uvedená vo výrokovej časti rozsudku obsahuje vyjadrenia všetkých skutkových okolností, ktoré vyžaduje použitá právna kvalifikácia skutku."
+*NS SR, uznesenie zo dňa 18. 5. 2021, [4Tdo/38/2020](https://www.nsud.sk/ws/opendata.php?getDecision&id=172202), ECLI:SK:NSSR:2021:4616010287.1.*
+
+**Verejný útok motorovým vozidlom.** V druhom skutku vodič narazil do osoby pred vozidlom a tlačil ju približne osem metrov. Najvyšší súd považoval opísaný verejný útok za výtržníctvo spáchané so zbraňou. Nesúhlasil so záverom o nepatrnej závažnosti, zrušil rozsudok krajského súdu a vec mu vrátil na nové prerokovanie a rozhodnutie.
+
+*NS SR, rozsudok zo dňa 13. 5. 2020, [3Tdo/43/2019](https://www.nsud.sk/ws/opendata.php?getDecision&id=126451), ECLI:SK:NSSR:2020:7612010532.1.*
+
+**Napadnutie osoby vo vozidle pred obchodom.** Útočník na ulici pred obchodom otvoril dvere cudzieho vozidla, naklonil sa dovnútra a trikrát udrel poškodenú do tváre. Zranenie jej nespôsobil. Najvyšší súd na podklade celého opisu skutku vrátane súčasných vyhrážok zabitím akceptoval právne posúdenie útoku ako výtržníctva podľa odseku 1 písm. a) v súbehu s nebezpečným vyhrážaním.
+
+*NS SR, uznesenie zo dňa 1. 8. 2018, [3Tdo/13/2018](https://www.nsud.sk/ws/opendata.php?getDecision&id=136080), ECLI:SK:NSSR:2018:4415010550.1.*
+
+**Jednočinný súbeh pri útoku v pohostinstve a pred ním.** Konanie obvineného zahŕňalo fyzické napadnutie poškodeného vo dverách pohostinstva aj následný útok pri stole pred pohostinstvom. V opise skutku boli osobitne uvedené zranenia spôsobené obvineným. Najvyšší súd považoval zistené okolnosti za dostatočný podklad pre posúdenie výtržníctva podľa odseku 1 písm. a) v jednočinnom súbehu s ublížením na zdraví podľa § 156 ods. 1.
+
+*NS SR, uznesenie zo dňa 18. 12. 2019, [3Tdo/74/2019](https://www.nsud.sk/ws/opendata.php?getDecision&id=128053), ECLI:SK:NSSR:2019:5116011337.1.*
+
+**Zvažovaný súbeh s ublížením na zdraví.** Krajský súd uvažoval o výtržníctve vzhľadom na napadnutie iného na mieste prístupnom verejnosti. Po vrátení veci sa riadil právnym názorom dovolacieho súdu, podľa ktorého skutková veta zodpovedala len § 155 ods. 1. Výtržníctvo preto do výroku o vine nezahrnul.
+
+*Krajský súd v Prešove, rozsudok zo dňa 13. 9. 2018, [5To/29/2018](https://obcan.justice.sk/content/public/item/7b4bc4d8-7e2e-4da7-b969-99e16bedd749), ECLI:SK:KSPO:2018:8114011056.5.*
+
+**Priebeh incidentu.** Pri hodnotení výtržnosti Najvyšší súd žiadal zistiť aj podnet útoku, intenzitu prejavu a reakciu na výzvy prítomných. Za napadnutie môže podľa neho prichádzať do úvahy aj vulgárny slovný výpad. Poškodená nevidela celý dej v bistre a súd odmietol ďalšie výsluchy. Rozsudok bol zrušený.
+
+*NS SR, uznesenie zo dňa 7. 4. 2020, [4To/8/2019](https://www.nsud.sk/ws/opendata.php?getDecision&id=126909), ECLI:SK:NSSR:2020:9519100167.1.*
+
+**Odpor pri vyvádzaní.** Po doplnení dôkazov súd posúdil ako napadnutie aj zaháňanie sa rukami a kopanie smerom k ľuďom, ktorí obžalovaného vyvádzali. Opísal ich ako prejavy odporu a neustálil cielený úder do konkrétnej osoby. Samostatne hodnotil intenzitu slovného napádania pred hosťami.
+
+*Špecializovaný trestný súd, rozsudok zo dňa 17. 7. 2020, [5T/7/2019](https://obcan.justice.sk/content/public/item/74b85c58-fd76-463b-8265-10263375a574), ECLI:SK:SSPK:2020:9519100167.3.*
+
+**Hranica medzi výtržníctvom a vydieraním.** Najvyšší súd rozlíšil zásah do verejného pokoja od použitia hrozby na vynútenie určitého správania. Pri posúdení výtržnosti zdôraznil význam intenzity, priebehu, okolností a pohnútky útoku. V danom prípade verejne prístupné miesto ani obava o bezpečnosť nevystihovali účel konania. Obvinený mieril na poškodeného zbraňou, aby ho prinútil prestať ho sledovať. Najvyšší súd preto odmietol kvalifikáciu skutku iba ako výtržníctva.
+
+*NS SR, rozsudok zo dňa 27. 5. 2020, [4Tdo/58/2019](https://www.nsud.sk/ws/opendata.php?getDecision&id=126062), ECLI:SK:NSSR:2020:1418010393.1.*
+
+**Hrubá neslušnosť v elektronickej pošte.** Súd pripustil, že pri rozosielaní listu môže ísť o zásah do poriadku vo verejne prístupnom priestore. Skutková veta však použité výrazy iba súhrnne označila za množstvo nadávok a urážok. Bez konkrétnych formulácií sa nedalo preskúmať, či dosiahli intenzitu hrubej neslušnosti. Dovolací súd ich do skutku nemohol doplniť.
+
+*NS SR, rozsudok zo dňa 28. 5. 2013, [2Tdo/22/2013](https://www.nsud.sk/ws/opendata.php?getDecision&id=174630), ECLI:SK:NSSR:2013:9013899477.1.*
 
 ### § 365 — Hanobenie miesta posledného odpočinku
 
@@ -297,17 +368,6 @@ Skutková podstata chráni úctu k miestam posledného odpočinku — hroby, urn
 
 Kvalifikovaná skutková podstata sprísňuje trest pri závažnejšom spôsobe konania alebo osobitnom motíve (odsek 2) a samostatne pri spôsobení značnej škody (odsek 3) — posledná okolnosť odzrkadľuje, že poškodenie hrobových zariadení môže mať aj citeľný majetkový rozmer popri primárne piety povahe chráneného záujmu.
 
-**Citácia z odôvodnenia NS SR (dolovaná, nekurátorská):**
-
-- *NS SR* sp. zn. 6 Tost 25/2017, 2017-08-10
-  > „114/2017, za účelom jeho zadržania a odovzdania do Maďarska na trestné stíhanie pre trestný čin organizovanej alebo ozbrojenej lúpeže podľa § 365 ods. 4 maďarského Trestného zákona, ktorý mal spáchať 3. apríla 2017. Za uvedený trestný čin hrozí vyžiadanej osobe trest odňatia slobody s hornou hranicou trestnej sadzby 15 rokov."
-- *NS SR* sp. zn. 6Tost/25/2017, 2017-08-10
-  > „114/2017, za účelom jeho zadržania a odovzdania do Maďarska na trestné stíhanie pre trestný čin organizovanej alebo ozbrojenej lúpeže podľa § 365 ods. 4 maďarského Trestného zákona, ktorý mal spáchať 3. apríla 2017. Za uvedený trestný čin hrozí vyžiadanej osobe trest odňatia slobody s hornou hranicou trestnej sadzby 15 rokov."
-- *NS SR* sp. zn. 2 Tost 19/2017, 2017-06-15
-  > „pre trestný čin organizovanej alebo ozbrojenej lúpeže podľa § 365 ods. 4 maďarského Trestného zákona na verejnom zasadnutí konanom 15. júna 2017 v Bratislave o sťažnosti prokurátorky Krajskej prokuratúry v Bratislave proti uzneseniu Krajského súdu v Bratislave z 10. júna 2017, sp. zn. 1Ntc/9/2017, takto r o z h o d o l : Podľa § 193 ods. 1 písm. c) Tr. por. s a sťažnosť prokurátorky Krajskej prokuratúry v Bratislave z a m i e t a ."
-- *NS SR* sp. zn. 2Tost/19/2017, 2017-06-15
-  > „pre trestný čin organizovanej alebo ozbrojenej lúpeže podľa § 365 ods. 4 maďarského Trestného zákona na verejnom zasadnutí konanom 15. júna 2017 v Bratislave o sťažnosti prokurátorky Krajskej prokuratúry v Bratislave proti uzneseniu Krajského súdu v Bratislave z 10. júna 2017, sp. zn. 1Ntc/9/2017, takto r o z h o d o l : Podľa § 193 ods. 1 písm. c) Tr. por. sa sťažnosť prokurátorky Krajskej prokuratúry v Bratislave zamieta."
-
 ### § 366 — Hanobenie mŕtveho
 
 > **§ 366**
@@ -327,11 +387,6 @@ Kvalifikovaná skutková podstata sprísňuje trest pri závažnejšom spôsobe 
 Na rozdiel od § 365, ktorý chráni miesto posledného odpočinku ako také, § 366 chráni úctu k samotným ľudským pozostatkom — zneužitie alebo zneuctenie mŕtveho, neoprávnenú exhumáciu, svojvoľné odňatie ľudských ostatkov z pohrebiska alebo akékoľvek iné nakladanie s nimi v rozpore so všeobecne záväzným právnym predpisom (napr. predpismi o pohrebníctve). Ide o samostatnú skutkovú podstatu s vyššou spodnou hranicou trestnej sadzby (šesť mesiacov) ako pri § 365 ods. 1, čo naznačuje väčšiu závažnosť priameho zásahu do ľudských ostatkov oproti poškodeniu hrobového zariadenia.
 
 Kvalifikovaná skutková podstata v odseku 2 sprísňuje postih pri závažnejšom spôsobe konania alebo osobitnom motíve — rovnako ako pri § 365 ods. 2.
-
-**Citácia z odôvodnenia NS SR (dolovaná, nekurátorská):**
-
-- *NS SR* ECLI ECLI:SK:NSSR:2019:6115010232.1, 2019-12-10
-  > „Z. M., stíhanému pre prečin nepriamej korupcie podľa § 366 odsek 1 Trestného zákona, oslovil svedkyňu K."
 
 ### § 367 — Kupliarstvo
 
@@ -359,14 +414,13 @@ Základná skutková podstata postihuje viacero foriem účasti na organizácii 
 
 Stupňovanie trestných sadzieb v odsekoch 2 až 5 je výrazné — od základnej sadzby do troch rokov až po desať až pätnásť rokov pri spôsobení ťažkej ujmy na zdraví alebo smrti (odsek 5). Osobitne prísne sa postihuje spáchanie činu na chránenej osobe (odsek 3, sadzba tri až desať rokov) a spáchanie so ziskom značného prospechu alebo ako člen nebezpečného zoskupenia (odsek 4) — posledné okolnosti reflektujú fakt, že kupliarstvo je často organizované v rámci štruktúrovanej trestnej činnosti s výrazným majetkovým motívom.
 
-**Citácia z odôvodnenia NS SR (dolovaná, nekurátorská):**
+**Umožnenie prostitúcie a prospech z nej.** Krajský súd mal pochybnosti o tom, či obžalovaný poškodenú k prostitúcii nútil. Z jeho vlastnej výpovede však vyplývalo, že jej pomáhal pri kontakte s klientmi. Pri posúdení prospechu prihliadol na prijaté platby za nájom a využívanie nakúpených potravín v spojení s vedomosťou, že poškodená nemala iný zdroj príjmu. V novom výroku použil odsek 1.
 
-- *NS SR* sp. zn. 1 Tost  21/2015, 2015-07-15
-  > „na trestné stíhanie pre trestný čin organizovaného vydieračstva a neoprávneného vymáhania podľa § 367/2B trestného zákona Maďarska, ktorého sa mal dopustiť na tom skutkovom základe, - ţe dňa 29. 01. 2015 asi o 16.00 hod."
-- *NS SR* sp. zn. 2 Tdo 37/2012, 2012-07-31
-  > „Za to mu krajský súd uložil: Podľa § 367 odsek 4 Trestného zákona a § 43 Trestného zákona s použitím § 41 odsek 2 Trestného zákona na úhrnný trest odňatia slobody 11 (jedenásť) rokov a 7 (sedem) mesiacov."
-- *NS SR* ECLI ECLI:SK:NSSR:2019:8713010598.1, 2019-04-03
-  > „uznaný za vinného v bode 1 rozsudku - zo zločinu vydierania podľa 189 ods. 1 Trestného zákona - v bode 2 rozsudku - zo zločinu pozbavenia osobnej slobody podľa § 182 ods. 1, ods. 2 písm. c) Trestného zákona s poukazom na § 138 písm. d) Trestného zákona - zo zločinu znásilnenia podľa § 199 ods. 1 Trestného zákona, s použitím § 47 ods. 2 Trestného zákona a § 437 ods. 5 Trestného zákona - zo zločinu sexuálneho násilia podľa § 200 ods. 1 Trestného zákona - z prečinu kupliarstva podľa § 367 ods. 1, ods. 2 Trestného zákona s poukazom na § 138 písm. d) Trestného zákona."
+*Krajský súd v Prešove, rozsudok zo dňa 12. 3. 2015, [4To/48/2014](https://obcan.justice.sk/content/public/item/30d02e55-e6a7-4652-9799-7b8ef28af5b8), ECLI:SK:KSPO:2015:8713010598.1.*
+
+**Hranice skutku pri súbehu s vydieraním.** Súd oddelil konanie spočívajúce v zjednaní osôb na prostitúciu a koristení z nej od ďalšej hrozby, ktorá mala zabrániť prezradeniu tejto činnosti. Rozhodujúce bolo, že každý z následkov mal pôvod v inom konaní páchateľa. Časové prekrývanie týchto konaní nebránilo záveru o viacčinnom súbehu s vydieraním podľa § 189.
+
+*NS SR, uznesenie zo dňa 31. 7. 2012, [2 Tdo 37/2012](https://www.nsud.sk/ws/opendata.php?getDecision&id=23206).*
 
 ### § 368 — Výroba detskej pornografie
 
@@ -407,17 +461,6 @@ Stupňovanie trestných sadzieb v odsekoch 2 až 5 je výrazné — od základne
 Skutková podstata patrí medzi najprísnejšie trestané v tejto hlave — už základná sadzba (štyri až desať rokov) je vyššia než horná hranica mnohých kvalifikovaných skutkových podstát ostatných ustanovení. Postihuje využitie, získanie, ponúknutie alebo iné zneužitie dieťaťa na výrobu detskej pornografie alebo detského pornografického predstavenia, umožnenie takého zneužitia, ako aj akúkoľvek inú formu podieľania sa na tejto výrobe. Chráneným záujmom je predovšetkým fyzická a psychická integrita a sexuálna nedotknuteľnosť detí.
 
 Stupňovaná trestnosť v odsekoch 2 až 4 reflektuje osobitne priťažujúce okolnosti — vek obete (dieťa mladšie ako dvanásť rokov), verejné, spoločné alebo bezprostredne život ohrozujúce konanie, spôsobenie ťažkej ujmy na zdraví alebo smrti (jednej alebo viacerých obetí), dosiahnutie značného prospechu alebo prospechu veľkého rozsahu, a napokon spáchanie ako člen nebezpečného zoskupenia — čo poukazuje na organizovanú povahu, akú táto trestná činnosť môže nadobúdať.
-
-**Citácia z odôvodnenia NS SR (dolovaná, nekurátorská):**
-
-- *NS SR* ECLI ECLI:SK:NSSR:2021:4118010018.1, 2021-05-13
-  > „S poukazom na vyššie uvedené navrhol, aby najvyšší súd podľa § 368 ods. 1 Tr. por. vyslovil porušenie Trestného zákona a Trestného poriadku v príslušných ustanoveniach a podľa § 386 ods. 2 Tr. por. zrušil napadnutý rozsudok krajského súdu, ako aj rozsudok okresného súdu v celom rozsahu a prikázal prvostupňovému súdu, aby vec znova prerokoval a rozhodol v inom zložení."
-- *NS SR* ECLI ECLI:SK:NSSR:2016:6214010013.1, 2016-02-29
-  > „Navrhla vysloviť, že uznesením Krajského súdu v Banskej Bystrici z 9. júna 2015, sp. zn. 5Tos 51/2015, bol porušený zákon, zrušil napadnuté uznesenie aj uznesenie Okresného súdu Veľký Krtíš, sp. zn. 9Nt 5/2015, zo 4. mája 2015 vo výroku o obnove konania a prikázal Okresnému súdu Veľký Krtíš, aby rozhodol o návrhu na obnovu konania z 23. februára 2015. Okresný prokurátor vo Veľkom Krtíši vo vyjadrení poukázal na stanovisko trestnoprávneho kolégia Najvyššieho súdu Slovenskej republiky, sp. zn. Tpj 62/2015, ktorý vo veci vyslovil iný názor ako Najvyšší súd Slovenskej republiky v uznesení, sp. zn. 1 Tdo 8/2015, z 23. februára 2015 a navrhol, aby dovolací súd odmietol dovolanie podľa § 382 písm. c/ Tr. por., pretože nie sú splnené dôvody dovolania podľa § 371 ods. 1 písm. e/ Tr. por. Podľa § 368 ods. 1 Tr. por. dovolanie možno podať proti právoplatnému rozhodnutiu súdu, ktorým bol porušený zákon alebo ak boli porušené ustanovenia o konaní, ktoré mu predchádzalo, ak je toto porušenie dôvodom dovolania podľa § 371. V ustanovení § 368 ods. 2 Tr. por. taxatívne vymenováva, čo sa rozumie rozhodnutím podľa odseku 1. Podľa § 368 ods. 2 Tr. por. ak Trestný zákon neustanovuje inak, rozhodnutím podľa odseku 1 sa rozumie a/ rozsudok a trestný rozkaz, b/ uznesenie o postúpení veci okrem uznesenia o postúpení veci inému súdu, c/ uznesenie o zastavení trestného stíhania, d/ uznesenie o podmienečnom zastavení trestného stíhania, e/ uznesenie o podmienečnom zastavení trestného stíhania spolupracujúceho obvineného, f/ uznesenie o schválení zmieru a zastavení trestného stíhania, g/ rozhodnutie o uložení ochranného opatrenia, h/ rozhodnutie, ktorým bol zamietnutý riadny opravný prostriedok podaný proti rozhodnutiu podľa písmen a/ až g/, alebo rozhodnutie, ktorým odvolací súd na základe riadneho opravného prostriedku vo veci sám rozhodol."
-- *NS SR* sp. zn. 6 Tdo 101/2015, 2016-02-29
-  > „3 6 Tdo 101/2015 Navrhla vysloviť, že uznesením Krajského súdu v Banskej Bystrici z 9. júna 2015, sp. zn. 5Tos 51/2015, bol porušený zákon, zrušil napadnuté uznesenie aj uznesenie Okresného súdu Veľký Krtíš, sp. zn. 9Nt 5/2015, zo 4. mája 2015 vo výroku o obnove konania a prikázal Okresnému súdu Veľký Krtíš, aby rozhodol o návrhu na obnovu konania z 23. februára 2015. Okresný prokurátor vo Veľkom Krtíši vo vyjadrení poukázal na stanovisko trestnoprávneho kolégia Najvyššieho súdu Slovenskej republiky, sp. zn. Tpj 62/2015, ktorý vo veci vyslovil iný názor ako Najvyšší súd Slovenskej republiky v uznesení, sp. zn. 1 Tdo 8/2015, z 23. februára 2015 a navrhol, aby dovolací súd odmietol dovolanie podľa § 382 písm. c/ Tr. por., pretože nie sú splnené dôvody dovolania podľa § 371 ods. 1 písm. e/ Tr. por. Podľa § 368 ods. 1 Tr. por. dovolanie možno podať proti právoplatnému rozhodnutiu súdu, ktorým bol porušený zákon alebo ak boli porušené ustanovenia o konaní, ktoré mu predchádzalo, ak je toto porušenie dôvodom dovolania podľa § 371. V ustanovení § 368 ods. 2 Tr. por. taxatívne vymenováva, čo sa rozumie rozhodnutím podľa odseku 1. Podľa § 368 ods. 2 Tr. por. ak Trestný zákon neustanovuje inak, rozhodnutím podľa odseku 1 sa rozumie a/ rozsudok a trestný rozkaz, b/ uznesenie o postúpení veci okrem uznesenia o postúpení veci inému súdu, c/ uznesenie o zastavení trestného stíhania, d/ uznesenie o podmienečnom zastavení trestného stíhania, e/ uznesenie o podmienečnom zastavení trestného stíhania spolupracujúceho obvineného, f/ uznesenie o schválení zmieru a zastavení trestného stíhania, g/ rozhodnutie o uložení ochranného opatrenia, h/ rozhodnutie, ktorým bol zamietnutý riadny opravný prostriedok podaný proti rozhodnutiu podľa písmen a/ až g/, alebo rozhodnutie, ktorým odvolací súd na základe riadneho opravného prostriedku vo veci sám rozhodol."
-- *NS SR* ECLI ECLI:SK:NSSR:2015:8113010414.1, 2015-02-24
-  > „Za to bol odsúdený podľa § 368 ods. 2 Trestného zákona v spojení s § 41 ods. l, ods. 2 Trestného zákona, § 38 ods. 2, ods. 3 Trestného zákona pri prevahe poľahčujúcich okolností podľa § 36 písm. a/, j/, l/ Trestného zákona oproti priťažujúcej okolnosti podľa § 37 písm. g/ Trestného zákona na úhrnný trest odňatia slobody vo výmere 8 (osem) rokov."
 
 ### § 369 — Rozširovanie detskej pornografie
 
@@ -480,17 +523,6 @@ Táto skutková podstata dopĺňa trestnoprávnu ochranu detí pred sexuálnym z
 Na rozdiel od § 368 – § 370, ktoré chránia deti pred sexuálnym zneužívaním, § 371 chráni všeobecnú mravnosť spoločnosti pred obehom pornografického a obdobného materiálu, v ktorom sa prejavuje neúcta k človeku a násilie, alebo ktorý zobrazuje sexuálny styk so zvieraťom či iné sexuálne patologické praktiky — teda materiálu s obzvlášť spoločensky škodlivým obsahom presahujúcim bežnú pornografiu určenú pre dospelých. Postihuje sa celý reťazec od výroby a zadovažovania cez predaj a požičiavanie až po iné uvedenie do obehu, rozširovanie a zverejňovanie.
 
 Kvalifikované skutkové podstaty zvyšujú trest pri závažnejšom spôsobe konania alebo verejnom spáchaní (odsek 2) a pri dosiahnutí značného prospechu (odsek 3) — obdobne ako pri iných majetkovo motivovaných formách rozširovania závadného obsahu v tejto hlave.
-
-**Citácia z odôvodnenia NS SR (dolovaná, nekurátorská):**
-
-- *NS SR* sp. zn. 3Tdo/21/2017, 2017-06-28
-  > „Z obsahu spisu dovolací súd nezistil ani žiadnu poľahčujúcu okolnosť podľa § 36 Trestného zákona.K dovolaciemu dôvodu obvineného podľa § 371 ods. 1 písm. c/ Trestného poriadku Najvyšší súd Slovenskej republiky uvádza, že právo na obhajobu v zmysle citovaného dovolacieho dôvodu sa chápe ako vytvorenie podmienok pre plné uplatnenie procesných práv obvineného a jeho obhajcu a zákonný postup pri reakcii orgánov činných v trestnom konaní a súdu na uplatnenie každého obhajovacieho práva."
-- *NS SR* ECLI ECLI:SK:NSSR:2021:6716010381.1, 2021-05-12
-  > „Pokiaľ ide o osobitný kvalifikačný pojem podľa § 138 písm. j) Trestného zákona, týmto sa bude najvyšší súd zaoberať pod dovolacím dôvodom podľa § 371 ods. 1 písm. i) Trestného poriadku v časti správnej kvalifikácie trestných činov kladených obvinenému za vinu."
-- *NS SR* ECLI ECLI:SK:NSSR:2021:4114011078.1, 2021-03-24
-  > „S ohľadom na uvedené, zistiac naplnenie dovolacieho dôvodu podľa § 371 ods. 1 písm. i) Trestného zákona, vyhovel najvyšší súd dovolaniu prokurátora a rozhodol tak, ako je uvedené vo výrokovej časti tohto rozsudku."
-- *NS SR* ECLI ECLI:SK:NSSR:2021:1618010022.2, 2021-01-27
-  > „Samotná závažnosť skutku a možná aplikácia § 10 ods. 2 Trestného zákona by skôr spadala pod dovolací dôvod podľa § 371 ods. 3 Trestného poriadku, preto v tomto dovolacom konaní nie je podľa nášho názoru Najvyšší súd SR oprávnený preskúmavať túto otázku."
 
 ### § 372 — Ohrozovanie mravnosti (sprístupnenie pornografie dieťaťu)
 
@@ -592,16 +624,25 @@ Ohováranie chráni česť a vážnosť jednotlivca pred oznamovaním nepravdiv�
 
 Kvalifikované skutkové podstaty odsekov 2 a 3 viažu prísnejší trest na konkrétny, skutočne spôsobený následok (značná škoda, škoda veľkého rozsahu, strata zamestnania, úpadok podniku, rozvod manželstva), ako aj na osobitný motív, verejné spáchanie alebo závažnejší spôsob konania v podnikateľskom prostredí — zákon tu teda odlišuje abstraktnú spôsobilosť ohroziť vážnosť poškodeného (odsek 1) od konkrétnych, závažných a preukázateľných dôsledkov ohovárania v jeho živote.
 
-**Citácia z odôvodnenia NS SR (dolovaná, nekurátorská):**
+**Ohováranie ako námietka v správnom súdnictve.** Žalobca tvrdil, že priestupku podľa § 49 ods. 1 písm. a) zákona o priestupkoch zodpovedá ohováranie. Najvyšší súd v bode 27 vysvetlil, že pri posúdení zásady ne bis in idem rozhoduje totožnosť osoby a skutku bez ohľadu na právnu kvalifikáciu. Súd neposudzoval, či žalobca naplnil znaky ohovárania.
 
-- *NS SR* ECLI ECLI:SK:NSSR:2019:1117010667.2, 2019-10-23
-  > „Uplatňovanie princípu ultima ratio pri trestnom čine ohovárania podľa § 373 Trestného zákona má pritom nepochybne význam aj vo svetle judikatúry Európskeho súdu pre ľudské práva"."
-- *NS SR* ECLI ECLI:SK:NSSR:2021:7115011848.1, 2021-06-22
-  > „pre prečin ohovárania podľa § 373 ods. 1 Trestného zákona, na neverejnom zasadnutí konanom 22. júna 2021 v Bratislave, o dovolaniach obvinenej PhDr."
-- *NS SR* ECLI ECLI:SK:NSSR:2018:5311010487.1, 2018-11-21
-  > „D., na neverejnom zasadnutí konanom 21. novembra 2018 v Bratislave, pre prečin ohovárania podľa § 373 ods. 1, ods. 2 písm. c) Trestného zákona, o dovolaní obvineného O."
-- *NS SR* ECLI ECLI:SK:NSSR:2018:9013010007.1, 2018-03-28
-  > „Mal za to, že korešpondujúcim trestným činom uvedeného priestupku je trestný čin ohovárania podľa § 373 Trestného zákona."
+*NS SR, rozsudok zo dňa 28. 3. 2018, [5Sžo/1/2018](https://www.nsud.sk/ws/opendata.php?getDecision&id=138716), ECLI:SK:NSSR:2018:9013010007.1.*
+
+**Verejné tvrdenia o fiktívnych prácach a hranice kritiky.** Obvinený pred obyvateľmi obce opakovane tvrdil, že poškodený účtuje obci nevykonané práce. Aj po zastavení vyšetrovania ho ďalej označoval za podvodníka a zlodeja. Najvyšší súd uznal právo vyjadriť názor a oprávnene kritizovať. Pri posúdení prvého skutku však vychádzal zo zistenej nepravdivosti verejne šírených údajov a zo straty dôvery spoluobčanov, ktorá zasiahla aj podnikanie, zdravie a vzťahy poškodeného.
+
+*NS SR, uznesenie zo dňa 14. 8. 2019, [4Tdo/53/2018](https://www.nsud.sk/ws/opendata.php?getDecision&id=129857), ECLI:SK:NSSR:2019:7713010445.1.*
+
+**Urážka a nepravdivý údaj.** Pri prvom skutku súd oddelil lživé obvinenie zo spáchania trestných činov od ďalších urážlivých oslovení. V týchto osloveniach nenašiel skutkové údaje, ktoré by nad rámec urážky mohli dotknuté osoby znevážiť alebo poškodiť v zamestnaní. Pri druhom skutku posudzoval z hľadiska ohovárania obsah pripojenej sťažnosti na postup prokurátorky. Ani tu právna kvalifikácia ako ohováranie neobstála.
+
+*NS SR, rozsudok zo dňa 28. 5. 2013, [2Tdo/22/2013](https://www.nsud.sk/ws/opendata.php?getDecision&id=174630), ECLI:SK:NSSR:2013:9013899477.1.*
+
+**Ako by informáciu pochopil adresát?** Okresný súd posudzoval spôsobilosť údaja poškodiť dotknuté osoby v značnej miere z pohľadu priemerne rozumne uvažujúceho človeka. Prihliadol na spôsob podania informácie, výhrady rečníka k jej hodnovernosti aj rezervovaný postoj médií. Subjektívne vnímanie poškodených samo osebe mieru ohrozenia neurčovalo.
+
+*Okresný súd Bratislava I, uznesenie zo dňa 23. 2. 2018, [3T/41/2017](https://obcan.justice.sk/content/public/item/2d16b142-9f22-4859-848d-8137a021e9dd), ECLI:SK:OSBA1:2018:1117010667.1.*
+
+**Pochybnosti vyslovené pri zverejnení údaja.** Krajský súd rozlíšil možnosť poškodiť dotknuté osoby a intenzitu ohrozenia potrebnú na trestnú zodpovednosť. Rečník pri odpovediach na otázky novinárov opakovane upozornil na anonymný zdroj a pripustil aj nepravdivosť správy. V tomto kontexte súd potrebnú mieru ohrozenia nezistil.
+
+*Krajský súd Bratislava, uznesenie zo dňa 6. 6. 2018, [1To/47/2018](https://obcan.justice.sk/content/public/item/58310413-da71-4b96-869f-00d83236a6f3), ECLI:SK:KSBA:2018:1117010667.1.*
 
 ### § 374 — Neoprávnené nakladanie s osobnými údajmi
 
@@ -630,17 +671,6 @@ Kvalifikované skutkové podstaty odsekov 2 a 3 viažu prísnejší trest na kon
 Skutková podstata chráni osobné údaje pred neoprávneným poskytnutím, sprístupnením alebo zverejnením, ak k nim mal páchateľ prístup v dvoch typových situáciách: v súvislosti s výkonom verejnej moci alebo uplatňovaním ústavných práv dotknutej osoby (písm. a), alebo v súvislosti s výkonom vlastného povolania, zamestnania či funkcie (písm. b) — typicky teda pri zneužití profesijne či úradne nadobudnutého prístupu k citlivým informáciám o inom. Nevyhnutným znakom je aj porušenie všeobecne záväzným právnym predpisom ustanovenej povinnosti (napr. mlčanlivosti), teda skutková podstata je viazaná na existenciu takej mimotrestnej právnej normy.
 
 Kvalifikovaná skutková podstata v odseku 2 sprísňuje trest pri spôsobení vážnej ujmy na právach dotknutej osoby, verejnom spáchaní alebo závažnejšom spôsobe konania — chráneným záujmom je tu popri súkromí dotknutej osoby aj dôvera v riadny a diskrétny výkon verejnej moci a profesií s prístupom k osobným údajom.
-
-**Citácia z odôvodnenia NS SR (dolovaná, nekurátorská):**
-
-- *NS SR* ECLI ECLI:SK:NSSR:2021:9516100177.1, 2021-05-19
-  > „spod obžaloby prokurátora Úradu špeciálnej prokuratúry Generálnej prokuratúry Slovenskej republiky, sp. zn. VII/1 Gv 38/15/1000-40, z 10. novembra 2016 pre skutok obžalobou kvalifikovaný ako prečin zneužívania právomoci verejného činiteľa podľa § 326 ods. 1 písm. b) Trestného zákona v jednočinnom súbehu s prečinom neoprávneného nakladania s osobnými údajmi podľa § 374 ods. 1 písm. b) Trestného zákona, ktorý mal spáchať na skutkovom základe, že dňa 27. júna 2008 ako riaditeľ RHP A."
-- *NS SR* sp. zn. 3Tost/1/2018, 2018-05-16
-  > „sa mal dopustiť v bodoch 5/ a 9/ pokračovacieho prečinu zneužitia právomoci verejného činiteľa podľa § 326 ods. 1 písm. a) Trestného zákona a pokračovacieho prečinu neoprávneného nakladania s osobnými údajmi podľa § 374 ods. 1 písm. b) Trestného zákona.Prvostupňový súd v odôvodnení svojho rozhodnutia uviedol, že trestné veci vedené na Špecializovanom trestnom súde pod sp. zn. PK- 1T/56/2013, PK-1T/21/2015, PK-1T/9/2017 a BB-4T/9/2017 spolu súvisia vecne ako aj personálne."
-- *NS SR* ECLI ECLI:SK:NSSR:2016:3109010860.1, 2016-01-20
-  > „Odmietnutie dôkazov na zistenie skutočnej výšky škody ako obligatórneho znaku objektívnej stránky skutkovej podstaty trestného činu podľa § 245 ods. 1 Trestného zákona v zmysle ustanovenia § 374 ods. 3 Trestného poriadku predstavujú podľa názoru obvinených samostatný dovolací dôvod."
-- *NS SR* ECLI ECLI:SK:NSSR:2021:3517010220.1, 2021-06-15
-  > „v petite svojho podania navrhol dovolaciemu súdu, aby z dôvodov podľa § 371 ods. 1 písm. c) a § 374 ods. 3 Trestného poriadku, podľa § 386 ods. 1 Trestného zákona vyslovil, že rozsudkom Krajského súdu v Trenčíne z 1. februára 2018 sp. zn. 2To/100/2017 a v konaní, ktoré mu predchádzalo, bol porušený zákon v neprospech obvineného."
 
 ### § 375 — Poškodzovanie cudzích práv
 
@@ -672,16 +702,9 @@ Základná skutková podstata postihuje spôsobenie vážnej ujmy na (akýchkoľ
 
 Kvalifikovaná skutková podstata v odseku 2 sprísňuje trest pri závažnejšom spôsobe konania, spáchaní na chránenej osobe, alebo pri osobitne závažnej forme klamania — vydávaní sa páchateľa za verejného činiteľa (písm. c), čo zneužíva dôveru, ktorú spoločnosť prikladá postaveniu verejného činiteľa. Odsek 3 ďalej sprísňuje trest, ak páchateľ konaním získal pre seba alebo iného značný prospech.
 
-**Citácia z odôvodnenia NS SR (dolovaná, nekurátorská):**
+**Ujma spoločnosti pri nepravdivých tvrdeniach o konateľoch.** V druhom skutku obvinený opakovane a úmyselne šíril nepravdivé údaje o fakturácii fiktívnych prác konateľmi spoločnosti. Podľa skutkových zistení tým spoločnosti spôsobil finančnú stratu a poškodil jej povesť u investorov. Najvyšší súd pri preskúmaní právnej kvalifikácie prijal záver o naplnení znakov prečinu podľa odseku 1 písm. a). V odôvodnení osobitne nerozviedol, koho obvinený uviedol do omylu.
 
-- *NS SR* sp. zn. 6 Tost 18/2017, 2017-06-08
-  > „sťažnosť, ktorú dodatočne písomne odôvodnil tým, že konajúci prokurátor Krajskej prokuratúry v Banskej Bystrici opiera svoj návrh na vzatie vyžiadanej osoby do predbežnej väzby o európsky zatýkací rozkaz č. 23B.305/2016/21 vydaný Okresným súdom v Balassagyarmat, Maďarsko dňa 22.03.2017, za účelom jeho vydania na trestné stíhanie 2 6 Tost 18/2017 pre pokračovací zločin podvodu podľa § 375 ods. 5 a § 6 ods. 2 tamojšieho trestného zákona."
-- *NS SR* sp. zn. 6Tost/18/2017, 2017-06-08
-  > „sťažnosť, ktorú dodatočne písomne odôvodnil tým, že konajúci prokurátor Krajskej prokuratúry v Banskej Bystrici opiera svoj návrh na vzatie vyžiadanej osoby do predbežnej väzby o európsky zatýkací rozkaz č. 23B.305/2016/21 vydaný Okresným súdom v Balassagyarmat, Maďarsko dňa 22.03.2017, za účelom jeho vydania na trestné stíhanie pre pokračovací zločin podvodu podľa § 375 ods. 5 a § 6 ods. 2 tamojšieho trestného zákona."
-- *NS SR* sp. zn. 5Sžf/117/2009, 2010-03-23
-  > „z dôvodu začatia trestného stíhania ČVS: ORP-526/6-OJP-KE 2008 Bo zo dňa 20. marca 2008 pre zločin skrátenia dane a poistného podľa § 276 ods. 1, ods. 4 Trestného zákona v súbehu s prečinom poškodzovania cudzích práv podľa § 375 ods. 1 písm. a/, ods. 3 Trestného zákona."
-- *NS SR* sp. zn. 8 Sžo 150/2009, 2010-01-28
-  > „Uznesením Okresného riaditeľstva PZ, Úrad justičnej a kriminálnej polície PZ Z. zo dňa 28. mája 2009, č. ČVS:ORP-1007/OEK-ZV-2008 bolo zastavené trestného stíhanie vo veci prečinu poškodzovania cudzích práv podľa § 375 ods. 1 písm. a/ Trestného zákona za 8 Sžo 150/2009 13 skutok, že páchateľ v čase od 22. mája 2006 do 26. mája 2006 na TU D F vo Zvolene, ul."
+*NS SR, uznesenie zo dňa 14. 8. 2019, [4Tdo/53/2018](https://www.nsud.sk/ws/opendata.php?getDecision&id=129857), ECLI:SK:NSSR:2019:7713010445.1.*
 
 ### § 376 — Poškodzovanie cudzích práv (porušenie tajomstva písomností a záznamov)
 
@@ -725,12 +748,6 @@ Skutková podstata chráni dôvernosť neverejne prednesených slov alebo iného
 
 Kvalifikované skutkové podstaty v odsekoch 2 a 3 sprísňujú trest pri spáchaní ako člen organizovanej skupiny, pri spôsobení značnej škody alebo škody veľkého rozsahu, pri úmysle získať značný prospech alebo prospech veľkého rozsahu, a napokon osobitne pri spáchaní verejným činiteľom (odsek 3 písm. a) — postavenie verejného činiteľa tu zakladá prísnejší postih, keďže zneužitie úradného postavenia na neoprávnené odpočúvanie a zaznamenávanie súkromných prejavov predstavuje obzvlášť závažný zásah do dôvery občanov vo výkon verejnej moci.
 
-**Citácia z odôvodnenia NS SR (dolovaná, nekurátorská):**
+**Trestné oznámenie a právny záujem autorky filmu.** V spore o ochranu osobnosti autorka filmu odôvodnila opakované oznámenie o vstupe na stranu vysielateľa aj trestným oznámením na neznámeho páchateľa podľa § 377 (bod 7). Okresný súd považoval samotné oznámenie za nedostatočné (bod 11). Najvyšší súd vytkol odvolaciemu súdu, že opomenul dôvody z prvého podania, na ktoré autorka výslovne odkázala. Už žaloba pripisovala tvorcom protiprávne konanie. Neúspech vysielateľa tak mohol zasiahnuť aj do práv autorky a dať podnet na skúmanie jej trestnoprávnej zodpovednosti. Dovolací súd zrušil uznesenie a vec vrátil na ďalšie konanie (body 23 až 26). O naplnení znakov § 377 nerozhodol.
 
-- *NS SR* ECLI ECLI:SK:NSSR:2016:1411213987.1, 2016-11-22
-  > „nemá právny záujem na výsledku konania, keďže na osvedčenie tohto právneho záujmu nie je postačujúce to, že žalobkyňa podala trestné oznámenie na neznámeho páchateľa pre trestný čin porušenia dôvernosti ústneho prejavu a iného prejavu osobnej povahy podľa § 377 Trestného zákona."
-- *NS SR* sp. zn. 6 Cdo 181/2015, 2016-11-22
-  > „Takto rozhodol majúc za to, že Z. nemá právny záujem na výsledku konania, keďže na osvedčenie tohto právneho záujmu nie je postačujúce to, 4 6 Cdo 181/2015 že žalobkyňa podala trestné oznámenie na neznámeho páchateľa pre trestný čin porušenia dôvernosti ústneho prejavu a iného prejavu osobnej povahy podľa § 377 Trestného zákona."
-- *NS SR* sp. zn. 3Tdo/72/2017, 2017-12-13
-  > „K vyjadreniu prokurátora zaslal svoje vyjadrenie obvinený, v ktorom znovu vyhodnotil skutkový stav a zopakoval svoju obranu, že konal v krajnej núdzi, a preto nemohol spáchať trestný čin marenia výkonu úradného rozhodnutia podľa § 348 ods. 1 písm. d) Trestného zákona.Najvyšší súd Slovenskej republiky ako dovolací súd (§ 377 Trestného poriadku) pred vydaním rozhodnutia o dovolaní skúmal procesné podmienky pre podanie dovolania a zistil, že dovolanie bolo podané proti prípustnému rozhodnutiu (§ 368 ods. 2 písm. h) Trestného poriadku), bolo podané prostredníctvom obhajcu (§ 373 ods. 1 Trestného poriadku), osobou oprávnenou (§ 369 ods. 2 písm. b) Trestného poriadku), v zákonnej lehote (§ 370 ods. 1 Trestného poriadku), na súde, ktorý rozhodol v prvom stupni (§ 370 ods. 3 Trestného poriadku), že dovolanie spĺňa obligatórne obsahové náležitosti dovolania (§ 374 ods. 1, ods. 2 Trestného poriadku) a že obvinený pred podaním dovolania využil svoje právo podať riadny opravný prostriedok (§ 372 ods. 1 Trestného poriadku).Najvyšší súd zistil, že dovolanie obvineného F."
-
+*NS SR, uznesenie zo dňa 22. 11. 2016, [6Cdo/181/2015](https://www.nsud.sk/ws/opendata.php?getDecision&id=153702), ECLI:SK:NSSR:2016:1411213987.1.*

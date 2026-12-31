@@ -46,16 +46,13 @@ Základná skutková podstata všeobecného ohrozenia chráni súčasne život a
 
 Odsek 2 obsahuje kvalifikované znaky viazané na závažnejší spôsob konania, spáchanie na chránenej osobe, osobitný motív alebo úmysel zmariť či sťažiť uplatnenie základných práv a slobôd inej osoby — posledný znak smeruje typicky proti činom motivovaným snahou zabrániť niekomu vo výkone jeho ústavných práv. Odseky 3 a 4 postupne sprísňujú trestnú sadzbu podľa spôsobeného následku (ťažká ujma na zdraví alebo smrť, násobené pri viacerých poškodených) a podľa okolnosti spáchania ako člen nebezpečného zoskupenia alebo za krízovej situácie — najprísnejšia sadzba (dvadsať až dvadsaťpäť rokov alebo doživotie) je vyhradená pre najzávažnejšie následky alebo spáchanie za krízovej situácie.
 
-**Citácia z odôvodnenia NS SR (dolovaná, nekurátorská):**
+**Ohrozenie spiacich osôb pri požiari.** Krajský súd ponechal v platnosti výrok o vine za úmyselné všeobecné ohrozenie. Požiar zasiahol aj priľahlú chatrč, v ktorej spali ľudia. Včasné varovanie zabránilo ujme na zdraví. Pri hodnotení príčin požiaru súd porovnal výpovede s výsledkami zisťovania hasičov.
 
-- *NS SR* ECLI ECLI:SK:NSSR:2020:5018010035.1, 2020-05-19
-  > „č. vo výkone trestu odňatia slobody v Ústave na výkon testu odňatia slobody Dubnica nad Váhom, štátny občan Slovenskej republiky, uznaný za vinného pre prečin prechovávania omamnej a psychotropnej látky a jedu podľa § 284 ods. 1, ods. 3 českého Trestného zákona na skutkovom základe uvedenom v citovanom rozsudku a bol odsúdený na trest odňatia slobody v trvaní 1 (jeden) rok a 3 (tri) mesiace, z ktorého má vykonať ešte 336 (tristotridsaťšesť) dní na území Slovenskej republiky."
-- *NS SR* ECLI ECLI:SK:NSSR:2017:7611010972.1, 2017-03-14
-  > „pre obzvlášť závažný zločin všeobecného ohrozenia podľa § 284 ods. 1 písm. a/, ods. 2 písm. c/ Trestného zákona a iné, o dovolaní obvinených T."
-- *NS SR* sp. zn. 6 Tdo 49/2016, 2017-03-14
-  > „pre obzvlášť závažný zločin všeobecného ohrozenia podľa § 284 ods. 1 písm. a/, ods. 2 písm. c/ Trestného zákona a iné, o dovolaní obvinených D."
-- *NS SR* ECLI ECLI:SK:NSSR:2018:8114010459.1, 2018-10-29
-  > „S poukazom na uvedené skutočnosti v podanom dovolaní obvinený navrhol, aby dovolací súd rozhodol, že rozsudkom Krajského súdu v Prešove z 29. septembra 2015, sp. zn. 5To/16/2015 a konaním, ktoré mu predchádzalo, bol porušený zákon v ustanoveniach § 322 ods. 3 Trestného poriadku, § 284 ods. 2 Trestného poriadku a § 172 ods. 1 písm. a), písm. c), písm. d) Trestného zákona a ods. 2 písm. c) Trestného zákona, § 138 písm. b), písm. j) Trestného zákona v neprospech obvineného C."
+*Krajský súd v Košiciach, rozsudok zo dňa 27. 3. 2013, [4To/20/2013](https://obcan.justice.sk/content/public/item/219d75c3-3f4a-4342-adf8-7521e328d75d), ECLI:SK:KSKE:2013:7611010972.1.*
+
+**Odchod pred rozšírením požiaru.** Najvyšší súd pri preskúmaní námietky nedbanlivosti akceptoval záver o nepriamom úmysle vo vzťahu k podpáleniu obývanej chatrče. Za rozhodujúcu pre zmenu právneho posúdenia nepovažoval okolnosť, že obvinení už neboli na mieste, keď chatrč začala horieť.
+
+*NS SR, uznesenie zo dňa 14. 3. 2017, [6Tdo/49/2016](https://www.nsud.sk/ws/opendata.php?getDecision&id=148239), ECLI:SK:NSSR:2017:7611010972.1.*
 
 ### § 285 — Všeobecné ohrozenie z nedbanlivosti
 
@@ -77,16 +74,9 @@ Odsek 2 obsahuje kvalifikované znaky viazané na závažnejší spôsob konania
 
 Nedbanlivostná forma všeobecného ohrozenia dopĺňa úmyselnú skutkovú podstatu § 284 pre prípady, keď páchateľ nebezpečnú situáciu nespôsobil úmyselne, ale z nedbanlivosti — teda z nedostatočnej opatrnosti pri činnosti, ktorá takéto nebezpečenstvo môže vyvolať. Základná sadzba je citeľne miernejšia než pri úmyselnej forme (do jedného roka), čo odráža nižšiu mieru zavinenia. Odseky 2 až 4 potom stupňujú trest podľa závažnosti spôsobu konania a podľa spôsobeného následku — spôsobenie značnej škody alebo ťažkej ujmy na zdraví či smrti (odsek 3), resp. ťažkej ujmy na zdraví viacerých osôb alebo smrti viacerých osôb (odsek 4), pričom platí zásada zmiešaného zavinenia (úmysel či nedbanlivosť pri spôsobení nebezpečenstva, nedbanlivosť postačuje aj vo vzťahu k ťažšiemu následku).
 
-**Citácia z odôvodnenia NS SR (dolovaná, nekurátorská):**
+**Vybočenie autobusu z diaľnice.** Pri preskúmaní kvalifikácie podľa ods. 1, 2 a 4 vychádzal súd z nepozornosti vodiča, ktorý zišiel s autobusom mimo diaľnice, kde sa vozidlo prevrátilo. V skutku rozlíšil nedbanlivostné spôsobenie všeobecného nebezpečenstva, porušenie dôležitej povinnosti pri preprave osôb a následky v podobe úmrtí a ťažkých zranení viacerých ľudí. Argumentáciu o mikrospánku ako stave vylučujúcom zavinenie posúdil v tomto dovolaní ako pokus zmeniť skutkový základ.
 
-- *NS SR* ECLI ECLI:SK:NSSR:2019:2115010617.1, 2019-09-25
-  > „Z vyššie uvedeného vyplýva, že skutková veta tak, ako bola ustálená, obsahuje všetky zákonné znaky trestného činu - prečinu všeobecného ohrozenia podľa § 285 ods. 1, ods. 2, ods. 4 Trestného zákona s poukazom na § 138 písm. h) Trestného zákona z ktorého bol obvinený uznaný za vinného a jeho konanie bolo správne právne posúdené v súlade s príslušnými ustanoveniami hmotného práva."
-- *NS SR* ECLI ECLI:SK:NSSR:2021:4614010015.1, 2021-04-20
-  > „Vzhľadom na uvedené skutočnosti minister spravodlivosti navrhol, aby Najvyšší súd Slovenskej republiky podľa § 386 ods. 1 Trestného poriadku vyslovil, že uznesením Krajského súdu v Nitre z 30. januára 2018, sp. zn. 4To/5/2018, a konaním, ktoré mu predchádzalo, bol porušený zákon v ustanoveniach § 319 Trestného poriadku, § 285 písm. a) Trestného poriadku a § 277 ods. 1, ods. 4 Trestného zákona v prospech obvineného W."
-- *NS SR* ECLI ECLI:SK:NSSR:2020:4115010093.2, 2020-04-16
-  > „Vzhľadom na absenciu konania obvineného spočívajúcu v zadržaní a neodvedení určenému príjemcovi splatnej dane, ako aj úmyslu zadovážiť sebe alebo inému neoprávnený prospech, nesprávne dospel k záveru o nenaplnení skutkovej podstaty trestného činu neodvedenia dane podľa § 277 ods. 1, ods. 4 Trestného zákona a obvineného spod obžaloby prokurátorky podľa § 285 písm. b) Trestného poriadku oslobodil."
-- *NS SR* ECLI ECLI:SK:NSSR:2019:2115011785.1, 2019-06-12
-  > „stupňa zistí, že takto upravený skutok nenapĺňa žiadne zákonné znaky iného trestného činu uvedeného v osobitnej časti Trestného zákona, bude musieť zvážiť postup podľa § 285 Tr. por. V skutkovej vete nie je uvedené množstvo účinnej látky (THC), z toho dôvodu je možné vychádzať iba zo zistenia, že zaistená zelená zmes, v menšom množstve usušená a vo väčšom množstve dosušená pochádza z rastliny rodu Cannabis."
+*NS SR, uznesenie zo dňa 25. 9. 2019, [3Tdo/20/2019](https://www.nsud.sk/ws/opendata.php?getDecision&id=129395), ECLI:SK:NSSR:2019:2115010617.1.*
 
 ### § 286 — Poškodzovanie a ohrozovanie prevádzky všeobecne prospešného zariadenia
 
@@ -122,17 +112,6 @@ Nedbanlivostná forma všeobecného ohrozenia dopĺňa úmyselnú skutkovú pods
 
 Skutková podstata chráni plynulú prevádzku vymenovaných verejnoprospešných zariadení — telekomunikačných, poštových, dopravných, protipožiarnych a protipovodňových, energetických, vodárenských a kanalizačných, podmorských káblov a potrubí, obranných zariadení, lesohospodárskych stavieb a zariadení a napokon aj akéhokoľvek podobného všeobecne prospešného zariadenia (písm. h ako zvyšková klauzula). Skutková podstata je dokonaná už samotným ohrozením prevádzky, prípadne odstránením alebo znefunkčnením zákazovej či príkazovej dopravnej značky (písm. a), nevyžaduje sa teda vznik poruchy prevádzky ako takej — tá je kvalifikačným znakom podľa odseku 2 spolu so spáchaním za krízovej situácie.
 
-**Citácia z odôvodnenia NS SR (dolovaná, nekurátorská):**
-
-- *NS SR* ECLI ECLI:SK:NSSR:2014:4012200696.1, 2014-06-10
-  > „Zdôraznila, že pokiaľ spôsobila poškodenie odpadkového koša, tak toto nie je všeobecne prospešné zariadenie, nakoľko všeobecne prospešné zariadenia sú striktne vymenované v § 286 Trestného zákona a sú východiskom aj pri posudzovaní priestupkov a ani judikatúra nerozširuje okruh všeobecne prospešných zariadení o „odpadkový kôš" ale hovorí len o zložitejšom technickom zariadení, čo „odpadkový kôš" určite nie je."
-- *NS SR* sp. zn. 4 Tost 11/2012, 2012-04-03
-  > „bol Úradom verejnej prokuratúry v Poľsku 23. septembra 2011, sp. zn. III KOP 155/11, vydaný európsky zatýkací rozkaz za účelom jeho vydania na výkon trestu odňatia slobody, ktorý mu bol uložený rozsudkom Krajského súdu WROCLAW-SRODMIESCIE zo dňa 21. septembra 2004, sp. zn. V K1494/04, 3 4 Tost 11/2012 pre trestný čin podvodu, použitia falošného dokladu a falšovania podľa § 297 ods. 1, § 286 ods. 1, § 270 ods. 1 a § 11 ods. 2 Poľského Trestného zákona vo výmere dvanásť mesiacov."
-- *NS SR* sp. zn. 3 Tdo 16/2009, 2009-04-22
-  > „uznaný za vinného zo spáchania zločinu poškodzovania a ohrozenia prevádzky všeobecne prospešného zariadenia spolupáchateľstvom podľa § 20, § 286 ods. 1 písm. a/, ods. 2 písm. a/ Trestného zákona (ďalej len Tr. zák.), v jednočinnom súbehu s pokračovacím prečinom krádeže spolupáchateľstvom podľa § 20, § 212 ods. 1 Tr. zák., ktorých sa mal dopustiť na tom skutkovom základe, že: - dňa 16. novembra 2007 o 16,30 hod."
-- *NS SR* ECLI ECLI:SK:NSSR:2020:6112010674.2, 2020-08-18
-  > „podľa § 285 písm. c) Trestného poriadku oslobodil spod bodu 3) obžaloby prokurátorky Generálnej prokuratúry Slovenskej republiky z 21. júna 2012, sp. zn. XIV Gv 16/11, pre skutok kvalifikovaný ako zločin krádeže podľa § 212 ods. 2 písm. a), ods. 4 písm. a) Trestného zákona, s poukazom na § 138 písm. i) Trestného zákona, prečin poškodzovania a ohrozovania prevádzky všeobecne prospešného zariadenia podľa § 286 ods. 1 písm. a) Trestného zákona a prečin poškodzovania cudzej veci podľa § 245 ods. 1 Trestného zákona, pretože nebolo dokázané, že skutok spáchal obvinený."
-
 ### § 287 — Poškodenie geodetického bodu
 
 > **§ 287**
@@ -142,17 +121,6 @@ Skutková podstata chráni plynulú prevádzku vymenovaných verejnoprospešnýc
 **Výklad:**
 
 Samostatná skutková podstata chráni body geodetickej, nivelačnej a gravimetrickej siete, ktoré tvoria základ geodetických, kartografických a katastrálnych meraní na území štátu. Zničenie alebo znefunkčnenie takto zreteľne označenej značky je trestné bez ohľadu na vznik akéhokoľvek všeobecného nebezpečenstva — ide o ochranu funkčnosti štátneho meračského systému ako takého, nie o postih hromadne nebezpečného konania.
-
-**Citácia z odôvodnenia NS SR (dolovaná, nekurátorská):**
-
-- *NS SR* ECLI ECLI:SK:NSSR:2021:9520100090.1, 2021-04-27
-  > „Podľa § 287 ods. 1 Trestného zákona bola obžalovanému uložená povinnosť nahradiť škodu poškodeným C."
-- *NS SR* ECLI ECLI:SK:NSSR:2019:7614010530.1, 2019-04-16
-  > „Podľa § 287 ods. 1 Trestného zákona súd obvineného zaviazal zaplatiť poškodenej E."
-- *NS SR* sp. zn. 2Tdo/24/2019, 2019-04-16
-  > „Podľa § 287 ods. 1 Trestného zákona súd obvineného zaviazal zaplatiť poškodenej E."
-- *NS SR* ECLI ECLI:SK:NSSR:2018:5916010129.1, 2018-12-05
-  > „Podľa § 287 ods. 1 Trestného zákona (správne malo byt' uvedené Trestného poriadku) súd obvinenému uložil povinnosť nahradiť škodu poškodenému G."
 
 ### § 288 — Ohrozenie prevádzky všeobecne prospešného zariadenia z nedbanlivosti
 
@@ -164,16 +132,13 @@ Samostatná skutková podstata chráni body geodetickej, nivelačnej a gravimetr
 
 Nedbanlivostná forma skutkovej podstaty podľa § 286 s dvoma odlišnosťami — jednak podstatne miernejšou trestnou sadzbou (do šiestich mesiacov), jednak vecným vylúčením konania spočívajúceho v odstránení či znefunkčnení zvislej dopravnej značky zákazovej alebo príkazovej, ktoré z nedbanlivosti trestné nie je (takéto konanie je typicky úmyselné, prípadne postihnuteľné v priestupkovom konaní).
 
-**Citácia z odôvodnenia NS SR (dolovaná, nekurátorská):**
+**Od trestného stíhania k priestupkovému konaniu.** Po pretrhnutí podzemného kábla pri výkope sa začalo trestné stíhanie podľa § 288. Uznesenie o vznesení obvinenia bolo zrušené a vec bola postúpená na prejednanie priestupku. Najvyšší súd preskúmaval rozhodnutie o priestupku. Jeho výhrady k dokazovaniu zavinenia sa týkali tohto konania.
 
-- *NS SR* sp. zn. 3Ndt/34/2017, 2017-12-06
-  > „pre prečin krádeže podľa § 212 ods. 1, ods. 3 písm. b/ Trestného zákona a prečin poškodzovania a ohrozovania prevádzky všeobecne prospešného zariadenia podľa § 288 Trestného zákona, ktorých sa mal dopustiť na skutkovom základe, žedňa 01. marca 2017 v čase od 11:20 hod."
-- *NS SR* ECLI ECLI:SK:NSSR:2016:1011201354.1, 2016-02-29
-  > „Z pripojeného administratívneho spisu vyplýva, že vo veci prečinu poškodzovania a ohrozovania prevádzky všeobecne prospešného zariadenia podľa § 288 Trestného zákona, začalo na základe uznesenia č. ČVS:ORP-789/BO-KS-2010 zo dňa 28.06.2010 trestné stíhanie."
-- *NS SR* sp. zn. 5Sžo/67/2014, 2016-02-29
-  > „Z pripojeného administratívneho spisu vyplýva, že vo veci prečinu poškodzovania a ohrozovania prevádzky všeobecne prospešného zariadenia podľa § 288 Trestného zákona, začalo na základe uznesenia č. ČVS:ORP-789/BO-KS-2010 zo dňa 28.06.2010 trestné stíhanie."
-- *NS SR* sp. zn. 5 Tdo 51/2012, 2012-09-06
-  > „Podľa § 288 ods. 1 Tr. por. (mylne sa v rozsudku uvádza Trestného zákona) bola poškodená A."
+*NS SR, rozsudok zo dňa 29. 2. 2016, [5Sžo/67/2014](https://www.nsud.sk/ws/opendata.php?getDecision&id=161942), ECLI:SK:NSSR:2016:1011201354.1.*
+
+**Odseknutie prepojovacích lán na železnici.** Okresný súd v Žiari nad Hronom uviedol v skutkovej vete, že po odseknutí sedemnástich medených lán došlo k obsadeniu koľajového obvodu. Popri krádeži posúdil konanie aj ako ohrozenie prevádzky z nedbanlivosti podľa § 288. Zjednodušené vyhotovenie rozsudku neobsahuje odôvodnenie, preto z neho nemožno vyčítať, ako súd dokazoval nedbanlivosť.
+
+*Okresný súd Žiar nad Hronom, rozsudok zo dňa 11. 4. 2018, [2T/149/2017](https://obcan.justice.sk/content/public/item/3cf90e49-d3a8-47c0-8702-9c7269357aeb), ECLI:SK:OSZH:2018:6417010400.1.*
 
 ### § 289 — Ohrozenie pod vplyvom návykovej látky
 
@@ -201,16 +166,45 @@ Základná skutková podstata postihuje výkon zamestnania alebo inej činnosti 
 
 Odsek 3 zavádza tri samostatné kvalifikačné okolnosti, ktoré zvyšujú trestnú sadzbu na dva roky: recidívu (písm. a a b — predchádzajúce odsúdenie alebo postih za obdobný čin v priebehu predchádzajúcich dvadsiatich štyroch mesiacov) a spôsobenie ublíženia na zdraví alebo väčšej škody na cudzom majetku, čo aj z nedbanlivosti (písm. c). Odsek 4 potom postihuje najprísnejšie prípady výkonu obzvlášť nebezpečných činností pod vplyvom návykovej látky, s výslovným príkladom vedenia prostriedku hromadnej prepravy, teda situácií, kde ohrozenie veľkého počtu osôb je bezprostredne pravdepodobné.
 
-**Citácia z odôvodnenia NS SR (dolovaná, nekurátorská):**
+**Skutková veta a výrok o treste.** Najvyšší súd odlíšil skoršie odsúdenie ako zákonný znak činu podľa § 289 ods. 3 písm. a) od odsúdení rozhodujúcich v posudzovanej veci len pre výmeru zákazu činnosti podľa § 61 ods. 5. Tie sa týkali výroku o treste. Súd preto nepovažoval za potrebné uviesť ich v skutkovej vete výroku o vine.
 
-- *NS SR* ECLI ECLI:SK:NSSR:2021:2318011260.1, 2021-02-23
-  > „Z vyššie uvedeného vyplýva, že skutková veta tak, ako bola ustálená, obsahuje všetky zákonné znaky trestných činov - prečinu ohrozenia pod vplyvom návykovej látky podľa § 289 ods. 1, ods. 3 písm. a) Trestného zákona v jednočinnom súbehu s prečinom marenia výkonu úradného rozhodnutia podľa § 348 ods. 1 písm. d) Trestného zákona, z ktorých bol obvinený J."
-- *NS SR* ECLI ECLI:SK:NSSR:2020:6117010519.1, 2020-01-28
-  > „Vychádzajúc z uvedenej judikatúry Európskeho súdu pre ľudské práva a Najvyššieho súdu Slovenskej republiky, sa dovolací súd ani v prejednávanej veci nemohol stotožniť s presvedčením obvineného o protiústavnosti aplikovaného § 289 ods. 2 Trestného zákona."
-- *NS SR* sp. zn. 2Tdo/55/2019, 2019-09-10
-  > „Z tohto dôvodu obvinený navrhol, aby Najvyšší súd Slovenskej republiky ako súd dovolací podľa § 368 ods. 1 Trestného poriadku rozsudkom vyslovil, že trestným rozkazom Okresného súdu Košice I z 27. decembra 2013, sp. zn. 0T/208/2013, bol porušený zákon v ustanovení § 289 ods. 1 Trestného zákona v neprospech obvineného R. R.."
-- *NS SR* ECLI ECLI:SK:NSSR:2019:6217010102.1, 2019-06-18
-  > „V súvislosti s touto námietkou najvyšší súd poukazuje na skutočnosť, že dovolateľ bol prvostupňovým súdom uznaný za vinného z prečinu ohrozenia pod vplyvom návykovej látky podľa § 289 ods. 1 Trestného zákona na podklade usvedčujúcej výpovede priameho svedka incidentu L."
+*NS SR, uznesenie zo dňa 16. 10. 2018, [2Tdo/46/2018](https://www.nsud.sk/ws/opendata.php?getDecision&id=134514), ECLI:SK:NSSR:2018:2517010005.1.*
+
+**Porovnanie so skoršou skutkovou podstatou.** Obvinený poukazoval na rozdiel medzi názvom trestného činu opilstva a názvom trestného činu podľa § 289. Najvyšší súd skúmal, aké konanie sa v rokoch 1976 až 1978 postihovalo podľa vtedajšieho § 201. Vedenie motorového vozidla pod vplyvom alkoholu v posudzovaných prípadoch podľa neho zodpovedalo konaniu zahrnutému v § 289. Rozdiel v názvoch preto sám osebe nevylučoval zohľadnenie skorších odsúdení pri ukladaní zákazu činnosti.
+
+*NS SR, uznesenie zo dňa 23. 3. 2017, [5Tdo/10/2017](https://www.nsud.sk/ws/opendata.php?getDecision&id=148079), ECLI:SK:NSSR:2017:1413000255.1.*
+
+**Predmet dokazovania pri odmietnutí vyšetrenia.** Vodič odmietol dychovú skúšku aj lekárske vyšetrenie spojené s odberom krvi, hoci vyšetrenie nepredstavovalo nebezpečenstvo pre jeho zdravie. Pre posúdenie podľa § 289 ods. 2 preto súd nepovažoval za potrebné dokazovať, či pred jazdou požil návykovú látku. Pri námietke sebaobviňovania rozlíšil aktívne prispievanie k vlastnému usvedčeniu a strpenie odberu vzorky. Zdôraznil aj hranicu primeranosti donútenia.
+
+*NS SR, uznesenie zo dňa 28. 1. 2020, [2Tdo/43/2019](https://www.nsud.sk/ws/opendata.php?getDecision&id=127669), ECLI:SK:NSSR:2020:6117010519.1.*
+
+**Služobné následky odsúdenia vodiča.** Pri preskúmaní prepustenia profesionálneho vojaka súd vychádzal z právoplatného odsúdenia podľa odseku 1. Vedenie vozidla po požití alkoholu za zistených okolností vyhodnotil ako konanie najmenej v nepriamom úmysle. Práve úmyselná povaha prečinu mala význam pre posúdenie bezúhonnosti podľa vtedajšieho zákona č. 346/2005 Z. z.
+
+*NS SR, rozsudok zo dňa 8. 6. 2016, [4Sžo/113/2015](https://www.nsud.sk/ws/opendata.php?getDecision&id=157713), ECLI:SK:NSSR:2016:5014200668.1.*
+
+**Vedenie mopedu zo zadnej časti sedadla.** Podľa okresného súdu sa na riadení mohli podieľať dve osoby. Z výpovedí a záznamu jazdy vyvodil, že osoba sediaca vzadu držala vonkajšiu časť riadidiel pri plyne a brzde až takmer do zastavenia a ovplyvňovala smer i rýchlosť. Pri dychovej skúške jej namerali 0,96 mg/l. Súd prihliadol aj na odsúdenie za taký čin v predchádzajúcich 24 mesiacoch.
+
+*Okresný súd Galanta, rozsudok zo dňa 29. 3. 2019, [31T/131/2018](https://obcan.justice.sk/content/public/item/be0cab71-8a06-46ee-9156-6efdc8ac12a9), ECLI:SK:OSGA:2019:2318011260.4.*
+
+**Postih druhého jazdca v priestupkovom konaní.** Krajský súd nepovažoval pokutu uloženú osobe sediacej vpredu za prekážku posúdenia trestnej zodpovednosti osoby sediacej za ňou. Zhodné pozorovania policajtov, podporené kamerovým záznamom a skoršou výpoveďou druhého jazdca, podľa súdu preukazovali spoločné riadenie mopedu napriek tomu, že nebol určený pre dve osoby.
+
+*Krajský súd v Trnave, uznesenie zo dňa 9. 1. 2020, [5To/89/2019](https://obcan.justice.sk/content/public/item/4790a520-b8f6-4124-b68e-962f4e7bf7fa), ECLI:SK:KSTT:2020:2318011260.3.*
+
+**Námietka jazdy v postavení spolujazdca.** Najvyšší súd odlíšil spor o to, kto ovládal moped, od právneho posúdenia už zisteného konania. Vychádzal z opisu, podľa ktorého obvinený sediaci vzadu uchopil riadidlá, odbočil a viedol moped asi 50 metrov. Na tomto skutkovom základe považoval kvalifikáciu podľa odseku 1 a odseku 3 písm. a) za správnu.
+
+*NS SR, uznesenie zo dňa 23. 2. 2021, [4Tdo/66/2020](https://www.nsud.sk/ws/opendata.php?getDecision&id=122861), ECLI:SK:NSSR:2021:2318011260.1.*
+
+**Rozsah odmietnutia a nebezpečenstvo pre zdravie.** Vodič tvrdil, že bol ochotný poskytnúť moč. Okresný súd po dokazovaní dospel k záveru, že odmietol aj túto vzorku. Z výpovede vodiča nevyvodil zdravotné nebezpečenstvo vyšetrenia a za rozhodujúce podľa odseku 2 považoval úmyselné odmietnutie vyšetrenia po výzve.
+
+*Okresný súd Nitra, rozsudok zo dňa 14. 3. 2019, [0T/127/2018](https://obcan.justice.sk/content/public/item/4e7d3da9-d616-4de0-9218-0b1bf904f897), ECLI:SK:OSNR:2019:4118212587.6.*
+
+**Dôvod zastavenia vozidla a následná výzva.** Hliadka vozidlo zastavila pre podozrenie, že ide o hľadanú osobu. Najvyšší súd považoval zákrok za oprávnený a pri skutku opísanom vo výroku potvrdil správnosť kvalifikácie odmietnutia toxikologického vyšetrenia podľa odseku 2 po objektívnej aj subjektívnej stránke.
+
+*NS SR, uznesenie zo dňa 31. 12. 2020, [5Tdo/76/2020](https://www.nsud.sk/ws/opendata.php?getDecision&id=123031), ECLI:SK:NSSR:2020:4118212587.1.*
+
+**Zistenie totožnosti vodiča pri pozitívnej dychovej skúške.** Výsledky dvoch meraní vypovedali o alkohole v dychu. Pre spor o to, kto vozidlo viedol, NS poukázal na svedka, ktorý jazdu priamo videl. Druhá svedkyňa videla obvineného na mieste vodiča pred odchodom a o odchode sa dozvedela od manžela. Jej výpoveď mala podporný význam. NS pri odmietnutí dovolania nevykonal nové hodnotenie vierohodnosti.
+
+*NS SR, uznesenie zo dňa 18. 6. 2019, [4Tdo/21/2019](https://www.nsud.sk/ws/opendata.php?getDecision&id=130387), ECLI:SK:NSSR:2019:6217010102.1.*
 
 ### § 290 — Porušovanie povinnosti pri hrozivej tiesni
 
@@ -330,13 +324,6 @@ Doplnková skutková podstata k § 291 postihuje šírenie nepravdivých inform�
 
 Samostatná skutková podstata postihuje zmocnenie sa vzdušného dopravného prostriedku alebo jeho neoprávnené použitie (ak bol páchateľovi zverený, napríklad ako členovi posádky), a to konkrétne na účel jeho zavlečenia do cudziny — ide teda o kvalifikovaný účelový znak, ktorý ju odlišuje od všeobecnejšieho ohrozenia bezpečnosti podľa § 291. Základná sadzba je prísna už sama osebe (sedem až pätnásť rokov), a ak páchateľ týmto konaním spôsobí smrť, trest sa zvyšuje až na pätnásť až dvadsaťpäť rokov alebo doživotie.
 
-**Citácia z odôvodnenia NS SR (dolovaná, nekurátorská):**
-
-- *NS SR* ECLI ECLI:SK:NSSR:2016:7512010698.1, 2016-07-13
-  > „Navrhol preto, aby Najvyšší súd Slovenskej republiky vyslovil, že uznesením Okresného súdu Košice - okolie, sp. zn. 3T/166/2012, zo dňa 19. novembra 2014 a konaním, ktoré mu predchádzalo, bol porušený zákon v ustanovení § 293 ods. 6 Trestného poriadku a § 50 ods. 4 Trestného zákona, v neprospech obvineného Y."
-- *NS SR* sp. zn. 6 Tdo 95/2015, 2016-07-13
-  > „Navrhol preto, aby Najvyšší súd Slovenskej republiky vyslovil, že uznesením Okresného súdu Košice - okolie, sp. zn. 3T/166/2012, zo dňa 19. novembra 2014 a konaním, ktoré mu predchádzalo, bol porušený zákon v ustanovení § 293 ods. 6 Trestného poriadku a § 50 ods. 4 Trestného zákona, v neprospech obvineného R. H."
-
 ### § 294 — Nedovolené ozbrojovanie a obchodovanie so zbraňami (strelivo a strelné zbrane)
 
 > **§ 294**
@@ -369,16 +356,25 @@ Odsek 1 postihuje neoprávnenú manipuláciu so strelivom (výroba, dovoz, vývo
 
 Odsek 4 obsahuje pozoruhodnú legislatívno-technickú zvláštnosť: normatívna veta ("Odňatím slobody na štyri roky až desať rokov sa páchateľ potrestá, ak spácha čin uvedený v odseku 1, 2 alebo 3.") je vo zdroji ukončená bodkou už pred výpočtom písmen a) až c) (závažnejší spôsob konania, osobitný motív, väčší rozsah), čo je odchýlka od bežnej redakčnej praxe v ostatných ustanoveniach tejto hlavy, kde veta pred výpočtom pokračuje spojkou; táto anomália sa v citovanom texte ponecháva bez domýšľania. Vecne ide o kvalifikované okolnosti zvyšujúce trest na štyri až desať rokov. Odsek 5 potom postihuje najzávažnejšie formy — spáchanie ako člen nebezpečného zoskupenia, vo veľkom rozsahu alebo za krízovej situácie — sadzbou osem až pätnásť rokov.
 
-**Citácia z odôvodnenia NS SR (dolovaná, nekurátorská):**
+**Neznalosť predpisu, na ktorý odkazuje trestný zákon.** Pri zadovážení a následnom držaní nájdeného streliva bez povolenia Najvyšší súd prevzal záver krajského súdu, že neznalosť mimotrestných noriem, na ktoré Trestný zákon odkazuje, sa posudzuje ako neznalosť samotného Trestného zákona. V tejto veci išlo o predpis o strelných zbraniach a strelive. Súd potvrdil právnu kvalifikáciu podľa ods. 1 a konštatoval nepriamy úmysel.
 
-- *NS SR* ECLI ECLI:SK:NSSR:2017:4615010278.1, 2017-09-27
-  > „V tejto súvislosti najvyšší súd uvádza, že popísanému skutkovému stavu plne zodpovedá právny záver vyjadrený v posúdení skutku ako prečinu porušovania domovej slobody podľa § 194 ods. 1, ods. 2 písm. b/ Trestného zákona a prečinu nedovoleného ozbrojovania a obchodovania so zbraňami podľa § 294 ods. 1 Trestného zákona."
-- *NS SR* sp. zn. 3Tdo/17/2017, 2017-09-27
-  > „V tejto súvislosti najvyšší súd uvádza, že popísanému skutkovému stavu plne zodpovedá právny záver vyjadrený v posúdení skutku ako prečinu porušovania domovej slobody podľa § 194 ods. 1, ods. 2 písm. b/ Trestného zákona a prečinu nedovoleného ozbrojovania a obchodovania so zbraňami podľa § 294 ods. 1 Trestného zákona."
-- *NS SR* ECLI ECLI:SK:NSSR:2016:1112010005.1, 2016-10-26
-  > „Najvyšší súd k týmto výhradám obvineného z obsahu predloženého spisového materiálu zistil, že proti obvinenému sa viedlo trestné stíhanie pre pokus obzvlášť závažného zločinu vraždy podľa § 14 ods. 1 k § 145 ods. 1 Trestného zákona a zločinu nedovoleného ozbrojovania a obchodovania so zbraňami podľa § 294 ods. 1, ods. 2 Trestného zákona."
-- *NS SR* sp. zn. 3 Tdo/70/2016, 2016-10-26
-  > „Najvyšší súd k týmto výhradám obvineného z obsahu predloženého spisového materiálu zistil, že proti obvinenému sa viedlo trestné stíhanie pre pokus obzvlášť závažného zločinu vraždy podľa § 14 ods. 1 k § 145 ods. 1 Trestného zákona a zločinu nedovoleného ozbrojovania a obchodovania so zbraňami podľa § 294 ods. 1, ods. 2 Trestného zákona."
+*NS SR, uznesenie zo dňa 27. 9. 2017, [3Tdo/17/2017](https://www.nsud.sk/ws/opendata.php?getDecision&id=144151), ECLI:SK:NSSR:2017:4615010278.1.*
+
+**Zadováženie a prechovávanie zbrane a streliva.** Popri pokuse vraždy rozsudok osobitne opisoval kúpu a prechovávanie pištole so zásobníkom a nábojmi bez oprávnenia až do jej použitia pri útoku. Najvyšší súd považoval takto vymedzený skutok za zodpovedajúci znakom činu podľa odsekov 1 a 2. Výrok o vine zostal pri obnove týkajúcej sa trestu nedotknutý.
+
+*NS SR, uznesenie zo dňa 26. 10. 2016, [3Tdo/70/2016](https://www.nsud.sk/ws/opendata.php?getDecision&id=174853), ECLI:SK:NSSR:2016:1112010005.1.*
+
+**Strelivo v súbehu s prípravou iného zločinu.** Nový výrok odvolacieho súdu odlíšil držbu streliva a jeho zadováženie pre iného bez povolenia podľa odseku 1 od konania týkajúceho sa hromadne účinnej zbrane podľa § 295 ods. 1 písm. a). Pri oboch trestných činoch prvostupňový súd prijal vyhlásenie o vine. Odvolací súd výslovne uviedol, že v tejto nenapadnutej časti vinu nepreskúmaval.
+
+*NS SR, rozsudok zo dňa 26. 2. 2020, [3To/12/2019](https://www.nsud.sk/ws/opendata.php?getDecision&id=127468), ECLI:SK:NSSR:2020:9519100067.2.*
+
+**Oddelené posúdenie zbrane a streliva.** V skutkoch prevzatých dovolacím súdom boli samostatne opísané neoprávnené zadováženie a prechovávanie streliva a neoprávnené zadováženie a prechovávanie upravenej zbrane. Odsúdenie zahŕňalo prečin podľa odseku 1 aj zločin podľa odseku 2. Najvyšší súd pri preskúmaní zákonnosti dôkazov akceptoval použitie oboch nálezov, hoci prehliadku pôvodne nariadili v inej trestnej veci.
+
+*NS SR, uznesenie zo dňa 20. 11. 2019, [3Tdo/37/2019](https://www.nsud.sk/ws/opendata.php?getDecision&id=128585), ECLI:SK:NSSR:2019:4415010348.1.*
+
+**Námietka nefunkčnosti zaistených zbraní.** Obvinený poukazoval na zberateľský účel a žiadal posúdenie iným znalcom. Najvyšší súd vychádzal zo zistenia o funkčnosti zbraní a streliva, ktoré sa opieralo o znalecké dokazovanie. Pri tomto skutkovom základe považoval právne posúdenie podľa odsekov 1 a 2 za správne. V dovolacom konaní znalecké závery nanovo nehodnotil.
+
+*NS SR, uznesenie zo dňa 25. 2. 2016, [6Tdo/94/2015](https://www.nsud.sk/ws/opendata.php?getDecision&id=160835), ECLI:SK:NSSR:2016:6212010107.1.*
 
 ### § 295 — Nedovolené ozbrojovanie hromadne účinnými zbraňami
 
@@ -424,16 +420,13 @@ Odsek 4 obsahuje pozoruhodnú legislatívno-technickú zvláštnosť: normatívn
 
 § 295 je prísnejším náprotivkom § 294 pre kategóriu hromadne účinných zbraní — teda zbraní so schopnosťou spôsobiť hromadné škody (súhrnne aj hromadenie strelných zbraní, hromadne účinných zbraní, streliva alebo výbušnín podľa odseku 1 písm. b). Odsek 2 osobitne postihuje protipechotné míny (vo všetkých fázach od vývoja cez výrobu až po použitie) a projektovanie stavby alebo prevádzkovanie zariadenia na výrobu chemických alebo biologických zbraní — teda konanie smerujúce k vybudovaniu kapacity na výrobu zbraní hromadného ničenia. Odsek 1 už sám osebe stanovuje výrazne prísnejšiu základnú sadzbu (tri až osem rokov) než pri strelných zbraniach podľa § 294, čo odzrkadľuje vyšší stupeň spoločenskej nebezpečnosti tejto kategórie zbraní. Odseky 3 až 5 potom postupne stupňujú trest podľa rozsahu konania (väčší, značný, veľký rozsah), osobitného motívu, závažnejšieho spôsobu konania, členstva v nebezpečnom zoskupení alebo spáchania za krízovej situácie, až po najprísnejšiu sadzbu pätnásť až dvadsať rokov.
 
-**Citácia z odôvodnenia NS SR (dolovaná, nekurátorská):**
+**Vymedzenie konania vo vzťahu k zbrani.** V novom výroku odvolací súd uviedol pri odseku 1 písm. a) zadováženie a prechovávanie hromadne účinnej zbrane pre iného bez povolenia. Strelivo posúdil samostatne podľa § 294 ods. 1. Obžalovaný pri oboch činoch vyhlásil vinu a táto časť nebola napadnutá odvolaním. Sporná zostala jeho vedomosť o účele zadováženia zbrane vo vzťahu k príprave úkladnej vraždy.
 
-- *NS SR* sp. zn. 6Ndt/10/2018, 2018-05-17
-  > „pre pokračovací zločin nedovoleného ozbrojovania a obchodovania so zbraňami podľa § 295 ods. 1 písm. b/, ods. 3 písm. c/ Trestného zákona, vedenej na Okresnom súde Brezno pod sp. zn. 3T/60/2016, prebieha na Najvyššom súde Slovenskej republiky pod sp. zn. 2 Tdo 23/2018, konanie o dovolaní obvineného proti rozsudku Okresného súdu Brezno z 30. mája 2016, č.k."
-- *NS SR* ECLI ECLI:SK:NSSR:2016:9515100076.2, 2016-03-02
-  > „Z a t o sa o d s u dz u j e : Podľa § 295 ods. 5 Trestného zákona č. 300/2005 Z. z., § 41 ods. 1, ods. 2 Trestného zákona č. 300/2005 Z. z., na úhrnný trest odňatia slobody vo výmere 24 (dvadsaťštyri) rokov."
-- *NS SR* sp. zn. 3 To 14/2015, 2016-03-02
-  > „Z a t o sa o d s u dz u j e : Podľa § 295 ods. 5 Trestného zákona č. 300/2005 Z. z., § 41 ods. 1, ods. 2 Trestného zákona č. 300/2005 Z. z., na úhrnný trest odňatia slobody vo výmere 24 (dvadsaťštyri) rokov."
-- *NS SR* ECLI ECLI:SK:NSSR:2014:9513100066.5, 2014-07-22
-  > „bol podľa § 285 písm. a/ Tr. por. oslobodený spod obžaloby prokurátora Úradu špeciálnej prokuratúry Generálnej prokuratúry Slovenskej republiky zo 7. mája 2013, sp. zn. VII/I Gv 221/11-885 (spolu s iným obžalovaným) pre skutok v bode 12 obžalobou právne posúdený ako obzvlášť závažný zločin nedovoleného ozbrojovania a obchodovania so zbraňami podľa § 295 odsek 1 písmeno a/, odsek 4 písmeno a/ Trestného zákona, ktorý mali spáchať tým, že obv."
+*NS SR, rozsudok zo dňa 26. 2. 2020, [3To/12/2019](https://www.nsud.sk/ws/opendata.php?getDecision&id=127468), ECLI:SK:NSSR:2020:9519100067.2.*
+
+**Dobová sadzba a úhrnný trest.** Pri preskúmaní námietky proti výmere 24 rokov dovolací súd vychádzal zo sadzby 15 až 20 rokov podľa vtedajšieho odseku 5. V bode 23 je zachytené, ako preveril aj pre obvineného priaznivejší variant úpravy podľa § 38. Po následnom použití § 41 ods. 2 uložený úhrnný trest neprekročil ani takto vypočítanú hornú hranicu.
+
+*Ústavný súd SR, uznesenie zo dňa 5. 9. 2019, [II. ÚS 223/2019](https://www.ustavnysud.sk/docDownload/6c581d5d-2c42-4540-a4ee-add9387c390a).*
 
 ### § 296 — Založenie, zosnovanie a podporovanie zločineckej skupiny
 
@@ -445,16 +438,21 @@ Odsek 4 obsahuje pozoruhodnú legislatívno-technickú zvláštnosť: normatívn
 
 Skutková podstata samostatne postihuje organizovanú kriminalitu ako takú — nezávisle od toho, aký konkrétny trestný čin zločinecká skupina pácha, je trestné už samotné jej založenie, zosnovanie, členstvo v nej, činnosť pre ňu alebo jej podporovanie. Ide o štyri alternatívne formy účasti na zločineckej skupine, ktoré zákon stavia na roveň jednotnou trestnou sadzbou (päť až desať rokov) — dôvodom je zvýšené nebezpečenstvo trvalo organizovanej štruktúry páchania trestnej činnosti oproti individuálnemu alebo príležitostnému páchateľovi.
 
-**Citácia z odôvodnenia NS SR (dolovaná, nekurátorská):**
+**Obvinenie z členstva v skupine pri rozhodovaní o väzbe.** Najvyšší súd považoval podozrenie voči jednému z obvinených za dôvodné. Samotné vznesenie obvinenia z členstva v zločineckej skupine však na väzbu nestačilo. Súd nezistil konkrétny podklad pre obavu z ovplyvňovania vyšetrovania ani z úteku a obvineného ihneď prepustil. Rozhodoval o trvaní väzby, otázka viny zostala otvorená.
 
-- *NS SR* ECLI ECLI:SK:NSSR:2018:9513100016.1, 2018-12-18
-  > „R., a to za spáchanie zločinu zosnovania a podporovania zločineckej skupiny podľa § 296 Trestného zákona a za spáchanie zločinu neodvedenia dane a poistného podľa § 277 ods. 1 ods. 4 Trestného zákona) vykonáva Najvyšší súd Slovenskej republiky pod sp. zn. 2TdoV/13/2015, konanie o dovolaní podanom obvineným L."
-- *NS SR* ECLI ECLI:SK:NSSR:2017:9515100093.1, 2017-05-31
-  > „Najvyšší súd v tejto súvislosti konštatoval, že pohltenie právnej kvalifikácie trestného činu podielnictva trestným činom podľa § 296 Trestného zákona, resp. prednosť naposledy uvedenej kvalifikácie (pri vylúčení jednočinného súbehu trestných činov) má v tomto prípade rovnaký skutkový a právny základ ako u člena zločineckej skupiny, ako aj u osoby činnej pre túto skupinu."
-- *NS SR* sp. zn. 3To/8/2016, 2017-05-31
-  > „Najvyšší súd v tejto súvislosti konštatoval, že pohltenie právnej kvalifikácie trestného činu podielnictva trestným činom podľa § 296 Trestného zákona, resp. prednosť naposledy uvedenej kvalifikácie (pri vylúčení jednočinného súbehu trestných činov) má v tomto prípade rovnaký skutkový a právny základ ako u člena zločineckej skupiny, ako aj u osoby činnej pre túto skupinu."
-- *NS SR* sp. zn. 3Tost/13/2017, 2017-04-12
-  > „Najvyšší súd SR uvádza, ţe v trestnej veci tohto obvineného je nepochybné iba to, ţe mu bolo vznesené obvinenie v zmysle § 206 ods. 1 Trestného poriadku v bode 1/ pre zločin zaloţenia, zosnovania a podporovania zločineckej skupiny podľa § 296 Trestného zákona."
+*NS SR, uznesenie zo dňa 12. 4. 2017, [3Tost/13/2017](https://www.nsud.sk/ws/opendata.php?getDecision&id=64510).*
+
+**Neskoršie začlenenie do existujúcej skupiny.** Obžalovaný poukazoval na svoj vek v čase vzniku skupiny. Najvyšší súd odlíšil vznik skupiny v deväťdesiatych rokoch od vstupu obžalovaného v roku 2010. Pri závere o členstve sa oprel o výpovede členov, ktorí ho poznali a opísali jeho väzby v skupine.
+
+*NS SR, uznesenie zo dňa 27. 3. 2014, [5To/11/2013](https://www.nsud.sk/ws/opendata.php?getDecision&id=170657), ECLI:SK:NSSR:2014:9513100009.1.*
+
+**Činnosť pre skupinu a členstvo v nej.** Súd hodnotil miesto stretnutí skupiny, sprostredkovanie obchodu s falošnými diaľničnými nálepkami, výpovede aj odpočúvanie. Pri jednom z obžalovaných dospel k záveru, že bol prinajmenšom činný pre skupinu. Pri podvode v bode 6 vysvetlil význam tohto rozlíšenia. Prvostupňový súd skutok uňho posúdil ako spolupáchateľstvo, keďže v bode 1 nebol uznaný vinným ako člen skupiny.
+
+*NS SR, rozsudok zo dňa 28. 11. 2013, [6To/6/2013](https://www.nsud.sk/ws/opendata.php?getDecision&id=173957), ECLI:SK:NSSR:2013:9511100083.10.*
+
+**Preberanie výnosu v súvislosti s postavením v skupine.** Najvyšší súd považoval preberanie časti výnosu z trestnej činnosti iných osôb alebo nakladanie s ním za obsiahnuté v § 296, ak k nemu dochádza z dôvodu postavenia v zločineckej skupine alebo činnosti pre ňu. Pri tejto väzbe vylúčil jednočinný súbeh s vtedajším podielnictvom podľa § 231. O vine sa po zrušení rozsudku malo znova rozhodovať.
+
+*Najvyšší súd SR, uznesenie zo dňa 5. 12. 2019, [5To/6/2018](https://www.nsud.sk/ws/opendata.php?getDecision&id=128190), ECLI:SK:NSSR:2019:9515100093.7.*
 
 ### § 297 — Založenie, zosnovanie a podporovanie teroristickej skupiny
 
@@ -465,15 +463,6 @@ Skutková podstata samostatne postihuje organizovanú kriminalitu ako takú — 
 **Výklad:**
 
 Konštrukčne zrkadlí § 296, avšak vo vzťahu k teroristickej skupine a s výrazne prísnejšou trestnou sadzbou (desať až pätnásť rokov oproti piatim až desiatim rokom pri zločineckej skupine) — zákon tak zdôrazňuje mimoriadnu spoločenskú nebezpečnosť terorizmu ako motivačného a organizačného kontextu trestnej činnosti oproti bežnej organizovanej kriminalite.
-
-**Citácia z odôvodnenia NS SR (dolovaná, nekurátorská):**
-
-- *NS SR* ECLI ECLI:SK:NSSR:2021:4021200018.1, 2021-05-12
-  > „z prečinu osočovania podľa § 297 ods. 1 prvý prípad Trestného zákona Rakúskej republiky, v bode III."
-- *NS SR* sp. zn. 2 Tost 17/2011, 2011-06-21
-  > „za účelom jeho vydania na trestné stíhanie do Maďarskej republiky pre skutok kvalifikovaný ako trestný čin úverového podvodu podľa § 297/A maďarského Trestného zákona, ktorý mal spáchať tak, že ako majitelia a spoločníci spoločnosti M."
-- *NS SR* sp. zn. 4 Tost 11/2012, 2012-04-03
-  > „bol Úradom verejnej prokuratúry v Poľsku 23. septembra 2011, sp. zn. III KOP 155/11, vydaný európsky zatýkací rozkaz za účelom jeho vydania na výkon trestu odňatia slobody, ktorý mu bol uložený rozsudkom Krajského súdu WROCLAW-SRODMIESCIE zo dňa 21. septembra 2004, sp. zn. V K1494/04, 3 4 Tost 11/2012 pre trestný čin podvodu, použitia falošného dokladu a falšovania podľa § 297 ods. 1, § 286 ods. 1, § 270 ods. 1 a § 11 ods. 2 Poľského Trestného zákona vo výmere dvanásť mesiacov."
 
 ### § 298 — Nedovolená výroba a držanie jadrových materiálov, rádioaktívnych látok, vysoko rizikových chemických látok, jedov a vysoko rizikových biologických agensov a toxínov
 
@@ -523,17 +512,6 @@ Rozsiahla skutková podstata postihuje prakticky celý životný cyklus zaobchá
 
 Kým § 298 postihuje zaobchádzanie priamo s nebezpečnými látkami, § 299 postihuje predčasnejšie štádium — výrobu, zadováženie alebo prechovávanie predmetu určeného na ich nedovolenú výrobu. Ide teda o postih prípravnej fázy nezávisle od toho, či k samotnej výrobe nebezpečnej látky skutočne došlo. Odseky 2 až 4 odstupňovane sprísňujú trest výlučne podľa výšky prospechu, ktorý páchateľ týmto konaním pre seba alebo iného získal (väčší prospech, značný prospech, prospech veľkého rozsahu) — na rozdiel od § 298 tu chýbajú kvalifikačné znaky viazané na spôsobenie ujmy na zdraví alebo na spáchanie za krízovej situácie.
 
-**Citácia z odôvodnenia NS SR (dolovaná, nekurátorská):**
-
-- *NS SR* ECLI ECLI:SK:NSSR:2018:9515100213.1, 2018-12-17
-  > „VII/2 Gv 88/15/1000-42 rozhodol podľa § 299 ods. 1 Trestného poriadku, § 83 ods. 1 písm. b) Trestného zákona o zhabaní veci - peňažnej čiastky 3 500 eur, patriacej D."
-- *NS SR* ECLI ECLI:SK:NSSR:2018:5311010487.1, 2018-11-21
-  > „č. XXXX/X podľa § 299 ods. 1 Trestného poriadku s použitím § 73 ods. 1 Trestného zákona uložil ambulantné ochranné psychiatrické liečenie na skutkovom základe podrobne opísanom v odôvodnení uznesenia súdu prvého stupňa v spojení s tam uvedenými právnymi úvahami."
-- *NS SR* sp. zn. 6 Tost 24/2014, 2014-07-10
-  > „Špecializovaný trestný súd, pracovisko Banská Bystrica, uznesením z 29. mája 2014, sp. zn. BB-3T 6/2013, rozhodol podľa § 299 ods. 1 Trestného poriadku z dôvodov podľa § 83 ods. 1 písm. e/ Trestného zákona o zhabaní vyššie uvedených vecí a súčasne I."
-- *NS SR* ECLI ECLI:SK:NSSR:2015:5114010879.1, 2015-05-06
-  > „Odôvodnenie Okresný súd Žilina uznesením z 3. septembra 2014, sp. zn. 1Nt 13/2014, podľa § 299 ods. 1 Trestného poriadku a § 73 ods. 1 Trestného zákona, § 74 ods. 1 Trestného zákona uložil T."
-
 ### § 299a — Neoprávnené uskutočňovanie stavby
 
 > **§ 299a**
@@ -580,10 +558,9 @@ Základná skutková podstata druhého dielu chráni životné prostredie a prí
 
 Odsek 4 kvalifikuje základnú skutkovú podstatu podľa odseku 1 pri závažnejšom spôsobe konania alebo pri spáchaní v chránenom území (vrátane ochranného pásma prírodných liečivých zdrojov a zdrojov minerálnych stolových vôd) — v takom prípade sa trestá rovnako prísne ako podľa odseku 2. Odseky 5 a 6 potom postupne zvyšujú trest podľa výšky spôsobenej škody na životnom prostredí (značná škoda, škoda veľkého rozsahu) alebo podľa spôsobenia ťažkej ujmy na zdraví či smrti, pričom tieto kvalifikované okolnosti sa vzťahujú spoločne na obidve základné formy (odsek 1 aj odsek 2).
 
-**Citácia z odôvodnenia NS SR (dolovaná, nekurátorská):**
+**Zmena kvalifikácie a hranice dovolacieho prieskumu.** Pri zásahu do biotopu okresný súd oproti obžalobe vychádzal z úmyselného činu. Najvyšší súd uznal, že obžalovaného na takú možnosť upozornili, no pre chyby pri vykonaní rozhodujúcich dôkazov zrušil odsúdenie aj odvolacie rozhodnutie. Sám neposudzoval, či zákonne vykonané dôkazy preukazujú úmysel.
 
-- *NS SR* sp. zn. 5 Tdo 54/2012, 2012-11-22
-  > „Obvinený mylne uviedol, ţe v obţalobe bol skutok kvalifikovaný podľa § 300 ods. 1, ods. 2 Trestného zákona, hoci v skutočnosti išlo o kvalifikáciu podľa § 301 ods. 1, 2 Tr. zák., ako to bolo na začiatku uvedené."
+*NS SR, rozsudok zo dňa 22. 11. 2012, [5 Tdo 54/2012](https://www.nsud.sk/ws/opendata.php?getDecision&id=25822).*
 
 ### § 301 — Ohrozenie a poškodenie životného prostredia z nedbanlivosti
 
@@ -607,10 +584,9 @@ Odsek 4 kvalifikuje základnú skutkovú podstatu podľa odseku 1 pri závažnej
 
 Nedbanlivostná forma § 300 sleduje rovnakú vnútornú štruktúru — ohrozenie životného prostredia (odsek 1, tu s vyšším prahom "väčšej škody" namiesto "malej škody" pri úmyselnej forme) a ohrozenie ťažkou ujmou na zdraví alebo smrťou iného (odsek 2), doplnené o kvalifikáciu spáchania v chránenom území (odsek 3) a o stupňované následky (odseky 4 a 5: značná škoda, ťažká ujma na zdraví alebo smrť, škoda veľkého rozsahu). Základné sadzby sú vo všetkých stupňoch miernejšie než pri úmyselnej forme podľa § 300, čo zodpovedá nižšej miere zavinenia.
 
-**Citácia z odôvodnenia NS SR (dolovaná, nekurátorská):**
+**Nedbanlivosť v obžalobe.** Prokurátor zotrval pri nedbanlivostnej kvalifikácii aj v záverečnej reči. Pri prechode súdu na úmyselný čin nadobudli osobitný význam rozpory vo výpovediach o rozhodujúcich okolnostiach. Najvyšší súd zrušil obe rozhodnutia pre procesné vady a nariadil nové prejednanie. O forme zavinenia sám nerozhodol.
 
-- *NS SR* sp. zn. 5 Tdo 54/2012, 2012-11-22
-  > „Obvinený mylne uviedol, ţe v obţalobe bol skutok kvalifikovaný podľa § 300 ods. 1, ods. 2 Trestného zákona, hoci v skutočnosti išlo o kvalifikáciu podľa § 301 ods. 1, 2 Tr. zák., ako to bolo na začiatku uvedené."
+*NS SR, rozsudok zo dňa 22. 11. 2012, [5 Tdo 54/2012](https://www.nsud.sk/ws/opendata.php?getDecision&id=25822).*
 
 ### § 302 — Neoprávnené nakladanie s odpadmi
 
@@ -636,16 +612,19 @@ Nedbanlivostná forma § 300 sleduje rovnakú vnútornú štruktúru — ohrozen
 
 Samostatná skutková podstata postihuje neoprávnené nakladanie s odpadmi v rozpore so všeobecne záväznými predpismi, pričom postačuje zavinenie z nedbanlivosti a základná forma vyžaduje aspoň malý rozsah nakladania. Konštrukcia kvalifikačných znakov kombinuje dve hľadiská — rozsah nakladania s odpadmi (malý, značný, veľký rozsah v odsekoch 1, 3 a 4) a konkrétny následok (ohrozenie životného prostredia väčšou škodou alebo ohrozenie iného ťažkou ujmou na zdraví alebo smrťou v odseku 2, prípadne priame spôsobenie ťažkej ujmy na zdraví alebo smrti v odseku 4).
 
-**Citácia z odôvodnenia NS SR (dolovaná, nekurátorská):**
+**Kto riadil navážanie odpadu.** V areáli bývalej tehelne pôsobilo viacero firiem. Najvyšší súd vychádzal zo zistení nižších súdov založených na výpovediach svedkov. Obvinený dával priame pokyny na navážanie odpadu a koordinoval práce. Súd odmietol aj odkaz na osobitnú úpravu ťažobného odpadu. V areáli sa pri posudzovanej činnosti neťažili nerasty a odpad nepochádzal z ťažobného priemyslu. Dovolanie odmietol.
 
-- *NS SR* ECLI ECLI:SK:NSSR:2017:5914010409.1, 2017-06-06
-  > „S ohľadom na vyššie uvedené dovolací súd uzatvára, že skutkové okolnosti, obsiahnuté v opise skutku rozsudku súdu prvého stupňa, poskytujú spoľahlivý podklad pre naplnenie všetkých zákonných znakov skutkovej podstaty zločinu neoprávneného nakladania s odpadmi podľa § 302 ods. 1, ods. 4 Trestného zákona, z ktorého bol obvinený I."
-- *NS SR* sp. zn. 3Tdo/18/2017, 2017-06-06
-  > „S ohľadom na vyššie uvedené dovolací súd uzatvára, ţe skutkové okolnosti, obsiahnuté v opise skutku rozsudku súdu prvého stupňa, poskytujú spoľahlivý podklad pre naplnenie všetkých zákonných znakov skutkovej podstaty zločinu neoprávneného nakladania s odpadmi podľa § 302 ods. 1, ods. 4 Trestného zákona, z ktorého bol obvinený J."
-- *NS SR* sp. zn. 3Tdo/18/2017, 2017-06-06
-  > „Preto aj táto námietka dovolateľa je irelevantná, ako už správne ustálili súdy nižšieho stupňa.S ohľadom na vyššie uvedené dovolací súd uzatvára, že skutkové okolnosti, obsiahnuté v opise skutku rozsudku súdu prvého stupňa, poskytujú spoľahlivý podklad pre naplnenie všetkých zákonných znakov skutkovej podstaty zločinu neoprávneného nakladania s odpadmi podľa § 302 ods. 1, ods. 4 Trestného zákona, z ktorého bol obvinený I."
-- *NS SR* ECLI ECLI:SK:NSSR:2018:3016200043.1, 2018-04-27
-  > „3. Z obsahu vyšetrovacieho spisu Obvodného oddelenia PZ Trenčín ČVS: ORP-1000/TN-TN-2014 vyplýva, že uznesením ČVS: ORP-1000/TN-TN-2014 zo dňa 18.09.2014 bolo začaté trestné stíhanie pre prečin neoprávneného nakladania s odpadmi podľa § 302 ods. 1 Trestného zákona na skutkovom základe, že neznámy páchateľ v presne nezistenom čase do dňa 20.06.2014 v k."
+> „Obvinený sa nemôže zbaviť trestnoprávnej zodpovednosti poukazom na skutočnosť, že s odpadom nakladali viaceré spoločnosti.“
+
+*NS SR, uznesenie zo 6. 6. 2017, 3Tdo/18/2017, [ECLI:SK:NSSR:2017:5914010409.1](https://www.nsud.sk/ws/opendata.php?getDecision&id=146166), záver odôvodnenia k § 302 ods. 1 a 4 v znení použitom v danej veci.*
+
+Ústavný súd následnej sťažnosti nevyhovel. Pri námietke proti určeniu rozsahu činu vysvetlil, prečo bolo rozhodujúce, akú otázku odborník posudzoval. Podrobnejšie pozri [§ 124 ods. 3](06-piata-hlava-vyklad-pojmov.md#judex-rozsah-124).
+
+*ÚS SR, nález z 13. 6. 2019, [IV. ÚS 85/2018-37](https://www.ustavnysud.sk/docDownload/5108e013-cd9b-4f2d-a23c-a2b0d55d1055), ECLI:SK:USSR:2019:4.US.85.2018.1, bod 25.*
+
+**Hranica správneho konania.** V inej veci mal správny orgán preveriť náklady na odstránenie skládky. Podľa kasačného súdu mohli založiť dôvodné podozrenie podľa odseku 1. Pre nedostatok vecnej príslušnosti bolo potrebné konanie zastaviť a vec postúpiť orgánom činným v trestnom konaní. Kasačný súd tým nerozhodol o vine.
+
+*NS SR, rozsudok z 27. 4. 2018, [10Asan/5/2017](https://obcan.justice.sk/content/public/item/06fb0c9c-00b0-4ee0-82e1-36cca7770c34), ECLI:SK:NSSR:2018:3016200043.1, body 23 až 25 a 28.*
 
 ### § 302a — Neoprávnené vypúšťanie znečisťujúcich látok
 
@@ -795,16 +774,33 @@ Odsek 1 chráni chránené rastliny a živočíchy, ich biotopy a obydlia, ako a
 
 Kvalifikačné znaky v odsekoch 4 a 5 sú spoločné pre všetky tri základné formy (odseky 1, 2 aj 3) a postupne zohľadňujú závažnejší spôsob konania, osobitný motív, rozsah konania (väčší, značný), úmysel získať väčší alebo značný prospech, recidívu a členstvo v nebezpečnom zoskupení.
 
-**Citácia z odôvodnenia NS SR (dolovaná, nekurátorská):**
+**Výrub označený za pestovateľský zásah.** Pri použití vtedajšieho odseku 1 písm. c) súd vychádzal zo zrezania stromov až na bazálnu časť kmeňa. Stromy na mieste prestali existovať a súd konštatoval zničenie prírodného biotopu. Rozpor s predpismi o ochrane prírody konkretizoval zákazom ničenia drevín, povinnosťou starostlivosti a chýbajúcim súhlasom na výrub.
 
-- *NS SR* ECLI ECLI:SK:NSSR:2020:1612010223.1, 2020-02-05
-  > „uznaný za vinného zo spáchania zločinu porušovania ochrany rastlín a živočíchov podľa § 305 ods. 1 písm. c), ods. 5 písm. b) Trestného zákona, ktorého sa dopustil na skutkovom základe, že: - od presne neustáleného mesiaca roku 2010 do 17. februára 2011 na pozemku v lokalite B."
-- *NS SR* ECLI ECLI:SK:NSSR:2019:3014200580.1, 2019-04-17
-  > „Lokalita Vrchy je znehodnotená a neprístupná, dochádza tam k páchaniu trestnej činnosti podľa § 305 ods. 2 Trestného zákona, a nemožnosti nájomných vzťahov podľa § 12a zák. č. 504/2003 Z. z. V dôsledku vyňatia lokality Vrchy došlo k nesprávnemu VZFUÚ, čim nie sú naplnené podmienky pre náhradné užívanie poľnohospodárskych pozemkov v zmysle zákonnej úpravy."
-- *NS SR* ECLI ECLI:SK:NSSR:2018:5715010189.1, 2018-10-17
-  > „G., pre zločin porušovania ochrany rastlín a živočíchov podľa § 305 ods. 1 písm. c), ods. 5 písm. b) Trestného zákona účinného do 31.08.2015, o dovolaní obvineného Ing."
-- *NS SR* ECLI ECLI:SK:NSSR:2016:1014201384.1, 2016-07-27
-  > „Trestné stíhanie bolo zastavené z dôvodu, že nedošlo k naplneniu všetkých znakov skutkovej podstaty trestného činu porušovania ochrany rastlín a živočíchov podľa § 305 ods. 1 písm. c), ods. 5 písm. b) Trestného zákona, lebo stromy neboli vyrúbané v rozpore so všeobecne záväznými právnymi predpismi na ochranu prírody a krajiny."
+*Okresný súd Malacky, rozsudok zo dňa 12. 7. 2017, [1T/82/2012](https://obcan.justice.sk/content/public/item/e62fc790-d7d2-4289-81e5-f4843d65d37e), ECLI:SK:OSMA:2017:1612010223.7.*
+
+**Preskúmanie rozsahu výrubu v odvolaní.** Krajský súd pri posúdení kvalifikácie podľa vtedajšieho odseku 5 písm. b) skúmal aj námietku nesprávneho indexu pri oceňovaní drevín. Rozdielne a neurčité pochybnosti dvoch znalcov podľa neho nevyvrátili doložený výpočet spoločenskej hodnoty vo výške 343 344,78 eura, ktorého matematický postup potvrdil spracovateľ ďalšieho posudku.
+
+*Krajský súd v Bratislave, uznesenie zo dňa 28. 6. 2018, [2To/3/2018](https://obcan.justice.sk/content/public/item/2ccf1315-48fa-48c4-87d1-d27b3a42b6e5), ECLI:SK:KSBA:2018:1612010223.1.*
+
+**Výrub drevín podľa znenia účinného do 31. augusta 2015.** Pri obžalobe podľa vtedajšieho odseku 1 písm. c) krajský súd prijal argumentáciu o rozdelení úloh pri určení rozsahu výrubu a zabezpečení súhlasu. Ani doplnený výsluch neodstránil pochybnosti o zavinení pracovníka, ktorý vydal pokyn. Krajský súd ho oslobodil.
+
+*Krajský súd v Košiciach, rozsudok zo dňa 4. 7. 2018, [7To/58/2018](https://obcan.justice.sk/content/public/item/461735b5-edcc-4331-a6a9-315a47dd8bb9), ECLI:SK:KSKE:2018:7615010722.2.*
+
+**Hranice posúdenia výrubu z 1. júla 2014.** Najvyšší súd posudzoval vtedajší odsek 1 písm. c). V opise skutku nezistil naplnenie znakov prečinu. Dovolanie generálneho prokurátora smerovalo k zmene skutkových záverov o úmysle, ktorú súd v rámci namietaného nesprávneho právneho posúdenia nemohol vykonať.
+
+*NS SR, uznesenie zo dňa 18. 6. 2019, [2Tdo/27/2019](https://www.nsud.sk/ws/opendata.php?getDecision&id=130400), ECLI:SK:NSSR:2019:7615010722.1.*
+
+**Výrub pri údržbe poľnohospodárskej pôdy vo februári 2014.** Okresný súd spojil rozpor s predpismi na ochranu prírody s tým, že konateľ dal vyrúbať stromy a kry bez predchádzajúceho písomného oznámenia. Rozsah zásahu vyvodil zo zhodných výpovedí, zápisov z meraní a podpísaného protokolu. Výrub vo veľkom rozsahu posúdil podľa odseku 1 písm. c) a odseku 5 písm. b) v znení účinnom do 31. augusta 2015.
+
+*Okresný súd Martin, rozsudok zo dňa 5. 10. 2016, [2T/21/2015](https://obcan.justice.sk/content/public/item/11f0377e-8c70-41a5-953c-9ce3580f0b8b), ECLI:SK:OSMT:2016:5715010189.5.*
+
+**Rozsah výrubu v dovolacom konaní.** Najvyšší súd vychádzal zo skutku ustáleného nižšími súdmi a uznal jeho podradenie pod odsek 1 písm. c) a odsek 5 písm. b) v znení účinnom do 31. augusta 2015. Výhrady obvineného k podkladom na vyčíslenie ujmy smerovali podľa súdu k hodnoteniu dôkazov. Súd preto rozsah výrubu nanovo neurčoval.
+
+*NS SR, uznesenie zo dňa 17. 10. 2018, [3Tdo/71/2017](https://www.nsud.sk/ws/opendata.php?getDecision&id=134350), ECLI:SK:NSSR:2018:5715010189.1.*
+
+**Spoločenská hodnota a okolnosti usmrtenia.** Pri skutku z roku 2007 vychádzal Najvyšší súd z vtedajšej ochrany medveďa hnedého a spoločenskej hodnoty určenej pre tento druh. Pri úmyselnom usmrtení bez výnimky považoval formálne znaky vtedajšieho prečinu za naplnené bez ohľadu na vek, veľkosť či zdravotný stav jedinca. Osobitne však hodnotil záver krajského súdu o nepatrnej závažnosti usmrtenia mláďaťa podľa § 10 ods. 2. Tento záver závisel od konkrétnych skutkových zistení.
+
+*NS SR, uznesenie zo dňa 30. 10. 2012, [5 Tdo 63/2012](https://www.nsud.sk/ws/opendata.php?getDecision&id=25135).*
 
 ### § 305a — Týranie zvierat
 
@@ -1034,14 +1030,14 @@ Skutková podstata chráni ľudí a životné prostredie pred rizikami spojeným
 
 Záverečná skutková podstata hlavy postihuje pytliactvo — neoprávnený zásah do výkonu práva poľovníctva alebo rybárskeho práva, a to lovom bez povolenia, lovom v čase ochrany zveri alebo rýb, alebo lovom zakázaným spôsobom, ako aj následné konania s neoprávnene ulovenou alebo nájdenou zverou či rybami (ukrytie, prechovávanie, prevedenie na seba alebo iného). Odsek 2 sprísňuje trest pri hromadne účinnom alebo zavrhnutiahodnom spôsobe páchania, pri spáchaní v malom rozsahu (ktorý tu paradoxne figuruje ako kvalifikačný, nie privilegujúci znak vzhľadom na konštrukciu základnej podstaty) a pri spáchaní osobou s osobitne uloženou povinnosťou chrániť životné prostredie — teda typicky osobou, od ktorej sa v tomto smere očakáva opak. Odseky 3 až 5 potom stupňujú trest podľa recidívy, závažnejšieho spôsobu konania a najmä podľa rozsahu spáchaného pytliactva (väčší, značný, veľký rozsah), pričom najprísnejšia sadzba dosahuje štyri až desať rokov.
 
-**Citácia z odôvodnenia NS SR (dolovaná, nekurátorská):**
+**Lov bez povolenia a obrana založená na kŕmení rýb.** Podľa zisteného skutku obvinený bez platného rybárskeho lístka a povolenia lovil na nástrahu zakázanú v danom revíri. Jedinú ulovenú rybu vzápätí pustili späť. Skutková veta uvádzala aj jeho predchádzajúce odsúdenia za pytliactvo. Najvyšší súd prijal záver o naplnení objektívnej aj subjektívnej stránky podľa vtedajšieho odseku 1 a odseku 3 písm. a). Tvrdenie, že obvinený ryby iba kŕmil, vychádzalo z iného hodnotenia dôkazov. Dovolací súd sám nanovo nezisťoval, ako bola udica vybavená.
 
-- *NS SR* ECLI ECLI:SK:NSSR:2021:7212010782.1, 2021-03-31
-  > „S poukazom na uvedené obvinený navrhol, aby Najvyšší súd Slovenskej republiky rozhodol na podklade ním podaného dovolania tak, že: - rozsudkom Okresného súdu Košice II, sp. zn. 4T/72/2012, z 27. januára 2016 bol porušený zákon v konaní, ktoré mu predchádzalo, v ustanoveniach § 42 Trestného zákona a § 310 Trestného poriadku, - podľa § 388 ods. 1 Trestného poriadku Okresnému súdu Košice II prikáže, aby vec v potrebnom rozsahu znovu prerokoval a rozhodol."
-- *NS SR* ECLI ECLI:SK:NSSR:2019:5015201046.3, 2019-01-22
-  > „7. Správny súd mal za preukázané, že v danom prípade bolo začaté trestné stíhanie žalobcu pre trestný čin uvedený v § 19 ods. 1 zákona č. 190/2003 Z. z. pre prečin pytliactva podľa § 310 ods. 1, ods. 2 písm. a) Trestného zákona."
-- *NS SR* ECLI ECLI:SK:NSSR:2018:5014200066.3, 2018-07-31
-  > „Žalovaný poukázal tiež na to, že žalobca bol v roku 2011 rozsudkom Okresného súdu Martin z 03.05.2011 sp. zn. 1T/102/2010 v spojení s uznesením Krajského súdu Žilina z 20.09.2011 sp. zn. lTo/78/2011 právoplatne odsúdený za prečin pytliactva podľa § 310 ods. 1, ods. 2 písm. b/ a c/ Trestného zákona, pričom mu bol uložený aj trest zákazu výkonu práva poľovníctva."
-- *NS SR* ECLI ECLI:SK:NSSR:2015:1012200333.1, 2015-02-03
-  > „6To 61/2014-328 zo dňa 10.09.2014, ktorým bol žalobca v trestnej veci vedenej proti nemu pre skutok právne kvalifikovaný ako spolupáchateľstvo prečinu pytliactva podľa § 20, § 310 ods. 1, ods. 2 písm. c/ Trestného zákona spod obžaloby oslobodený, pretože nebolo preukázané, že skutok spáchal."
+*NS SR, uznesenie zo dňa 18. 1. 2018, [6Tdo/71/2017](https://www.nsud.sk/ws/opendata.php?getDecision&id=140340), ECLI:SK:NSSR:2018:5714011124.1.*
 
+**Nakladanie so zverou po oznámení odstrelu.** Pri skutku z roku 2007 súd prihliadol na to, že strelec krátko po usmrtení oboch medveďov upovedomil poľovného hospodára. Užívateľ revíru tak získal možnosť rozhodnúť, ako sa so zverou naloží. Podľa súdu nebolo možné pričítať strelcovi na ťarchu, že užívateľ ďalší postup neurčil, a z toho vyvodiť trestnú zodpovednosť za následné odovzdanie kože a mláďaťa na preparovanie. Súd vychádzal z vtedajšieho § 35 ods. 7 zákona č. 543/2002 Z. z.
+
+*NS SR, uznesenie zo dňa 30. 10. 2012, [5 Tdo 63/2012](https://www.nsud.sk/ws/opendata.php?getDecision&id=25135).*
+
+**Dokonanie pytliactva bez úlovku.** Pri love v čase ochrany súd za rozhodujúcu považoval cieľavedomú činnosť smerujúcu k chyteniu rýb. Za týchto podmienok mohlo postačiť už nahodenie udice. Ulovenie ryby, jej privlastnenie ani vznik škody nevyžadoval. Aj držiteľ platného rybárskeho lístka mohol takto zasiahnuť do výkonu rybárskeho práva. Pri skutku z júna 2012 súd vychádzal z vtedajšieho denného času lovu v kaprovitých vodách a osobitne skúmal úmysel.
+
+*NS SR, uznesenie zo dňa 17. 12. 2015, [5Tdo/75/2015](https://www.nsud.sk/ws/opendata.php?getDecision&id=160649), ECLI:SK:NSSR:2015:5612010422.1.*

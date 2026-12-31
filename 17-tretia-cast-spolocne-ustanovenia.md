@@ -44,16 +44,29 @@ Odseky 2 a 3 riešia časovo citlivú otázku **podmienečného prepustenia z v�
 
 Odsek 4 rieši **premlčanie** — ak k premlčaniu trestného stíhania alebo výkonu trestu došlo ešte pred účinnosťou tohto zákona podľa dovtedajších predpisov, nová (spravidla dlhšia alebo inak koncipovaná) úprava premlčania sa naň už nepoužije; premlčanie, ktoré už nastalo, teda zostáva nastúpené a nemôže byť dodatočne "obnovené" prísnejšou novou úpravou. Odseky 5 a 6 zabezpečujú kontinuitu pri zohľadňovaní **predchádzajúceho potrestania** za najzávažnejšie trestné činy (vymenované v § 43 ods. 1 starého zákona) pri aplikácii ustanovení tohto zákona o mimoriadnom zvýšení trestnej sadzby pri recidíve (§ 47 ods. 2) a pri úvahe súdu o uložení trestu odňatia slobody na doživotie (§ 34 ods. 8 písm. d) — odsúdenie podľa starého zákona sa tu započítava rovnako, ako keby išlo o odsúdenie podľa zákona nového.
 
-**Citácia z odôvodnenia NS SR (dolovaná, nekurátorská):**
+**Podmienečné prepustenie pri skôr uloženom treste (§ 437 ods. 3).** Pre voľbu právnej úpravy bol rozhodujúci čas uloženia trestu. Keďže bol uložený pred účinnosťou zákona č. 300/2005 Z. z., súd postupoval podľa skorších predpisov. Pri lúpeži považoval podmienku výkonu dvoch tretín trestu za splnenú. Pri hodnotení vyhliadok po prepustení zohľadnil popri menej priaznivej prognóze ústavu aj plnenie programu zaobchádzania a konkrétne prísľuby práce a bývania. Najvyšší súd sťažnosť prokurátorky proti podmienečnému prepusteniu zamietol.
 
-- *NS SR* ECLI ECLI:SK:NSSR:2021:4218010307.1, 2021-06-30
-  > „Najvyšší súd ďalej nezistil pochybenie súdov nižšieho stupňa ani pri ukladaní trestu obvinenému v zmysle zásady „trikrát a dosť" (§ 47 ods. 2 Trestného zákona), nakoľko v danom prípade boli kumulatívne splnené podmienky na jeho uloženie, a to i s poukazom na prechodné ustanovenie uvedené v § 437 ods. 5 Trestného zákona."
-- *NS SR* ECLI ECLI:SK:NSSR:2020:3012000003.1, 2020-02-11
-  > „Podľa § 437 ods. 3, veta prvá, Trestného zákona (zákona číslo 300/2005 Z. z. v znení neskorších predpisov účinného od 1. januára 2006 - ďalej len „Trestný zákon číslo 300/2005 Z. z."), pri posudzovaní splnenia podmienok na rozhodovanie o podmienečnom prepustení z výkonu trestu odňatia slobody alebo rozhodovaní o podmienečnom upustení od výkonu zvyšku trestu u trestov uložených pred účinnosťou tohto zákona sa postupuje podľa doterajších predpisov."
-- *NS SR* ECLI ECLI:SK:NSSR:2015:9014898891.1, 2015-07-21
-  > „Podľa § 437 ods. 4 Trestného zákona č. 300/2005 Z. z. ak došlo k premlčaniu trestného stíhania alebo k premlčaniu výkonu trestu pred účinnosťou tohto zákona podľa doterajších predpisov, ustanovenia o premlčaní trestného stíhania a premlčaní výkonu trestu sa podľa tohto zákona nepoužijú."
-- *NS SR* sp. zn. 4 Tdo 46/2014, 2015-07-21
-  > „Podľa § 437 ods. 4 Trestného zákona č. 300/2005 Z. z. ak došlo k premlčaniu trestného stíhania alebo k premlčaniu výkonu trestu pred účinnosťou tohto zákona podľa doterajších predpisov, ustanovenia o premlčaní trestného stíhania a premlčaní výkonu trestu sa podľa tohto zákona nepoužijú."
+*NS SR, uznesenie zo dňa 11. 2. 2020, [4Urtos/1/2020](https://www.nsud.sk/ws/opendata.php?getDecision&id=127485), ECLI:SK:NSSR:2020:3012000003.1.*
+
+**Premlčacia doba na prelome dvoch úprav (§ 437 ods. 4).** V prípade sprenevery začala päťročná doba plynúť 15. januára 2002 a mala uplynúť 14. januára 2007. Keďže ku dňu účinnosti nového zákona ešte neuplynula a obe úpravy premlčania boli v tomto prípade rovnaké, súd použil zákon č. 300/2005 Z. z. Podľa jeho § 87 potom samostatne skúmal, či došlo k prerušeniu premlčania.
+
+*NS SR, uznesenie zo dňa 21. 7. 2015, [4Tdo/46/2014](https://www.nsud.sk/ws/opendata.php?getDecision&id=163627), ECLI:SK:NSSR:2015:9014898891.1.*
+
+**Skoršie potrestania podľa predchádzajúceho zákona.** V uznesení sú opísané odsúdenia za lúpeže z rokov 1993 a 2001 podľa zákona č. 140/1961 Zb. Ďalšej dokonanej lúpeže sa obvinený dopustil v decembri 2014. Najvyšší súd pri závere o splnení podmienok § 47 ods. 2 výslovne odkázal na § 437 ods. 5 a zohľadnil obe skoršie potrestania.
+
+*NS SR, uznesenie zo dňa 30. 6. 2021, [1Tdo/16/2020](https://www.nsud.sk/ws/opendata.php?getDecision&id=173658), ECLI:SK:NSSR:2021:4218010307.1.*
+
+**Skoršie odsúdenia podľa predchádzajúceho zákona.** Krajský súd cez odsek 5 porovnal skoršie potrestania za lúpež a vraždu s výpočtom v § 43 ods. 1 zákona č. 140/1961 Zb. Takto vysvetlil, prečo ich v danej veci zohľadnil pri použití § 47 ods. 2. Samostatne skúmal aj potrebu ochrany spoločnosti a možnosti nápravy.
+
+*Krajský súd Bratislava, uznesenie zo dňa 13. 3. 2019, [1To/4/2019](https://obcan.justice.sk/content/public/item/92a25822-4fd3-418b-8455-6ef0415163c9), ECLI:SK:KSBA:2019:1518010647.1.*
+
+**Dokonané premlčanie a prerušenie plynúcej doby.** Plénum pri prvej vete § 437 ods. 4 vychádzalo z toho, že do 31. decembra 2005 už podľa skoršieho práva uplynula premlčacia doba aj po zohľadnení prípadného spočívania alebo prerušenia. Nová úprava taký výsledok nemenila. Pri druhej vete týkajúcej sa prerušenia ešte plynúcej doby súd zistil nejednoznačnosť a riziko spätného použitia nepriaznivejšej úpravy. Nesúlad s čl. 1 ods. 1 prvou vetou, čl. 2 ods. 2 a čl. 50 ods. 6 ústavy vyslovil výlučne pri druhej vete.
+
+*Ústavný súd SR, nález zo dňa 10. 9. 2014, [PL. ÚS 9/2013](https://www.ustavnysud.sk/docDownload/5d61667e-1700-40e6-a146-3515c41c322c).*
+
+**Potrestanie podľa skoršieho zákona.** Na námietku týkajúcu sa veku odsúdení okresný súd odpovedal odkazom na odsek 5. Skúmal potrestanie za čin uvedený v § 43 ods. 1 skoršieho zákona a spáchanie ďalšieho činu podľa § 47 ods. 2 po účinnosti nového zákona. Ide o rekapituláciu dôvodov pri rozhodovaní o obnove (bod 12).
+
+*Ústavný súd SR, uznesenie zo dňa 20. 3. 2024, [II. ÚS 125/2024](https://www.ustavnysud.sk/docDownload/0d76fb40-f810-4163-b87c-6853425d4a9e).*
 
 ### § 438 — Prechodné ustanovenia (výkladové prevody pojmov)
 
@@ -66,11 +79,6 @@ Odsek 4 rieši **premlčanie** — ak k premlčaniu trestného stíhania alebo v
 **Výklad:**
 
 Toto ustanovenie prekladá terminológiu medzi starou a novou úpravou v dvoch smeroch. Odsek 1 rieši výkon trestu odňatia slobody — nová úprava rozlišuje ústavy podľa **stupňa stráženia** (minimálny, stredný, maximálny), zatiaľ čo dovtedajšia prax poznala **nápravnovýchovné skupiny** (prvú, druhú, tretiu); ustanovenie zabezpečuje, že odkazy na nové kategórie v tomto zákone sa vzťahujú aj na zaradenie vykonané podľa starej terminológie. Odsek 2 rieši opačný smer — pojem "obzvlášť závažný trestný čin", ktorý používali predpisy vyhlásené pred účinnosťou tohto zákona (teda v čase, keď tento pojem mal iný, širší význam než dnešný "zločin"), sa má pri výklade takých starších predpisov chápať ako odkaz na kategóriu **zločinu** podľa tohto zákona (§ 11 ods. 1). Ide teda o obojsmerný výkladový mostík medzi terminológiou z roku 1961 (resp. staršou) a terminológiou zavedenou týmto kódexom.
-
-**Citácia z odôvodnenia NS SR (dolovaná, nekurátorská):**
-
-- *NS SR* ECLI ECLI:SK:NSSR:2017:3115010162.1, 2017-02-28
-  > „Domáhal sa, aby dovolací súd vyslovil rozsudkom, že podľa § 386 ods. 1 Trestného poriadku bol uznesením Krajského súdu v Trenčíne, sp. zn. 23To 29/2016 z 23. mája 2016 a v konaní, ktoré mu predchádzalo, z dôvodu uvedeného v ustanovení § 371 ods. 1 písm. c/, i/ Trestného poriadku porušený zákon v ustanoveniach § 146, § 168 ods. 1, § 176 ods. 2, § 287 ods. 1, § 319 Trestného poriadku, § 157 ods. 1, ods. 2 písm. a/, § 138 písm. h/ Trestného zákona a § 438 ods. 1 Občianskeho zákonníka v neprospech obvineného."
 
 ### § 438a — Prechodné ustanovenia k úpravám účinným od 20. decembra 2008
 
@@ -92,16 +100,13 @@ Prvé z rady prechodných ustanovení, ktoré zákon postupne dopĺňal pri jedn
 
 Ustanovenie reflektuje zavedenie eura na Slovensku k 1. januáru 2009. Ak sa aj po tomto dátume trestnosť činu a výška trestu posudzujú podľa znenia zákona účinného pred zavedením eura (teda v korunovom vyjadrení peňažného trestu), samotné uloženie trestu už prebehne v eurách — súd sumu prepočíta pevným konverzným kurzom a zaokrúhli podľa všeobecných pravidiel prechodu na euro. Ide o čisto technické, menové prechodné ustanovenie, ktoré nemení hmotnoprávnu podstatu trestu, len jeho menové vyjadrenie.
 
-**Citácia z odôvodnenia NS SR (dolovaná, nekurátorská):**
+**Odkaz v opise náhrady škody.** Najvyšší súd pri reprodukcii prvostupňového rozsudku uviedol § 438b pri prepočte náhrady škody zo slovenských korún na eurá. Text ustanovenia však výslovne upravuje prepočet peňažného trestu. Dovolací súd nerozoberal použitie tohto ustanovenia na náhradu škody. Z odkazu pri opise skoršieho konania preto nemožno vyvodiť, že taký výklad prijal.
 
-- *NS SR* ECLI ECLI:SK:NSSR:2019:4015898712.1, 2019-07-30
-  > „29. augusta č. 8, IČO: 30 807 484, krajská pobočka Nitra, so sídlom Nitra, Slančíkovej 3, škodu vo výške 8.604,- Sk, čo po prepočítaní podľa § 438b Trestného zákona účinného od 01. januára 2006 (v znení zákona č. 498/2008 Z. z.) predstavuje čiastku 285,60 eura (dvestoosemdesiatpäť eur a šesťdesiat centov)."
-- *NS SR* sp. zn. 2Tdo/36/2019, 2019-07-30
-  > „29. augusta č. 8, IČO: 30 807 484, krajská pobočka Nitra, so sídlom Nitra, Slančíkovej 3, škodu vo výške 8.604,- Sk, čo po prepočítaní podľa § 438b Trestného zákona účinného od 01. januára 2006 (v znení zákona č. 498/2008 Z. z.) predstavuje čiastku 285,60 eura (dvestoosemdesiatpäť eur a šesťdesiat centov)."
-- *NS SR* ECLI ECLI:SK:NSSR:2017:4110010188.1, 2017-09-26
-  > „bol za to podľa § 53 ods. 2 písm. b) a § 54 ods. 1 Tr. zák. uložený peňažný trest vo výmere 5 000,- Sk (päťtisíc korún slovenských), čo po prepočítaní podľa § 438b Trestného zákona účinného od 1. januára 2006 (v znení zákona č. 498/2008 Z. z.) predstavuje čiastku 165,97 eur."
-- *NS SR* sp. zn. 4Tdo/77/2015, 2017-09-26
-  > „bol za to podľa § 53 ods. 2 písm. b) a § 54 ods. 1 Tr. zák. uložený peňažný trest vo výmere 5 000,- Sk (päťtisíc korún slovenských), čo po prepočítaní podľa § 438b Trestného zákona účinného od 1. januára 2006 (v znení zákona č. 498/2008 Z. z.) predstavuje čiastku 165,97 eur.Podľa § 54 ods. 2 Tr. zák. súd zároveň vyslovil, že vymožená suma peňažného trestu pripadá štátu a podľa § 54 ods. 3 Tr. zák. ustanovil pre prípad, že by výkon tohto trestu mohol byť úmyselne zmarený, náhradný trest odňatia slobody vo výmere 3 (tri) mesiace.Na podklade odvolaní prokurátorky Okresnej prokuratúry W."
+*NS SR, uznesenie zo dňa 30. 7. 2019, [2Tdo/36/2019](https://www.nsud.sk/ws/opendata.php?getDecision&id=129951), ECLI:SK:NSSR:2019:4015898712.1.*
+
+**Prepočet peňažného trestu pred zmenou výroku.** Podľa opisu prvostupňového rozsudku okresný súd jednému z obvinených uložil peňažný trest 5 000 Sk a s odkazom na § 438b uviedol sumu 165,97 eura. Krajský súd výroky o trestoch zrušil a tomuto obvinenému uložil dvojročný trest odňatia slobody s podmienečným odkladom na dva roky. Prepočet sa tak týka pôvodného výroku.
+
+*NS SR, uznesenie zo dňa 26. 9. 2017, [4Tdo/77/2015](https://www.nsud.sk/ws/opendata.php?getDecision&id=143492), ECLI:SK:NSSR:2017:4110010188.1.*
 
 ### § 438c — Prechodné ustanovenie k úpravám účinným od 1. septembra 2010
 
@@ -123,16 +128,29 @@ Novela účinná od 1. septembra 2010 zaviedla ochranné opatrenia **zhabania pe
 
 Ide o obdobnú konštrukciu ako pri § 437 ods. 5 a 6 — novela sprísňujúca trest zákazu činnosti pri opakovanom páchaní taxatívne vymenovaných trestných činov (§ 61 ods. 3 a 5) sa uplatní, aj keď k prvému odsúdeniu došlo ešte pred jej účinnosťou, pokiaľ páchateľ spácha ďalší z takých činov po 1. novembri 2011. Druhá veta zveruje súdu **moderačné (korekčné) oprávnenie** — súd nemusí staršie odsúdenie zohľadniť, ak by prísnejšia sadzba bola vzhľadom na mimoriadne okolnosti predchádzajúcich prípadov voči páchateľovi neprimerane tvrdá; ide o poistku proti mechanickému a neprimeranému uplatneniu retroaktívne pôsobiacej prísnejšej sadzby.
 
-**Citácia z odôvodnenia NS SR (dolovaná, nekurátorská):**
+**Skoršie odsúdenia podľa zákona č. 140/1961 Zb.** Obvinený z prechodného ustanovenia vyvodzoval, že pri ukladaní doživotného zákazu činnosti možno prihliadať iba na odsúdenia podľa § 289. Najvyšší súd poukázal na odkaz na § 61 ods. 3 alebo 5 a na to, že ani § 438d neviaže skoršie odsúdenie výslovne na § 289. V posudzovanej veci preto pripustil aj zohľadnenie odsúdení podľa skoršieho § 201 a dovolanie odmietol. Otázku mimoriadnych okolností podľa druhej vety § 438d v tejto časti odôvodnenia neposudzoval.
 
-- *NS SR* ECLI ECLI:SK:NSSR:2018:4416893558.1, 2018-03-07
-  > „Podľa § 61 ods. 1, ods. 2, ods. 5 písm. a) Trestného zákona s poukazom na ustanovenia § 438d Trestného zákona bol obvinenému uložený trest zákazu činnosti viesť motorové vozidlá na dobu 10 (desať) rokov."
-- *NS SR* ECLI ECLI:SK:NSSR:2015:5914010491.1, 2015-12-09
-  > „Podľa § 61 ods. 1, ods. 2, ods. 5 písm. a/ Trestného zákona a § 438d Trestného zákona mu súd uložil trest zákazu činnosti viesť motorové vozidlá na doživotie."
-- *NS SR* sp. zn. 3Tdo/60/2015, 2015-12-09
-  > „Podľa § 61 ods. 1, ods. 2, ods. 5 písm. a/ Trestného zákona a § 438d Trestného zákona mu súd uloţil trest zákazu činnosti viesť motorové vozidlá na doţivotie."
-- *NS SR* ECLI ECLI:SK:NSSR:2018:2517010005.1, 2018-10-16
-  > „Obvinený v podanom dovolaní poukázal aj na ustanovenie § 438d Trestného zákona, z ktorého je podľa jeho názoru taktiež možné vyvodiť, že zákonodarca mal v § 61 ods. 5 Trestného zákona na mysli len trestné činy podľa § 289 Trestného zákona."
+*NS SR, uznesenie zo dňa 16. 10. 2018, [2Tdo/46/2018](https://www.nsud.sk/ws/opendata.php?getDecision&id=134514), ECLI:SK:NSSR:2018:2517010005.1.*
+
+**Mimoriadne okolnosti skorších prípadov.** Pri hodnotení neprimeranej prísnosti doživotného zákazu súd zohľadnil, že vodič mal v čase skorších činov 22 a 23 rokov, odvtedy uplynulo takmer štyridsať rokov a v medziobdobí nebol trestne stíhaný. Súd preskúmal aj dopravné priestupky. Za významnú považoval jazdu bez vodičského oprávnenia, no na tento priestupok v danej veci neprihliadol, keďže už bol postihnutý pokutou a zákazom činnosti. Dovolací súd akceptoval použitie výnimky podľa § 438d. Správnosť použitia § 61 ods. 7 vzhľadom na obsah dovolania podaného v neprospech obvineného nepreskúmaval.
+
+*NS SR, uznesenie zo dňa 23. 3. 2017, [5Tdo/10/2017](https://www.nsud.sk/ws/opendata.php?getDecision&id=148079), ECLI:SK:NSSR:2017:1413000255.1.*
+
+**Odkaz na prechodné ustanovenie bez vecného prieskumu.** Na § 438d sa pri uložení desaťročného zákazu vedenia vozidiel odvolal okresný súd v trestnom rozkaze z 23. júla 2016. Najvyšší súd dovolanie odmietol pre nesplnenie procesnej podmienky. Z uznesenia preto nemožno vyvodiť, že posúdil splnenie predpokladov použitia § 438d.
+
+*NS SR, uznesenie zo dňa 7. 3. 2018, [3Tdo/4/2018](https://www.nsud.sk/ws/opendata.php?getDecision&id=139143), ECLI:SK:NSSR:2018:4416893558.1.*
+
+**Čas nového skutku a význam skoršieho odsúdenia.** Obhajoba namietala spätné pôsobenie prísnejšej úpravy zákazu činnosti. Skoršie odsúdenie vodiča nadobudlo právoplatnosť v septembri 2010. Najvyšší súd zdôraznil, že pri ďalšej jazde pod vplyvom alkoholu 14. júna 2013 už platili pravidlá o opakovanom odsúdení aj prechodné ustanovenie. Vodič preto mohol predvídať následky nového konania. Súd rozlíšil spätnú zmenu minulých následkov od úpravy budúcich následkov už existujúcich skutočností. V tejto veci posudzoval uloženie zákazu v hornej polovici sadzby podľa § 61 ods. 3.
+
+*NS SR, rozsudok zo dňa 24. 9. 2014, [1Tdo/22/2014](https://www.nsud.sk/ws/opendata.php?getDecision&id=170393), ECLI:SK:NSSR:2014:3813000268.1.*
+
+**Mimoriadne okolnosti predchádzajúcich prípadov.** Najvyšší súd označil druhú vetu § 438d za možnosť súdu. Nad rámec dôvodov odmietnutia dovolania vysvetlil, že pri posudzovaní skorších prípadov má súd vychádzať z pripojených spisov. Nemá nanovo dokazovať skutky v právoplatne skončených veciach ani meniť ich skutkové závery. Štúdium, rodinné plány, priznanie a ľútosť v tejto veci nepovažoval za mimoriadne okolnosti skorších prípadov.
+
+*NS SR, uznesenie zo dňa 19. 7. 2018, [4Tdo/29/2017](https://www.nsud.sk/ws/opendata.php?getDecision&id=136023), ECLI:SK:NSSR:2018:1415010158.1.*
+
+**Skoršie odsúdenie podľa predchádzajúceho zákona.** Obvinený tvrdil, že pri ukladaní zákazu činnosti možno zohľadniť len odsúdenie podľa § 289 súčasného kódexu. Najvyšší súd porovnal zákonné znaky činov a pri odsúdení z roku 2005 zistil zhodu objektívnych aj subjektívnych znakov. Zmenu číslovania ustanovenia ani prijatie nového zákona preto v tomto prípade nepovažoval za prekážku zohľadnenia skoršieho odsúdenia.
+
+*NS SR, uznesenie zo dňa 5. 12. 2019, [5Tdo/72/2019](https://www.nsud.sk/ws/opendata.php?getDecision&id=128221), ECLI:SK:NSSR:2019:2115011435.1.*
 
 ### § 438e — Prechodné ustanovenie k úpravám účinným od 1. januára 2013
 
@@ -143,6 +161,10 @@ Ide o obdobnú konštrukciu ako pri § 437 ods. 5 a 6 — novela sprísňujúca 
 **Výklad:**
 
 Väzba na § 7b ods. 2, ktorý zabezpečuje, že odsúdenie súdom iného členského štátu EÚ sa zohľadňuje rovnako ako domáce odsúdenie. Prechodné ustanovenie časovo ohraničuje pôsobnosť tejto rovnocennosti — na odsúdenia iných členských štátov EÚ, ktoré nadobudli právoplatnosť pred 1. januárom 2013 (dátumom, od ktorého sa § 7b ods. 2 v tomto znení uplatňuje), sa neprihliada. Ide o typický príklad obmedzenia retroaktívneho účinku novej, pre páchateľa nepriaznivejšej úpravy zohľadňovania cudzozemských odsúdení.
+
+**Staršie odsúdenia v iných členských štátoch.** Pri novom rozhodnutí o treste krajský súd preveril aj časovú pôsobnosť § 7b ods. 2. Na zahraničné odsúdenia, ktoré nadobudli právoplatnosť pred 1. januárom 2013, s poukazom na prechodné ustanovenie neprihliadol.
+
+*Krajský súd v Banskej Bystrici, rozsudok zo dňa 3. 4. 2018, [4To/154/2017](https://obcan.justice.sk/content/public/item/9c4bc5fd-6fe9-4a05-9738-ceb13c6644f0), ECLI:SK:KSBB:2018:6717010321.3.*
 
 ### § 438f — Prechodné ustanovenie k úpravám účinným od 1. augusta 2013
 

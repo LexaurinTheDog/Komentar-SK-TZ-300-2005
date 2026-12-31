@@ -34,17 +34,6 @@ Skutková podstata chráni riadny priebeh hospodárskej súťaže pred dvoma odl
 
 Kvalifikované skutkové podstaty v odseku 2 postihujú prísnejšie spôsobenie škody veľkého rozsahu, privodenie úpadku konkurenta, spáchanie z osobitného motívu alebo závažnejším spôsobom konania.
 
-**Citácia z odôvodnenia NS SR (dolovaná, nekurátorská):**
-
-- *NS SR* ECLI ECLI:SK:NSSR:2015:9015898787.1, 2015-11-24
-  > „Nad rámec argumentácie krajského súdu najvyšší súd zdôrazňuje, že pre trestný čin podvodu podľa § 250 ods. 5, Trestný zákon umožňuje uloženie trestu odňatia slobody na 5 (päť) až 12 (dvanásť) rokov."
-- *NS SR* ECLI ECLI:SK:NSSR:2015:9514100036.1, 2015-10-27
-  > „W., ktorý bol vo veci 2T/5/2005 vo väzbe v Ústave na výkon väzby Nitra pre trestný čin podvodu spolupáchateľstvom podľa § 9 ods. 2 k § 250 ods. 1. ods. 4 písm. a/, ods. 5 Trestného zákona účinného do 01.01.2006, v doposiaľ presne neustálenom čase najneskôr od 22. januára 2010 na nezistenom mieste, cez ďalšie doposiaľ neustálené osoby požiadal obžalovaného v 2 rade/ JUDr. Y."
-- *NS SR* sp. zn. 3 Ndt 5/2015, 2015-05-06
-  > „V tejto súvislosti najvyšší súd konštatuje, že v predmetnej veci je obvinený trestne stíhaný na Okresnom súde Poprad aj Okresnom súde Zvolen pre pokračovací trestný čin 4 3 Ndt 5/2015 podvodu podľa § 250 ods. 1, ods. 4 písm. b/ Trestného zákona účinného do 31. decembra 2005. V uvedenom prípade je preto potrebné vykonať spoločné konanie vo vzťahu ku všetkým čiastkovým skutkom tohto pokračovacieho trestného činu."
-- *NS SR* ECLI ECLI:SK:NSSR:2015:4306010439.1, 2015-04-22
-  > „vinným v bode 1/ z trestného činu podvodu podľa § 250 ods. 1, ods. 5 Trestného zákona v znení zákona č. 485/2001 Z. z., pričom rozsah spôsobenej škody bol ustálený na sume 35 004 600 Sk a v bodoch 2/ a 3/ z pokračovacieho trestného činu neodvedenia dane a poistného podľa § 148a ods. 1, ods. 2 písm. a/ Trestného zákona, kde spôsobená škoda predstavovala sumu 504 899 Sk."
-
 ### § 251 — Neoprávnené podnikanie
 
 > **§ 251**
@@ -78,15 +67,6 @@ Neoprávnené podnikanie postihuje výkon podnikateľskej činnosti bez potrebn�
 Odsek 2 obsahuje bohatú paletu kvalifikačných okolností — závažnejší spôsob konania, využitie inej osoby ako pracovnej sily (tzv. čierna práca), získanie väčšieho prospechu, páchanie verejným činiteľom alebo v súvislosti s výkonom zamestnania, ako aj špecifickú skutkovú podstatu neoprávneného poskytovania odborných služieb bez kvalifikácie (písm. e), ktorá chráni verejnosť pred rizikovým výkonom regulovaných povolaní.
 
 Odseky 3 a 4 postupňujú trestnosť podľa výšky spôsobenej škody (značná škoda, škoda veľkého rozsahu) alebo spáchania ako člen nebezpečného zoskupenia.
-
-**Citácia z odôvodnenia NS SR (dolovaná, nekurátorská):**
-
-- *NS SR* rozhodnutie z 2011-02-08, 2011-02-08
-  > „Uznesením Okresného riaditeľstva PZ, Úradu justičnej a kriminálnej polície v Poprade č. ČVS : ORP -516/OEK-P-2009 zo dňa 5.11.2009 bolo začaté trestné stíhanie podľa § 206 ods. l T restného poriadku proti ţalobkyni, ktorá bola obvinená z prečinu neoprávneného podnikania podľa ust. § 251 ods. l , ods. 2 písm. a/ Trestného zákona s poukazom na ust. § 138 písm. b/ Trestného zákona."
-- *NS SR* ECLI ECLI:SK:NSSR:2014:7612010026.1, 2014-06-26
-  > „Generálny prokurátor navrhol, aby Najvyšší súd Slovenskej republiky 1/ podľa § 386 ods. 1 Trestného poriadku vyslovil, že bol uznesením Krajského súdu v Košiciach, sp. zn. 8To 70/2012, zo dňa 2. októbra 2012 a predchádzajúcim uznesením Okresného súdu Rožňava, sp. zn. 1T 48/2012, zo dňa 21. júna 2012, porušený zákon v ustanovení § 319 Trestného poriadku a predchádzajúcim konaním v ustanoveniach § 241 ods. 1 písm. c/ Trestného poriadku, § 215 ods. 1 písm. b/ Trestného poriadku a § 8 ods. 1, § 251 ods. 1, ods. 2 písm. a/ Trestného zákona, v prospech obžalovanej JUDr. M."
-- *NS SR* sp. zn. 6 Tdo 32/2013, 2014-06-26
-  > „Generálny prokurátor navrhol, aby Najvyšší súd Slovenskej republiky 1/ podľa § 386 ods. 1 Trestného poriadku vyslovil, že bol uznesením Krajského súdu v Košiciach, sp. zn. 8To 70/2012, zo dňa 2. októbra 2012 a predchádzajúcim uznesením Okresného súdu Rožňava, sp. zn. 1T 48/2012, zo dňa 21. júna 2012, porušený zákon v ustanovení § 319 Trestného poriadku a predchádzajúcim konaním v ustanoveniach § 241 ods. 1 písm. c/ Trestného poriadku, § 215 ods. 1 písm. b/ Trestného poriadku a § 8 ods. 1, § 251 ods. 1, ods. 2 písm. a/ Trestného zákona, v prospech obžalovanej JUDr. S. K., nar."
 
 ### § 251a — Neoprávnené zamestnávanie
 
@@ -170,17 +150,6 @@ Chráni devízové hospodárstvo pred neoprávneným obchodovaním s devízovým
 
 Odseky 2 a 3 postupňujú trest podľa výšky získaného prospechu, spáchania ako člen nebezpečného zoskupenia alebo za krízovej situácie — posledná okolnosť reflektuje osobitnú spoločenskú škodlivosť devízových deliktov v období hospodárskej alebo bezpečnostnej krízy.
 
-**Citácia z odôvodnenia NS SR (dolovaná, nekurátorská):**
-
-- *NS SR* ECLI ECLI:SK:NSSR:2016:4110011421.1, 2016-08-18
-  > „Nad rámec uvedeného si najvyšší súd dovoľuje skonštatovať, že konanie tak ako je vymedzené v skutkovej vete napĺňa všetky zákonné znaky trestného činu podielnictva podľa § 251 ods. 1 písm. a/ Tr. zák. (napokon túto skutočnosť nespochybňuje ani obhajoba, ktorá netvrdí, že by skutok nebol trestným činom, iba tvrdí, že nejde o trestný čin podľa § 252 Tr. zák.), za ktorý Trestný zákon umožňoval uložiť trest odňatia slobody až na dva roky."
-- *NS SR* sp. zn. 5 Tdo 55/2016, 2016-08-18
-  > „Nad rámec uvedeného si najvyšší súd dovoľuje skonštatovať, že konanie tak ako je vymedzené v skutkovej vete napĺňa všetky zákonné znaky trestného činu podielnictva podľa § 251 ods. 1 písm. a/ Tr. zák. (napokon túto skutočnosť nespochybňuje ani obhajoba, ktorá netvrdí, že by skutok nebol trestným činom, iba tvrdí, že nejde o trestný čin podľa § 252 Tr. zák.), za ktorý Trestný zákon umožňoval uložiť trest odňatia slobody až na dva roky."
-- *NS SR* ECLI ECLI:SK:NSSR:2018:5613205401.1, 2018-11-22
-  > „Vychádzal z toho, že uznesením vyšetrovateľa Policajného zboru, Okresného úradu vyšetrovania Liptovský Mikuláš z 30. januára 2002 bol žalobca obvinený z trestného činu legalizácie príjmu z trestnej činnosti podľa § 252 ods. 1 písm. b/, ods. 3 Trestného zákona, rozsudkom Okresného súdu Liptovský Mikuláš z 18. apríla 2012 sp. zn. 2 T 18/2011 bol však podľa § 285 písm. a/ Trestného poriadku oslobodený."
-- *NS SR* sp. zn. 3 Tost 23/2015, 2015-10-14
-  > „pre pokračovací trestný čin legalizácie príjmu z trestnej činnosti spolupáchateľstvom podľa § 9 ods. 2 k § 252 ods. 1 písm. a/, písm. b/, ods. 3 Trestného zákona účinného do 31. decembra 2005 a iné, vedenej na Krajskom súde v Bratislave pod sp. zn. 3T/2/2005, o sťažnosti obžalovaných JUDr. J."
-
 ### § 253 — Nepovolená výroba liehu, tabaku a tabakových výrobkov
 
 > **§ 253**
@@ -193,10 +162,9 @@ Odseky 2 a 3 postupňujú trest podľa výšky získaného prospechu, spáchania
 
 Postihuje neoprávnenú výrobu liehu, tabaku a tabakových výrobkov vo väčšom množstve bez povolenia, ako aj ich prechovávanie či uvádzanie do obehu (odsek 1, subsidiárne voči prísnejšie trestným skutkovým podstatám, napríklad daňovým deliktom pri súbežnom krátení spotrebnej dane), a samostatne zhotovenie alebo prechovávanie výrobného zariadenia (odsek 2). Ide o ochranu regulácie výroby týchto rizikových a fiškálne významných komodít pred paralelnou „tieňovou“ výrobou.
 
-**Citácia z odôvodnenia NS SR (dolovaná, nekurátorská):**
+**Vlastná výroba ako vysvetlenie pôvodu liehu.** Najvyšší súd vychádzal v daňovej veci z právoplatného odsúdenia podľa § 253 ods. 1 a 2. Žalobca vysvetlil, ako sa k liehu dostal, keď uviedol, že ho vyrobil sám. Pre § 12 ods. 2 písm. a) a ods. 3 vtedajšieho zákona č. 105/2004 Z. z. však musel preukázať aj súlad so zákonom. Chýbalo mu povolenie aj registrácia na colnom úrade na pestovateľské pálenie ovocia. Najvyšší súd potvrdil zamietnutie žaloby proti vyrubeniu dane. O vine znovu nerozhodoval.
 
-- *NS SR* sp. zn. 2Sžf/9/2011, 2012-03-21
-  > „Najvyšší súd Slovenskej republiky zdôrazňuje, ţe k zničeniu liehu prišlo na základe právoplatného rozsudku Okresného súdu Ţilina sp. zn. 22T 14/2006 zo dňa 16. októbra 2006, ktorým bolo konštatované protiprávne konanie ţalobcu – prečin nepovolenej výroby liehu podľa § 253 ods. 1, ods. 2 Trestného zákona."
+*NS SR, rozsudok zo dňa 21. 3. 2012, [2Sžf/9/2011](https://www.nsud.sk/ws/opendata.php?getDecision&id=21052).*
 
 ### § 254 — Porušovanie predpisov o obehu tovaru v styku s cudzinou
 
@@ -226,16 +194,17 @@ Chráni záujem štátu na riadnej regulácii zahraničného obchodu — odsek 1
 
 Kvalifikačné znaky v odsekoch 3 až 5 postupňujú trestnosť podľa spolupáchania s najmenej dvoma osobami, výšky spôsobenej škody a spáchania ako člen nebezpečného zoskupenia — hraničná hodnota v odseku 2 je jednou z mála konkrétnych peňažných súm uvedených priamo v texte tejto hlavy.
 
-**Citácia z odôvodnenia NS SR (dolovaná, nekurátorská):**
+**Dovoz cigariet a ich označenie.** Okresný súd pri schválení dohody zahrnul do opisu skutku opakované cezhraničné prevozy aj posledný pokus, pri ktorom kontrola odhalila ukryté cigarety. Porušenie obmedzení dovozu a prevozu posúdil podľa vtedajšieho odseku 1 a odseku 4 písm. b) v jednočinnom súbehu s prečinom podľa § 279. Množstvo pri skorších prevozoch výrok presne neurčil.
 
-- *NS SR* ECLI ECLI:SK:NSSR:2020:5018200377.1, 2020-09-10
-  > „24. Krajský súd neprihliadol na dôvodnú námietku sťažovateľa, že colný dlh mal vzniknúť podľa colného orgánu nesprávnou deklaráciou tovaru dovozcom - sťažovateľom (trestný čin porušovania predpisov o obehu tovaru v styku s cudzinou podľa § 254 Trestného zákona ani ostatné súvisiace trestné činy nie je možné spáchať z nedbanlivosti, iba úmyselne)."
-- *NS SR* sp. zn. 4 Cdo 96/2010, 2010-05-20
-  > „z 31. mája 2005, O., bola vec podozrenia zo spáchania trestného činu zatajenia veci podľa § 254 ods. 2 Trestného zákona a trestného činu krádeže podľa § 247 ods. 1 a ods. 5 písm. c/ Trestného zákona, ktorých sa mala dopustiť a ktoré okrem iného mali byť dôvodom jej dedičskej nespôsobilosti, odmietnutá z dôvodu, že na základe vykonaného vyšetrovania bolo zistené, že táto nenaplnila skutkovú podstatu ani jedného z uvedených trestných činov, ani iných trestných činov uvedených v Trestnom zákone."
-- *NS SR* sp. zn. 3 Tost 3/2008, 2009-07-08
-  > „Súd ďalej žiadal od prokurátora špecifikovať žalovaný skutok, a to s poukazom na zostavenie colného dlhu zo spotrebnej dane, dane z pridanej hodnoty a cla, keďže do úvahy prichádza aj právne posúdenie tohto skutku ešte podľa ďalších ustanovení zákona (§ 124 ods. 2 Tr. zák., resp. podľa § 254 ods. 2 zák. č. 300/2005 Z.z. v znení neskorších predpisov – Trestný zákon)."
-- *NS SR* sp. zn. 2 To 4/2011, 2011-09-20
-  > „Tak je tomu i podľa súčasne účinného Trestného zákona (§ 254 ods. 2), avšak pri použití prísnejšej sankcie (pre žalovaný čin by išlo o sadzbu sedem až dvanásť rokov podľa § 254 ods. 5, § 125 ods. 1 Tr. zák. v znení účinnom od 1. januára 2006, čo je pre páchateľa v dotknutej veci najmenej priaznivá zákonná úprava)."
+*Okresný súd Košice I, rozsudok zo dňa 20. 1. 2015, [5T/2/2015](https://obcan.justice.sk/content/public/item/bea97346-0dee-4391-89bd-ff9639d6fac9), ECLI:SK:OSKE1:2015:7115010035.2.*
+
+**Ktoré platby sa pri dovoze posudzujú spoločne.** V prípade liehu deklarovaného ako potravinárska esencia Najvyšší súd pri porovnaní právnych úprav vysvetlil, že odsek 2 v znení účinnom v roku 2011 zahŕňal popri cle aj ďalšie platby vyberané pri dovoze podľa osobitných zákonov. Rovnaký rozsah pripísal skoršej úprave, podľa ktorej k clu pripočítal spotrebnú daň, DPH aj dovoznú prirážku. Colné orgány lieh zaistili a zlikvidovali, takže ku skráteniu platieb nedošlo. O vine za pokus súd rozhodol podľa priaznivejšieho skoršieho zákona. Ustanovenie § 254 použil na porovnanie.
+
+*NS SR, rozsudok zo dňa 20. 9. 2011, [2 To 4/2011](https://www.nsud.sk/ws/opendata.php?getDecision&id=22772).*
+
+**Možná slovenská kvalifikácia pri európskom zatýkacom rozkaze.** Pri rozhodovaní o predbežnej väzbe Najvyšší súd uviedol, že skutok opísaný v britskom rozkaze, ktorý sa týkal prepravy tabakových výrobkov bez zaplatenia cla, by bolo možné posúdiť podľa vtedajšieho odseku 2 v spojení s odsekom 5 písm. a). Išlo o doplňujúcu úvahu. Vzhľadom na zaradenie činu štátom pôvodu a trestnú sadzbu súd nepovažoval skúmanie obojstrannej trestnosti za potrebné. O vine ani o preukázaní škody veľkého rozsahu tým nerozhodol.
+
+*NS SR, uznesenie zo dňa 30. 9. 2015, [2 Tost 33/2015](https://www.nsud.sk/ws/opendata.php?getDecision&id=46399).*
 
 ### § 255 — Porušovanie predpisov o nakladaní s kontrolovaným tovarom a technológiami
 
@@ -250,17 +219,6 @@ Kvalifikačné znaky v odsekoch 3 až 5 postupňujú trestnosť podľa spolupác
 Ustanovenia § 255 až § 257 zdieľajú v zdrojovom texte spoločný marginálny nadpis „Porušovanie predpisov o nakladaní s kontrolovaným tovarom a technológiami“ a chránia medzinárodný kontrolný režim nad citlivým (tzv. dual-use) tovarom a technológiami, ktorých vývoz, dovoz alebo iné nakladanie podlieha osobitným (najmä exportno-kontrolným a sankčným) predpisom.
 
 § 255 postihuje priame porušenie zákazu alebo obmedzenia nakladania s takýmto tovarom (odsek 1) a prísnejšie neoprávnený vývoz alebo prevod kontrolovaného tovaru na cudzí štát, zahraničnú organizáciu alebo cudzieho činiteľa (odsek 2) — druhá skutková podstata má citeľne vyššiu sadzbu, čo odzrkadľuje väčšiu spoločenskú nebezpečnosť faktického úniku kontrolovaného tovaru za hranice oproti samotnému porušeniu vnútroštátneho režimu.
-
-**Citácia z odôvodnenia NS SR (dolovaná, nekurátorská):**
-
-- *NS SR* ECLI ECLI:SK:NSSR:2018:1510010828.1, 2018-01-11
-  > „za vinného z trestného činu porušovania povinnosti pri správe cudzieho majetku podľa § 255 ods. 1, ods. 3 Tr. zák. účinného do 31. decembra 2005 (ďalej len „Trestný zákon“) v znení zákona č. 227/2005 Z. z. v jednočinnom súbehu s trestným činom poškodzovania veriteľa podľa § 256 ods. 1 písm. a), ods. 4 písm. b) Trestného zákona v znení zákona č. 227/2005 Z. z., a to na skutkovom základe uvedenom v rozsudku."
-- *NS SR* sp. zn. 5Tdo/80/2017, 2018-01-11
-  > „uznal za vinného z trestného činu porušovania povinnosti pri správe cudzieho majetku podľa § 255 ods. 1, ods. 3 Trestného zákona, pričom obvinenému uložil podľa § 255 ods. 3 Trestného zákona trest odňatia slobody vo výmere 18 (osemnásť) mesiacov, ktorého výkon podmienečne odložil na skúšobnú dobu v trvaní 2 (dvoch) rokov."
-- *NS SR* sp. zn. 7 Cdo 262/2015, 2016-03-16
-  > „Pv 707/1999 z 30. novembra 1999 o začatí trestného stíhania a súčasne vznesení obvinenia voči navrhovateľovi pre trestný čin porušovania povinností pri správe cudzieho majetku podľa § 255 ods. 1 a ods. 2 písm. a/ Trestného zákona účinného do 31. augusta 1999 bol navrhovateľ obvinený zo spáchania uvedeného trestného činu."
-- *NS SR* ECLI ECLI:SK:NSSR:2015:6108011485.1, 2015-11-11
-  > „mohlo minimálne napĺňať znaky skutkovej podstaty trestného činu porušovania povinnosti pri správe cudzieho majetku podľa § 255 Trestného zákona."
 
 ### § 256 — Porušovanie predpisov o nakladaní s kontrolovaným tovarom a technológiami
 
@@ -288,17 +246,6 @@ Ustanovenia § 255 až § 257 zdieľajú v zdrojovom texte spoločný margináln
 
 Postihuje osobitnú kategóriu páchateľa — osobu, ktorá poruší dôležitú povinnosť svojho zamestnania, povolania, postavenia či funkcie a tým spôsobí neoprávnené vydanie povolenia na nakladanie s kontrolovaným tovarom alebo únik takého tovaru z evidencie. Ide teda o „vnútorného“ páchateľa v administratívnom alebo kontrolnom aparáte, ktorého zlyhanie umožní obídenie exportno-kontrolného režimu, s kvalifikáciami podľa toho, či sa tovar dostal do cudziny, akej výšky škody a či šlo o úmysel získať značný, resp. veľký prospech.
 
-**Citácia z odôvodnenia NS SR (dolovaná, nekurátorská):**
-
-- *NS SR* ECLI ECLI:SK:NSSR:2018:5714010376.1, 2018-03-14
-  > „Rovnako treba poukázať na fakt, že ak by bol najvyšší súd akceptoval námietku obvineného, že mal byť udelený trest podľa § 256 ods. 3 Trestného zákona účinného do 31. decembra 2005, dolná hranica trestnej sadzby je rovnaká ako bola obvinenému uložená, a preto taktiež s poukazom na ustanovenie § 371 ods. 5 Trestného poriadku nemožno túto námietku akceptovať, nakoľko zmena odseku pri udeľovaní trestu by nemala takú intenciu, aby zásadne ovplyvnila postavenie obvineného."
-- *NS SR* sp. zn. 3Tdo/54/2017, 2018-03-14
-  > „Na základe uvedeného je teda zrejmé, že poškodené spoločnosti využili svoje oprávnenia na vymoženie dlžnej sumy od obvineného, ktorý ako živnostník ručil celým svojím majetkom, avšak neúspešne práve kvôli vyššie spomínaným úkonom obvineného, ktorými sa zbavil svojho majetku, čím naplnil skutkovú podstatu trestného činu poškodzovania veriteľa podľa § 256 ods. 1 písm. a) Trestného zákona účinného do 31. decembra 2005, preto najvyšší súd nemôže prihliadať na túto námietku obvineného."
-- *NS SR* ECLI ECLI:SK:NSSR:2018:1510010828.1, 2018-01-11
-  > „za vinného z trestného činu porušovania povinnosti pri správe cudzieho majetku podľa § 255 ods. 1, ods. 3 Tr. zák. účinného do 31. decembra 2005 (ďalej len „Trestný zákon“) v znení zákona č. 227/2005 Z. z. v jednočinnom súbehu s trestným činom poškodzovania veriteľa podľa § 256 ods. 1 písm. a), ods. 4 písm. b) Trestného zákona v znení zákona č. 227/2005 Z. z., a to na skutkovom základe uvedenom v rozsudku."
-- *NS SR* sp. zn. 5Tdo/80/2017, 2018-01-11
-  > „V predmetnej trestnej veci si obvinený po vznesení obvinenia pre trestný čin porušovania povinnosti pri správe cudzieho majetku podľa § 255 ods. 1, ods. 3 Trestného zákona a trestný čin poškodzovania veriteľa podľa § 256 ods. 1 písm. a), ods. 4 písm. a), písm. b) Trestného zákona zvolil za obhajcu JUDr. Ondreja Mularčíka z Advokátskej kancelárie MULARČÍK A PARTNERI, s.r.o., ktorý obvineného zastupoval v prípravnom konaní a v pôvodnom súdnom konaní."
-
 ### § 257 — Porušovanie predpisov o nakladaní s kontrolovaným tovarom a technológiami
 
 > **§ 257**
@@ -310,17 +257,6 @@ Postihuje osobitnú kategóriu páchateľa — osobu, ktorá poruší dôležit�
 **Výklad:**
 
 Dopĺňa postih podvodného vylákania potrebného dokladu na základe nepravdivých alebo neúplných údajov (odsek 1) a poškodenia, zatajenia či nevedenia evidencie kontrolovaného tovaru vrátane zásahu do počítačového systému, v ktorom sa táto evidencia vedie (odsek 2). Spolu s § 255 a § 256 tak vytvára uzavretý systém trestnoprávnej ochrany exportno-kontrolného režimu — postihuje samotné porušenie zákazu, zlyhanie zodpovednej osoby aj podvodné či ničiace konanie voči podkladovej evidencii.
-
-**Citácia z odôvodnenia NS SR (dolovaná, nekurátorská):**
-
-- *NS SR* ECLI ECLI:SK:NSSR:2020:4118010354.1, 2020-09-09
-  > „Najvyšší súd opätovne pripomína, že výrok o vine - právna kvalifikácia konania obvineného podľa § 171 ods. 1 písm. c), písm. d), ods. 2 písm. c), písm. d) Trestného zákona s poukazom na ustanovenie § 138 písm. d), písm. j) Trestného zákona a § 139 ods. 1 písm. a) Trestného zákona, je po priznaní viny obvineným v zmysle § 257 ods. 5 Trestného poriadku nemenná a neodvolateľná, ak dovolací súd nezistí naplnenie dovolacieho dôvodu podľa § 371 ods. 1 písm. c) Trestného poriadku."
-- *NS SR* ECLI ECLI:SK:NSSR:2020:4617010783.1, 2020-07-08
-  > „Citovaný výňatok sa má podľa dovolateľa týkať poľahčujúcej okolnosti podľa § 36 písm. n) Trestného zákona, ktorá sa po postupe v zmysle § 257 ods. 7 Trestného poriadku stáva v určitom zmysle kvalifikovanou okolnosťou, majúcou za následok možnosť nevykonania dokazovania v určitom rozsahu na hlavnom pojednávaní."
-- *NS SR* ECLI ECLI:SK:NSSR:2019:3517010220.1, 2019-07-23
-  > „existenciu poľahčujúcej okolnosti, a to priznanie k trestnej činnosti na hlavnom pojednávaní podľa § 36 písm. n) Trestného zákona postupom podľa § 257 Trestného poriadku."
-- *NS SR* ECLI ECLI:SK:NSSR:2019:7614010530.1, 2019-04-16
-  > „Zo zápisnice o hlavnom pojednávaní Okresného súdu Spišská Nová Ves zo 7. novembra 2014 vyplýva, že obvinený bol poučený o svojom práve urobiť niektoré z vyhlásení podľa § 257 ods. 1 Trestného zákona, ako aj o následkoch vyhlásenia v zmysle § 257 ods. 2 Trestného poriadku (č.l."
 
 ### § 258 — Ohrozenie devízového hospodárstva
 
@@ -349,17 +285,6 @@ Postihuje ohrozenie devízového hospodárstva porušením devízových predpiso
 ---
 
 ## Druhý diel — Trestné činy proti hospodárskej disciplíne
-
-**Citácia z odôvodnenia NS SR (dolovaná, nekurátorská):**
-
-- *NS SR* sp. zn. 2 To 4/2011, 2011-09-20
-  > „Keďže teda bolo v neprospech obvineného porušené ustanovenie Trestného zákona, najvyšší súd podľa § 258 ods. 1 písm. d/, ods. 2 Tr. por. v znení účinnom do 1. januára 2006 zrušil napadnutý rozsudok v časti, týkajúcej sa obžalovaného T."
-- *NS SR* sp. zn. 3 Tdo 37/2010, 2011-01-12
-  > „Krajský súd v Nitre rozsudkom zo dňa 16. januára 2007, sp. zn. 3To 80/2006, na podklade odvolania podaného prokurátorom, podľa § 258 ods. 1 písm. b/, písm. d/ Trestného zákona č. 141/1961 Zb."
-- *NS SR* ECLI ECLI:SK:NSSR:2020:5819010093.2, 2020-05-21
-  > „Odôvodnenie Najvyšší súd Slovenskej republiky (ďalej len „najvyšší súd") ako súd dovolací,na podklade dovolania obvineného rozsudkom z 21. mája 2020, sp. zn. 5 Tdo 14/2020 vyslovil, že rozsudkom Krajského súdu v Žiline z 27. augusta 2019, sp. zn. 1To/64/2019, bol porušený zákon v ustanoveniach § 321 ods. 1 písm. d), ods. 3, § 322 ods. 3, § 37 ods. 1 písm. c), § 119 ods. 2, § 258 ods. 4 Trestného poriadku a § 125 ods. 1, § 172 ods. 2 písm. e) Trestného zákona v neprospech obvineného K.."
-- *NS SR* ECLI ECLI:SK:NSSR:2020:5819010093.1, 2020-05-21
-  > „proti rozsudku Krajského súdu v Žiline z 27. augusta 2019, sp. zn. 1To/64/2019, takto rozhodol: Podľa § 386 ods. 1, ods. 2 Trestného poriadku, z dôvodu podľa § 371 ods. 1 písm. c), písm. g) a písm. i) Trestného poriadku, rozsudkom Krajského súdu v Žiline z 27. augusta 2019, sp. zn. 1To/64/2019, b o l p o r u š e n ý z á k o n v ustanoveniach § 321 ods. 1 písm. d), ods. 3, § 322 ods. 3, § 37 ods. 1 písm. c), § 119 ods. 2, § 258 ods. 4 Trestného poriadku a § 125 ods. 1, § 172 ods. 2 písm. e) Trestného zákona, v neprospech obvineného K.."
 
 ### § 259 — Skresľovanie údajov hospodárskej a obchodnej evidencie
 
@@ -409,16 +334,33 @@ Skutková podstata chráni pravdivosť a úplnosť údajov v širokom okruhu hos
 
 Odsek 2 rozširuje trestnosť na zásah do počítačového systému alebo fyzické zničenie, poškodenie či nevedenie podkladov s rovnakým úmyslom. Kvalifikované skutkové podstaty (odseky 3 a 4) postupňujú trest podľa výšky spôsobenej škody, závažnejšieho spôsobu konania, osobitného motívu alebo spôsobenia obzvlášť závažnej poruchy v chode hospodárstva Slovenskej republiky — táto posledná okolnosť je jednou z najprísnejšie formulovaných kvalifikácií v celej hlave a odráža systémový význam dôveryhodnosti hospodárskej evidencie pre fungovanie štátu.
 
-**Citácia z odôvodnenia NS SR (dolovaná, nekurátorská):**
+**Údaje slúžiace na kontrolu účtovníctva.** V daňovej veci Najvyšší súd vysvetlil, prečo má osoba zodpovedná za účtovný prípad disponovať hodnovernými informáciami o dodaní. V bode 36 v tejto súvislosti upozornil na možnosť použitia odseku 1 písm. c) pri nepravdivých alebo hrubo skresľujúcich údajoch či zatajení povinných údajov. Rozhodoval o odpočítaní DPH a nevyslovil trestnú vinu konkrétnej osoby.
 
-- *NS SR* ECLI ECLI:SK:NSSR:2021:4217010768.1, 2021-02-10
-  > „Obvinená je toho názoru, že skutok tak ako bol ustálený, nenapĺňa znaky prečinu skresľovania údajov hospodárskej a obchodnej evidencie podľa § 259 ods. 1 písm. g) Trestného zákona."
-- *NS SR* ECLI ECLI:SK:NSSR:2019:6112010785.2, 2019-12-18
-  > „pre pokračovací zločin skresľovania údajov hospodárskej a obchodnej evidencie v štádiu prípravy podľa § 13 ods. 1 k § 259 ods. 1 písm. g), ods. 4 písm. a) Trestného zákona, na neverejnom zasadnutí konanom dňa 18. decembra 2019 v Bratislave, o dovolaní obvineného H."
-- *NS SR* sp. zn. 3Tdo/43/2018, 2018-09-26
-  > „uznaná za vinnú zo zločinu porušovania povinnosti pri správe cudzieho majetku podľa § 237 ods. 1, ods. 3 písm. a) Trestného zákona v súbehu so zločinom skresľovania údajov hospodárskej a obchodnej evidencie podľa § 259 ods. 1 písm. c), ods. 3 písm. a) Trestného zákona na tom skutkovom základe, že - ako zamestnankyňa spol."
-- *NS SR* ECLI ECLI:SK:NSSR:2018:9017200124.1, 2018-04-18
-  > „zn. 6To/34/2017 uznaný za vinného z prečinu skresľovania údajov hospodárskej a obchodnej evidencie podľa § 259 ods. 1 písm. c), ods. 2 písm. b) Trestného zákona, za čo mu bol uložený trest odňatia slobody vo výmere jeden rok s podmienečným odkladom na skúšobnú dobu dvoch rokov."
+*NS SR, rozsudok zo dňa 24. 1. 2017, [1Sžf/91/2015](https://www.nsud.sk/ws/opendata.php?getDecision&id=150130), ECLI:SK:NSSR:2017:6014200874.1.*
+
+**Význam skorších zápisníc a vedomosť konateľky.** Krajský súd uznal, že májová a júlová zápisnica priamo neslúžili na zápis do obchodného registra. Ich význam videl v tom, že na ne nadväzovalo odvolanie druhej konateľky. Samotný podpis listín bez spoľahlivej vedomosti o nepravdivosti údajov by nepostačoval. Súd prihliadol na aktívnu účasť obžalovanej na úkonoch smerujúcich k odvolaniu spolukonateľky.
+
+*Krajský súd v Nitre, uznesenie zo dňa 20. 2. 2019, [2To/9/2019](https://obcan.justice.sk/content/public/item/0aa0c1c1-75da-408a-94cf-16fe7495db6b), ECLI:SK:KSNR:2019:4217010768.1.*
+
+**Nepravdivosť údajov v podkladoch pre obchodný register.** Najvyšší súd pri výklade odseku 1 písm. g) vysvetlil, že obsah informácie sa môže rozchádzať so skutočným stavom aj len sčasti. Pri posúdení skutkovej vety označil konkrétne údaje o odvolaní konateľky a vylúčení spoločníčky predložené registrovému súdu. Obe skutočnosti podliehali zápisu a na podklade návrhu došlo k výmazu v oboch postaveniach. V tom súd videl zásah do chráneného záujmu na pravdivosti zápisov.
+
+*NS SR, uznesenie zo dňa 10. 2. 2021, [6Tdo/78/2019](https://www.nsud.sk/ws/opendata.php?getDecision&id=122899), ECLI:SK:NSSR:2021:4217010768.1.*
+
+**Rozpor medzi výrokom o vzniku škody a odôvodnením prípravy.** Krajský súd zistil, že okresný súd v odôvodnení vychádzal z hrozby škody, no vo výroku v bodoch 1 a 3 uviedol jej spôsobenie. V novom výroku odlíšil uskutočnené zmeny v obchodnom registri od majetkovej škody, ktorá by nastala pri včasnom neodhalení konania. Zmluvu o kúpe nehnuteľností polícia zaistila pred podaním návrhu na vklad.
+
+*Krajský súd v Banskej Bystrici, rozsudok zo dňa 31. 1. 2017, [5To/114/2016](https://obcan.justice.sk/content/public/item/6792828c-3cf2-41b1-91a4-dba85585a94a), ECLI:SK:KSBB:2017:6112010785.2.*
+
+**Význam zamýšľaného následku.** Najvyšší súd pri ďalšom dovolaní v tej istej veci odkázal na svoje uznesenie 6Tdo/54/2017. Pri posúdení prípravy pokračovacieho zločinu podľa odseku 1 písm. g) a odseku 4 písm. a) vychádzal z toho, že škoda veľkého rozsahu hrozila. Námietky o rozporoch vo výpovediach posúdil oddelene ako skutkové.
+
+*NS SR, uznesenie zo dňa 18. 12. 2019, [2Tdo/71/2019](https://www.nsud.sk/ws/opendata.php?getDecision&id=128014), ECLI:SK:NSSR:2019:6112010785.2.*
+
+**Zrušený prvostupňový záver o súbehu.** Okresný súd posúdil úpravy evidencie na zakrytie protiprávneho konania a škody ako ďalší zločin popri § 237. Krajský súd v konaní 4To/99/2017 rozsudok v celom rozsahu zrušil a pri vlastnom rozhodnutí túto kvalifikáciu vypustil. Prvostupňový výrok o súbehu preto neobstál.
+
+*Okresný súd Bratislava III, rozsudok zo dňa 28. 6. 2017, [46T/221/2016](https://obcan.justice.sk/content/public/item/71e8726b-51ac-4968-8256-9956a2ce81c3), ECLI:SK:OSBA3:2017:1316010886.2.*
+
+**Zakrytie už spôsobenej majetkovej škody.** Krajský súd rozlíšil okamih vzniku škody a neskoršiu manipuláciu s účtovnou a skladovou evidenciou. Škodu spôsobilo vydanie tovaru bez úhrady. Úpravy evidencie iba sťažovali odhalenie už dokonaného činu. V tejto súvislosti súd pre subsidiaritu vylúčil jednočinný súbeh ohrozovacieho činu podľa § 259 s poruchovým činom podľa § 237. Opis manipulácie v skutkovej vete ponechal.
+
+*Krajský súd v Bratislave, rozsudok zo dňa 11. 1. 2018, [4To/99/2017](https://obcan.justice.sk/content/public/item/209d5748-9da1-4018-9c10-a7fa37e55820), ECLI:SK:KSBA:2018:1316010886.1.*
 
 ### § 260 — Nedbanlivostné skresľovanie údajov hospodárskej a obchodnej evidencie
 
@@ -432,16 +374,17 @@ Nedbanlivostná forma trestného činu skresľovania údajov hospodárskej a obc
 
 Zdrojový text ustanovenia obsahuje formuláciu „odňatím slobody až na jeden rok až päť rokov“, ktorá kombinuje dve odlišné vyjadrenia hranice trestnej sadzby („až na“ a „až“); túto textovú nezrovnalosť preberáme verbatim zo zdroja bez opravy alebo domýšľania správneho znenia.
 
-**Citácia z odôvodnenia NS SR (dolovaná, nekurátorská):**
+**Daňový výdavok a hranice záverov daňového súdu.** V spore o výdavky na nákup zlata súd spojil prvotnú kontrolu výdavku s hodnovernosťou podkladov na jeho zaúčtovanie. Pri odkaze na § 259 a § 260 v bode 45 upozornil na možný trestnoprávny dôsledok. Rozsudok o dani z príjmov sám nepreukazuje nedbanlivosť ani spôsobenie škody veľkého rozsahu.
 
-- *NS SR* ECLI ECLI:SK:NSSR:2017:5015200618.1, 2017-04-25
-  > „45. Tiež musí Najvyšší súd zdôrazniť, že právo nie je bezmocné, pokiaľ osoba zodpovedná za zaúčtovanie účtovného prípadu nerešpektuje citovaný zák. č. 431/2002 Z.z., nakoľko potom uvedeným postupom môže naplniť skutkovú podstatu trestného činu (§ 259, resp. § 260 Trestného zákona)."
-- *NS SR* ECLI ECLI:SK:NSSR:2017:6014200874.1, 2017-01-24
-  > „Podľa § 260 Trestného zákona v citovanom znení kto sa z nedbanlivosti dopustí trestného činu skresľovania údajov hospodárskej a obchodnej evidencie konaním uvedeným v § 259 ods. 1 okrem písmena a) alebo b) a spôsobí ním škodu veľkého rozsahu (>500x266), potrestá sa odňatím slobody až na tri roky až osem rokov."
-- *NS SR* ECLI ECLI:SK:NSSR:2017:6014201706.1, 2017-01-24
-  > „Podľa § 260 Trestného zákona v citovanom znení kto sa z nedbanlivosti dopustí trestného činu skresľovania údajov hospodárskej a obchodnej evidencie konaním uvedeným v § 259 ods. 1 okrem písmena a) alebo b) a spôsobí ním škodu veľkého rozsahu (>500x266), potrestá sa odňatím slobody až na tri roky až osem rokov."
-- *NS SR* sp. zn. 1Sžf/91/2015, 2017-01-24
-  > „Podľa § 260 Trestného zákona v citovanom znení kto sa z nedbanlivosti dopustí trestného činu skresľovania údajov hospodárskej a obchodnej evidencie konaním uvedeným v § 259 ods. 1 okrem písmena a) alebo b) a spôsobí ním škodu veľkého rozsahu (>500x266), potrestá sa odňatím slobody až na tri roky až osem rokov."
+*NS SR, rozsudok zo dňa 25. 4. 2017, [1Sžf/80/2016](https://www.nsud.sk/ws/opendata.php?getDecision&id=148112), ECLI:SK:NSSR:2017:5015200618.1.*
+
+**Kontrola dokladu pri odpočítaní DPH.** V bode 36 odvolací súd spojil podpis zodpovednej osoby s jej vedomosťami o dodaní tovaru alebo služby. Pri odkaze na nedbanlivostnú formu skresľovania údajov pripomenul aj podmienku spôsobenia škody veľkého rozsahu. V tejto veci preskúmaval vyrubenie rozdielu dane. O naplnení znakov trestného činu nerozhodoval.
+
+*NS SR, rozsudok zo dňa 24. 1. 2017, [1Sžf/91/2015](https://www.nsud.sk/ws/opendata.php?getDecision&id=150130), ECLI:SK:NSSR:2017:6014200874.1.*
+
+**Rozdiely dane za viac období a trestnoprávna škoda.** Pri preskúmaní viacerých rozhodnutí o DPH odvolací súd upozornil na možné trestnoprávne následky porušenia účtovných povinností (bod 36). Z potvrdenia rozsudku krajského súdu nemožno vyvodiť, že vyrubené rozdiely dane sú zároveň škodou veľkého rozsahu spôsobenou nedbanlivým skreslením údajov.
+
+*NS SR, rozsudok zo dňa 24. 1. 2017, [1Sžf/22/2016](https://www.nsud.sk/ws/opendata.php?getDecision&id=150927), ECLI:SK:NSSR:2017:6014201706.1.*
 
 ### § 261 — Poškodzovanie finančných záujmov Európskej únie
 
@@ -475,16 +418,77 @@ Kľúčové ustanovenie na ochranu finančných záujmov Európskej únie postih
 
 Odsek 3 postihuje osobitnú kategóriu „vnútorných“ páchateľov — zamestnancov, členov, zástupcov alebo iné osoby oprávnené konať za poskytovateľa prostriedkov, ktoré vedome umožnia ich získanie žiadateľovi nespĺňajúcemu podmienky, alebo ich protiprávne zadržanie či použitie. Kvalifikačné okolnosti (odseky 4 až 6) postupňujú trest podľa výšky spôsobenej škody, osobitného motívu, závažnejšieho spôsobu konania alebo spáchania ako člen nebezpečného zoskupenia. Ustanovenie zodpovedá záväzku Slovenskej republiky trestnoprávne postihovať konania poškodzujúce finančné záujmy Únie.
 
-**Citácia z odôvodnenia NS SR (dolovaná, nekurátorská):**
+**Umožnenie sprenevery v znení účinnom do 31. decembra 2017.** Najvyšší súd odlíšil konanie páchateľky od následku, ktorý tým umožnila. V žiadostiach vedome uvádzala nesprávny rozsah pracovnej asistencie a prostriedky z rozpočtu Európskej únie použila na iný účel. Tým podľa súdu umožnila trvalé prisvojenie príspevkov. Vysvetlil, že sprenevery sa mohla dopustiť aj iná osoba. Skutok posúdil sčasti v štádiu pokusu a v jednočinnom súbehu so subvenčným podvodom.
 
-- *NS SR* ECLI ECLI:SK:NSSR:2021:9516100170.1, 2021-04-13
-  > „Tieto dôvody viedli najvyšší súd k tomu, že na podklade odvolania prokurátora jednomyseľne zrušil napadnutý rozsudok v celom rozsahu a sám rozhodol tak, že po úprave skutkovej vety v súlade s ním doplneným dokazovaním uznal obžalovaného vinným zo zločinu poškodzovania finančných záujmov Európskych spoločenstiev podľa § 261 ods. 1, ods. 4 písm. a) Trestného zákona spáchaného v jednočinnom súbehu so zločinom subvenčného podvodu podľa § 225 ods. 1, ods. 5 Trestného zákona."
-- *NS SR* ECLI ECLI:SK:NSSR:2019:9515100041.2, 2019-11-05
-  > „K trestnému činu poškodzovaniu finančných záujmov Európskych spoločenstiev a k argumentom obhajoby najvyšší súd poznamenáva všeobecne a následne i konkrétne nasledovné: Trestný čin poškodzovania finančných záujmov Európskych spoločenstiev podľa § 261 Trestného zákona v základnej skutkovej podstate (ods. 1) obsahuje pojmy, ktoré uvádza ako podmienky trestnej zodpovednosti s tým, že tieto pojmy majú povahu normatívneho znaku skutkovej podstaty trestného činu."
-- *NS SR* ECLI ECLI:SK:NSSR:2019:9515100005.1, 2019-03-20
-  > „K trestnému činu poškodzovaniu finančných záujmov Európskych spoločenstiev a k argumentom obhajoby najvyšší súd poznamenáva: Trestný čin poškodzovania finančných záujmov Európskych spoločenstiev podľa § 261 Trestného zákona v základnej skutkovej podstate (ods. 1) obsahuje pojmy, ktoré uvádza ako podmienky trestnej zodpovednosti s tým, že tieto pojmy majú povahu normatívneho znaku skutkovej podstaty trestného činu."
-- *NS SR* sp. zn. 3To/10/2018, 2019-03-20
-  > „K trestnému činu poškodzovaniu finančných záujmov Európskych spoločenstiev a k argumentom obhajoby najvyšší súd poznamenáva: Trestný čin poškodzovania finančných záujmov Európskych spoločenstiev podľa § 261 Trestného zákona v základnej skutkovej podstate (ods. 1) obsahuje pojmy, ktoré uvádza ako podmienky trestnej zodpovednosti s tým, že tieto pojmy majú povahu normatívneho znaku skutkovej podstaty trestného činu."
+*NS SR, rozsudok zo dňa 30. 6. 2021, [1To/1/2020](https://www.nsud.sk/ws/opendata.php?getDecision&id=172689), ECLI:SK:NSSR:2021:9519100154.1.*
+
+**Ohrozenie prostriedkov a vznik škody.** Pri výklade vtedajšieho odseku 1 Najvyšší súd vyžadoval, aby konanie vytvorilo podmienky na spreneveru alebo protiprávne zadržanie prostriedkov. Na dokonanie základnej skutkovej podstaty postačovala táto možnosť. Ak škoda skutočne vznikla, jej výška mohla podmieniť použitie vyššej trestnej sadzby. V posudzovanom prípade obžalovaný v žiadostiach o platbu vykázal neuskutočnené školenia a na základe týchto podkladov boli zúčtované zálohové platby.
+
+*NS SR, uznesenie zo dňa 20. 3. 2019, [3To/10/2018](https://www.nsud.sk/ws/opendata.php?getDecision&id=131928), ECLI:SK:NSSR:2019:9515100005.1.*
+
+**Dve etapy skutku uvedeného v obžalobe.** Obžaloba vychádzala zo súbehu subvenčného podvodu a poškodzovania finančných záujmov Európskych spoločenstiev. Najvyšší súd oddelil získanie príspevku od povinností po vyplatení zálohy. Pri druhej etape požadoval objasniť, kto mohol v rozhodnom čase nakladať s účtom združenia. Právnu kvalifikáciu ponechal na nové posúdenie po doplnení dôkazov vrátane úvahy o § 262 a § 263.
+
+*NS SR, uznesenie zo dňa 11. 11. 2015, [3To/12/2014](https://www.nsud.sk/ws/opendata.php?getDecision&id=161696), ECLI:SK:NSSR:2015:9514100020.1.*
+
+**Historický prípad poškodzovania finančných záujmov Európskych spoločenstiev.** Odvolací súd potvrdil správnosť kvalifikácie podľa § 126 ods. 1 a 4 zákona č. 140/1961 Zb. Účtovníčka predkladala na podpis platobné príkazy s číslom účtu manžela. To, že príkazy podpisovali nadriadení, ju podľa súdu nezbavovalo zodpovednosti za ich správnosť. Rozsudok ilustruje hodnotenie úlohy osoby pripravujúcej doklady podľa skoršej úpravy.
+
+*NS SR, rozsudok zo dňa 13. 12. 2017, [3To/1/2017](https://www.nsud.sk/ws/opendata.php?getDecision&id=142279), ECLI:SK:NSSR:2017:9516100114.1.*
+
+**Zrušený záver o rozsahu škody.** Prvostupňový súd pri hodnotení úmyslu prihliadal aj na výsledky auditu a na chýbajúci dôkaz o účasti obžalovaného na prospechu zo škody. Použil len ods. 1. NS SR vo veci 2To/7/2019 rozsudok v celom rozsahu zrušil a za rozhodujúce považoval trvalé odňatie celej vyplatenej európskej časti.
+
+*Špecializovaný trestný súd, rozsudok zo dňa 21. 3. 2019, [3T/28/2016](https://obcan.justice.sk/content/public/item/c47cb63b-347f-4fe2-8576-8f47ddb53e81), ECLI:SK:SSPK:2019:9516100170.6.*
+
+**Spôsobenie sprenevery ako následok.** V znení zákona č. 204/2013 Z. z. stačila jedna z troch alternatív konania spojená s jedným z dvoch následkov. Falšovaný doklad predložený už pri schvaľovaní umožnil vyplatenie a použitie peňazí na projekt. Tak došlo k trvalému odňatiu 555 829,27 eura z Kohézneho fondu. Ďalší samostatný skutok sprenevery ani odklon peňazí od účelu projektu súd nevyžadoval.
+
+*NS SR, rozsudok zo dňa 13. 4. 2021, [2To/7/2019](https://www.nsud.sk/ws/opendata.php?getDecision&id=175656), ECLI:SK:NSSR:2021:9516100170.1.*
+
+**Nepravdivé doloženie nákupu a výsledok konania.** Súd považoval formálne znaky ods. 1 v rozhodnom znení za naplnené, keď prijímateľ vykázal časť výdavkov falšovanými údajmi a kúpna cena bola hradená z európskych prostriedkov. Skutočný nákup strojov, riadny život a dobrovoľné vrátenie celého príspevku však podporili záver o nepatrnej závažnosti. Obžalovaného oslobodil.
+
+*NS SR, rozsudok zo dňa 5. 9. 2018, [3To/2/2018](https://www.nsud.sk/ws/opendata.php?getDecision&id=135226), ECLI:SK:NSSR:2018:9517100215.1.*
+
+**Význam spornej časti škody v historickej veci.** V prípade posúdenom podľa § 126 zákona č. 140/1961 Zb. najvyšší súd nad rámec dôvodov odmietnutia dovolania vysvetlil, že aj po odpočítaní celej škody z prvého bodu by zvyšné tri body dosahovali škodu veľkého rozsahu. Išlo o preverenie významu námietky pri skoršej úprave. Súd skutkové zistenia nezmenil.
+
+*NS SR, uznesenie zo dňa 18. 11. 2020, [2TdoV/4/2018](https://www.nsud.sk/ws/opendata.php?getDecision&id=123307), ECLI:SK:NSSR:2020:9516100114.1.*
+
+**Prvé odvolanie a alternatívne následky.** Pri preskúmaní oslobodzujúceho rozsudku najvyšší súd rozlíšil umožnenie sprenevery a protiprávne zadržanie prostriedkov. Za významné považoval aj ponechanie príspevku po odstúpení poskytovateľa od zmluvy. Rozsudok zrušil a vec vrátil na nové prejednanie.
+
+*NS SR, uznesenie zo dňa 28. 8. 2018, [2To/5/2017](https://www.nsud.sk/ws/opendata.php?getDecision&id=135342), ECLI:SK:NSSR:2018:9517100060.1.*
+
+**Zadržanie po výzve na vrátenie.** Po vrátení veci súd rozlíšil pôvodný účel predkladania dokladov a následné ponechanie si vyplatených prostriedkov. Pri preukázanom porušení podmienok a výzve poskytovateľa považoval nevrátenie sumy za dokonané konanie v rozsahu vyplatených a zadržaných prostriedkov.
+
+*Špecializovaný trestný súd, rozsudok zo dňa 7. 12. 2018, [3T/9/2017](https://obcan.justice.sk/content/public/item/2c55a64a-e861-4ac3-900a-b50e49d55fdf), ECLI:SK:SSPK:2018:9517100060.5.*
+
+**Platba právnickej osobe.** Odvolací súd vychádzal z predloženia nepravdivých potvrdení, následného vyplatenia príspevku a jeho nevrátenia po odstúpení od zmluvy. Skutočnosť, že prostriedky boli poukázané organizácii zastúpenej obžalovanou, podľa súdu nevylučovala jej trestnú zodpovednosť.
+
+*NS SR, rozsudok zo dňa 14. 4. 2020, [2To/2/2019](https://www.nsud.sk/ws/opendata.php?getDecision&id=126898), ECLI:SK:NSSR:2020:9517100060.2.*
+
+**Dohoda nástupcu vo funkcii štatutára.** Výrok o vine sa týkal nástupcu, ktorý previedol prostriedky na iný účet a neposkytol požadované vyúčtovanie. Súd schválil dohodu pre neposkytnutie povinných údajov, ktorým umožnil protiprávne zadržanie prostriedkov a spôsobil značnú škodu. O vine jeho predchodkyne týmto výrokom nerozhodol.
+
+*Špecializovaný trestný súd, rozsudok zo dňa 14. 7. 2014, [4T/6/2014](https://obcan.justice.sk/content/public/item/5c862a19-e94e-4e10-96c5-a68f8202b8e3), ECLI:SK:SSPK:2014:9514100020.2.*
+
+**Výsledok po doplnení dokazovania.** Najvyšší súd vyžadoval preukázanie úmyslu aj príčinného vzťahu. Počas pôsobenia bývalej štatutárky sa prostriedky z účtu neodčerpali. Neskorší prevod a nečinnosť nástupcu jej súd nepričítal. Odvolanie prokurátorky proti novému oslobodzujúcemu rozsudku zamietol.
+
+*NS SR, uznesenie zo dňa 9. 11. 2016, [3To/3/2016](https://www.nsud.sk/ws/opendata.php?getDecision&id=153590), ECLI:SK:NSSR:2016:9514100020.1.*
+
+**Rozpor medzi úvahou o dokonaní a výsledkom odvolania.** Súd pokladal za postačujúce už vytvorenie možnosti poruchového následku, no ponechal v platnosti odsúdenie za prípravu. Uznesenie zrušil dovolací súd v konaní 1TdoV/7/2016 pre neprípustnú zmenu skutku. K dokonaniu osobitne vysvetlil, že dokladové konanie ešte len smerovalo k sprenevere. Nové odvolacie konanie 3To/6/2017 skončilo oslobodením.
+
+*NS SR, uznesenie zo dňa 2. 3. 2016, [3To/7/2015](https://www.nsud.sk/ws/opendata.php?getDecision&id=159337), ECLI:SK:NSSR:2016:9512100006.2.*
+
+**Doklady, povinné údaje a následok.** Podľa dovolacieho súdu predloženie nesprávnych či neúplných dokladov alebo neposkytnutie povinných údajov ešte len smerovalo k následku. V posudzovanej alternatíve vyžadoval na dokonanie spreneveru. Použitie prostriedkov na iný účel by ju už samo naplnilo. Pri dokladových manipuláciách pripúšťal aj odlišný následok v podobe protiprávneho zadržania prostriedkov. Skutočné použitie v rozpore s účelom tým v tejto veci nekonštatoval.
+
+*NS SR, rozsudok zo dňa 14. 6. 2017, [1TdoV/7/2016](https://www.nsud.sk/ws/opendata.php?getDecision&id=146379), ECLI:SK:NSSR:2017:9512100006.1.*
+
+**Podmienené nájmy a údajné odklonenie financií.** Zmluvy mesta mali nahradiť pôvodné vzťahy pri získaní príspevku. Súd preto odmietol záver o podvodnom dvojitom nájme. Po zmene počítania pätnásťročnej lehoty od skončenia realizácie projektu účastníci zvolili iný model. Odvolací súd rozlíšil februárový podpis zmluvy, aprílový súhlas s modelom a augustovú účinnosť. Skutkový predpoklad úmyselnej prípravy poškodenia finančných záujmov neobstál.
+
+*NS SR, rozsudok zo dňa 13. 12. 2017, [3To/6/2017](https://www.nsud.sk/ws/opendata.php?getDecision&id=141265), ECLI:SK:NSSR:2017:9512100006.3.*
+
+**Falšované výkazy a účel použitia prostriedkov.** Pri prostriedkoch z Európskeho sociálneho fondu súd vychádzal z výpovedí o skutočne vykonávanej práci aj o tom, že zamestnanci nepodpísali predložené výplatné listiny. Použitie falšovaných výkazov a vynaloženie prostriedkov na iný účel posúdil podľa vtedajšieho § 261 v jednočinnom súbehu so subvenčným podvodom podľa § 225.
+
+*Špecializovaný trestný súd, rozsudok zo dňa 13. 9. 2019, [5T/3/2019](https://obcan.justice.sk/content/public/item/ecc14b77-06e1-4579-87a7-19d93275ee6f), ECLI:SK:SSPK:2019:9519100066.9.*
+
+**Rozsah zásahu odvolacieho súdu v dotačnej veci.** Podľa bodov 2 až 4 uznesenia ústavného súdu najvyšší súd v odvolacom konaní 3 To 11/2019 zrušil výroky o treste a o náhrade škody. Ako súčasť probačného dohľadu uložil účasť na výchovnom programe. Ide o opis priebehu konania. Ústavný súd pri odmietnutí sťažnosti nerozhodoval o správnosti jednotlivých výrokov.
+
+*Ústavný súd SR, uznesenie zo dňa 9. 6. 2022, [I. ÚS 339/2022](https://www.ustavnysud.sk/docDownload/2a020c7e-be49-48f5-9cd3-bb99b9d91f9c).*
 
 ### § 262 — Umožnenie poškodenia finančných záujmov Európskej únie porušením kontrolnej povinnosti
 
@@ -500,16 +504,9 @@ Odsek 3 postihuje osobitnú kategóriu „vnútorných“ páchateľov — zames
 
 Doplnková skutková podstata k § 261 postihujúca „dozorného“ páchateľa — toho, kto poruší alebo nesplní povinnosť vyplývajúcu z jeho zamestnania, povolania, postavenia alebo funkcie v riadení alebo kontrole činnosti ním riadených osôb, a tým umožní spáchanie trestného činu poškodzovania finančných záujmov Európskej únie podľa § 261 ods. 1. Ide o konštrukciu obdobnú trestnoprávnej zodpovednosti za zanedbanie kontrolnej či dohliadacej povinnosti, s kvalifikáciami podľa výšky spôsobenej škody (odseky 2 a 3).
 
-**Citácia z odôvodnenia NS SR (dolovaná, nekurátorská):**
+**Rozsah oprávnení po vzdaní sa funkcie.** Pri úvahe o možnom použití § 262 Najvyšší súd požadoval zistiť, či bývalá štatutárka mohla aj po vzdaní sa funkcie nakladať s účtami, či bola na prechodné obdobie určená iná osoba a čo o tom obžalovaná vedela. Formálny odchod z funkcie a zmena dispozičných práv k účtu časovo nesplývali. Až po objasnení týchto okolností sa mala posúdiť zodpovednosť za ponechanie prostriedkov na účte.
 
-- *NS SR* ECLI ECLI:SK:NSSR:2015:9514100020.1, 2015-11-11
-  > „Z hľadiska právneho posúdenia konania obžalovanej bude potrebné, aby prvostupňový súd, samozrejme po predchádzajúcom ustálení skutkového stavu sa zaoberal aj možným naplnením zákonných znakov skutkovej podstaty trestného činu podľa § 262 Trestného zákona, prípadne nedbanlivostného variantu tohto trestného činu podľa § 263 Trestného zákona."
-- *NS SR* sp. zn. 3To/12/2014, 2015-11-11
-  > „Z hľadiska právneho posúdenia konania obžalovanej bude potrebné, aby prvostupňový súd, samozrejme po predchádzajúcom ustálení skutkového stavu sa zaoberal aj možným naplnením zákonných znakov skutkovej podstaty trestného činu podľa § 262 Trestného zákona, prípadne nedbanlivostného variantu tohto trestného činu podľa § 263 Trestného zákona."
-- *NS SR* ECLI ECLI:SK:NSSR:2020:9519100066.1, 2020-07-15
-  > „Trestným činom podľa § 261 Trestného zákona (ale aj podľa § 262 a § 263 Trestného zákona) sa poskytuje ochrana pred „spreneverou“ eurofondov, alebo pred protiprávnym zadržaním prostriedkov z rozpočtov Európskych spoločenstiev."
-- *NS SR* ECLI ECLI:SK:NSSR:2019:9515100041.2, 2019-11-05
-  > „Trestným činom podľa § 261 Trestného zákona (ale aj podľa § 262 a § 263 Trestného zákona) sa poskytuje ochrana pred „spreneverou" eurofondov, alebo pred protiprávnym zadržaním prostriedkov z rozpočtov Európskych spoločenstiev."
+*NS SR, uznesenie zo dňa 11. 11. 2015, [3To/12/2014](https://www.nsud.sk/ws/opendata.php?getDecision&id=161696), ECLI:SK:NSSR:2015:9514100020.1.*
 
 ### § 263 — Poškodzovanie finančných záujmov Európskej únie z nedbanlivosti
 
@@ -523,16 +520,17 @@ Doplnková skutková podstata k § 261 postihujúca „dozorného“ páchateľa
 
 Nedbanlivostná forma poškodzovania finančných záujmov Európskej únie, viazaná na konanie podľa § 261 ods. 1 — zrkadlí konštrukciu § 260 voči § 259, len s miernejšou základnou sadzbou (do jedného roka) a kvalifikáciou pri spôsobení značnej škody (odsek 2).
 
-**Citácia z odôvodnenia NS SR (dolovaná, nekurátorská):**
+**Nedbanlivostná alternatíva po doplnení dokazovania.** Najvyšší súd na konci odôvodnenia uviedol aj možnosť posúdenia podľa § 263. Najprv žiadal objasniť oprávnenia k účtu a vedomosť obžalovanej o tom, kto mohol zálohu vrátiť. O naplnení znakov činu nerozhodol. **Poznámka k zákonnému odkazu.** Hoci súd spomenul § 263 bezprostredne po § 262, v znení účinnom vo februári 2011 odkazoval § 263 ods. 1 pri vymedzení konania na § 261 ods. 1.
 
-- *NS SR* ECLI ECLI:SK:NSSR:2015:9514100020.1, 2015-11-11
-  > „Z hľadiska právneho posúdenia konania obžalovanej bude potrebné, aby prvostupňový súd, samozrejme po predchádzajúcom ustálení skutkového stavu sa zaoberal aj možným naplnením zákonných znakov skutkovej podstaty trestného činu podľa § 262 Trestného zákona, prípadne nedbanlivostného variantu tohto trestného činu podľa § 263 Trestného zákona."
-- *NS SR* sp. zn. 3To/12/2014, 2015-11-11
-  > „Z hľadiska právneho posúdenia konania obžalovanej bude potrebné, aby prvostupňový súd, samozrejme po predchádzajúcom ustálení skutkového stavu sa zaoberal aj možným naplnením zákonných znakov skutkovej podstaty trestného činu podľa § 262 Trestného zákona, prípadne nedbanlivostného variantu tohto trestného činu podľa § 263 Trestného zákona."
-- *NS SR* ECLI ECLI:SK:NSSR:2020:9516100014.1, 2020-06-23
-  > „Naopak vyjadril názor, že by bolo na mieste skúmať, či nedošlo k spáchaniu trestného činu podľa § 263 Trestného zákona, ak by odvolací súd dospel k záveru, že došlo k poškodeniu finančných záujmov EÚ."
-- *NS SR* ECLI ECLI:SK:NSSR:2018:9517100215.1, 2018-09-05
-  > „Trestný čin poškodzovania finančných záujmov Európskych spoločenstiev v danom ustanovení síce uvedený je, avšak jedná sa o nedbanlivostný trestný čin poškodzovania finančných záujmov Európskych spoločenstiev podľa § 263 Trestného zákona."
+*NS SR, uznesenie zo dňa 11. 11. 2015, [3To/12/2014](https://www.nsud.sk/ws/opendata.php?getDecision&id=161696), ECLI:SK:NSSR:2015:9514100020.1.*
+
+**Odlíšenie od úmyselného konania.** Na § 263 súd odkázal pri výklade výpočtu trestných činov v § 85 písm. a). Nedbanlivostná skutková podstata v ňom bola zahrnutá. Pri predložení nepravdivých dokladov však súd zistil nepriamy úmysel. Oslobodenie založil na nepatrnej závažnosti podľa § 10 ods. 2.
+
+*NS SR, rozsudok zo dňa 5. 9. 2018, [3To/2/2018](https://www.nsud.sk/ws/opendata.php?getDecision&id=135226), ECLI:SK:NSSR:2018:9517100215.1.*
+
+**Samostatné posúdenie nedbanlivosti.** Najvyšší súd skúmal aj možnosť bývalej štatutárky predvídať ďalšie nakladanie so zálohou po odovzdaní účtu. Peniaze boli pri odchode na účte a obžalovaná nemala dôvod očakávať protiprávne konanie nástupcu. Súd preto neprijal ani nedbanlivostnú kvalifikáciu.
+
+*NS SR, uznesenie zo dňa 9. 11. 2016, [3To/3/2016](https://www.nsud.sk/ws/opendata.php?getDecision&id=153590), ECLI:SK:NSSR:2016:9514100020.1.*
 
 ### § 264 — Ohrozenie obchodného, bankového, poštového, telekomunikačného a daňového tajomstva
 
@@ -560,16 +558,17 @@ Nedbanlivostná forma poškodzovania finančných záujmov Európskej únie, via
 
 Chráni širokú škálu tajomstiev súvisiacich s hospodárskym a finančným stykom — obchodné, bankové, poštové, telekomunikačné a daňové tajomstvo, a to tak vyzvedanie v úmysle vyzradiť ho nepovolanej osobe, ako aj samotné úmyselné vyzradenie (odsek 1). Kvalifikované skutkové podstaty postupňujú trest podľa výšky spôsobenej škody, osobitného motívu, závažnejšieho spôsobu konania, spáchania ako člen nebezpečného zoskupenia alebo za krízovej situácie (odseky 2 a 3).
 
-**Citácia z odôvodnenia NS SR (dolovaná, nekurátorská):**
+**Poskytnutie údajov z daňových dožiadaní.** Pri opakovanom posielaní informácií z daňových dožiadaní súd vo výroku rozlíšil úmyselné vyzradenie daňového tajomstva nepovolanej osobe, zneužitie právomoci a prijímanie úplatku. Kvalifikáciu podľa ods. 1 prevzal v súlade s prijatým vyhlásením o vine. Rozsudok neposkytuje samostatný test na posúdenie každého údaja z dožiadania.
 
-- *NS SR* ECLI ECLI:SK:NSSR:2020:1517010370.1, 2020-01-21
-  > „pre zločin ohrozenia obchodného, bankového, poštového, telekomunikačného a daňového tajomstva podľa § 264 ods. 1, ods. 2 písm. c) Trestného zákona, na neverejnom zasadnutí s verejným vyhlásením rozsudku dňa 21. januára 2020 v Bratislave, o dovolaní obvineného J."
-- *NS SR* ECLI ECLI:SK:NSSR:2016:1011201238.2, 2016-08-24
-  > „vyplýva, že všetky osoby zúčastnené na ústnom pojednávaní boli v súlade s § 23 ods. 3 zákona o správe daní poučené o povinnosti zachovávať daňové tajomstvo a o právnych dôsledkoch porušenia tejto povinnosti podľa § 264 Trestného zákona."
-- *NS SR* ECLI ECLI:SK:NSSR:2016:1011201237.2, 2016-08-24
-  > „vyplýva, že všetky osoby zúčastnené na ústnom pojednávaní boli v súlade s § 23 ods. 3 zákona o správe daní poučené o povinnosti zachovávať daňové tajomstvo a o právnych dôsledkoch porušenia tejto povinnosti podľa § 264 Trestného zákona."
-- *NS SR* ECLI ECLI:SK:NSSR:2016:1011201233.2, 2016-08-24
-  > „vyplýva, že všetky osoby zúčastnené na ústnom pojednávaní boli v súlade s § 23 ods. 3 zákona o správe daní poučené o povinnosti zachovávať daňové tajomstvo a o právnych dôsledkoch porušenia tejto povinnosti podľa § 264 Trestného zákona."
+*NS SR, rozsudok zo dňa 30. 6. 2020, [4To/5/2018](https://www.nsud.sk/ws/opendata.php?getDecision&id=125784), ECLI:SK:NSSR:2020:9517100111.1.*
+
+**Ktoré okolnosti mohli byť podkladom kvalifikácie.** Odvolací súd doplnil do opisu skutku okrem iného konkrétne údaje o pohyboch na účte, ich príjemcovi a vedomosti zamestnanca o povinnosti mlčanlivosti. Podľa najvyššieho súdu išlo aj o okolnosti, o ktoré sa priamo opieralo naplnenie zákonných znakov činu. Keďže ich súd doplnil v neprospech obžalovaného na základe jeho vlastného odvolania, pochybil aj pri právnom posúdení skutku. Otázku ochrany oznamovateľa považoval dovolací súd v tomto štádiu za predčasnú.
+
+*NS SR, rozsudok zo dňa 21. 1. 2020, [4Tdo/63/2019](https://www.nsud.sk/ws/opendata.php?getDecision&id=127716), ECLI:SK:NSSR:2020:1517010370.1.*
+
+**Výsledok po opätovnom prejednaní veci.** V odôvodnení okresný súd reprodukuje záver krajského súdu, že pôvodný opis skutku nevyjadroval všetky znaky žalovaného činu. Keďže sa odvolal iba obžalovaný, chýbajúce okolnosti nebolo možné doplniť v jeho neprospech. Okresný súd následne obžalovaného oslobodil podľa § 285 písm. b) Trestného poriadku. Výsledok sa viaže na tento opis skutku a procesné hranice jeho zmeny.
+
+*Okresný súd Bratislava V, rozsudok zo dňa 29. 11. 2022, [2T/48/2017](https://obcan.justice.sk/content/public/item/503d7eed-dda6-4750-8c5b-a9dd696aea03), ECLI:SK:OSBA5:2022:1517010370.17.*
 
 ### § 265 — Zneužívanie informácií v obchodnom styku
 
@@ -598,13 +597,6 @@ Chráni širokú škálu tajomstiev súvisiacich s hospodárskym a finančným s
 Postihuje dve odlišné formy zneužitia informačnej asymetrie v obchodnom styku — po prvé (odsek 1) neoprávnené použitie verejne neprístupnej informácie získanej v zamestnaní, povolaní, postavení či funkcii, ktorej zverejnenie podstatne ovplyvňuje obchodné rozhodovanie, na uskutočnenie alebo podnietenie obchodu na organizovanom trhu (typický „insider trading“), ako aj neoprávnené použitie alebo vyzradenie dôvernej informácie podľa osobitného predpisu; po druhé (odsek 2) tzv. konflikt záujmov — uzavretie alebo podnietenie zmluvy na úkor jedného z viacerých podnikov, v ktorých páchateľ súčasne pôsobí ako zamestnanec, člen orgánu, spoločník, podnikateľ alebo účastník s rovnakým alebo podobným predmetom činnosti.
 
 Kvalifikácie v odsekoch 3 a 4 postupňujú trest podľa výšky spôsobenej škody, osobitného motívu, závažnejšieho spôsobu konania alebo spáchania ako člen nebezpečného zoskupenia.
-
-**Citácia z odôvodnenia NS SR (dolovaná, nekurátorská):**
-
-- *NS SR* ECLI ECLI:SK:NSSR:2018:1112234420.1, 2018-06-21
-  > „Súd prvej inštancie mal ďalej za preukázané, že Najvyšší súd Slovenskej republiky rozsudkom z 10. júna 2004 sp. zn. 5Tz/8/2003 zrušil hore uvedený rozsudok Vojenského obvodového súdu v Košiciach a v zmysle § 223 ods. 1 Trestného poriadku z dôvodov uvedených v § 11 ods. 1 písm. f/ Trestného poriadku zastavil trestné stíhanie žalobcu dôvodiac tým, že v jeho prípade bol už predtým odsúdený, a to 13. decembra 1957 Vojenským obvodovým súdom v Karlových Varoch pre trestný čin podľa § 265 ods. 1 Trestného zákona."
-- *NS SR* sp. zn. 2Cdo/101/2017, 2018-06-21
-  > „Súd prvej inštancie mal ďalej za preukázané, že Najvyšší súd Slovenskej republiky rozsudkom z 10. júna 2004 sp. zn. 5Tz/8/2003 zrušil hore uvedený rozsudok Vojenského obvodového súdu v Košiciach a v zmysle § 223 ods. 1 Trestného poriadku z dôvodov uvedených v § 11 ods. 1 písm. f/ Trestného poriadku zastavil trestné stíhanie žalobcu dôvodiac tým, že v jeho prípade bol už predtým odsúdený, a to 13. decembra 1957 Vojenským obvodovým súdom v Karlových Varoch pre trestný čin podľa § 265 ods. 1 Trestného zákona."
 
 ### § 265a — Manipulácia s trhom
 
@@ -674,16 +666,21 @@ Základná skutková podstata machinácií pri verejnom obstarávaní a verejnej
 
 Kvalifikácie v odseku 2 zahŕňajú okrem obvyklých okolností (škoda, motív, závažnejší spôsob konania) aj osobitnú kategóriu páchateľa — vyhlasovateľa alebo usporiadateľa verejnej súťaže či dražby, člena privatizačnej komisie alebo licitátora (písm. c), ako aj korupčný prvok žiadania, prijatia alebo sľúbenia majetkového či iného prospechu (písm. d); odsek 3 postupňuje trest pri škode veľkého rozsahu alebo spáchaní ako člen nebezpečného zoskupenia.
 
-**Citácia z odôvodnenia NS SR (dolovaná, nekurátorská):**
+**Dôkaz o prispôsobení súťažných podmienok.** Podľa obžaloby mali účastníci vopred dohodnúť napríklad technické parametre zákazky a požiadavky na servisné strediská v prospech konkrétneho uchádzača. Hovory, ktoré súd uznal za použiteľné, sa však týkali odvolania proti zamietnutiu finančného príspevku obci. Po vylúčení skorších prepisov z inej veci zostala nepreukázaná už samotná existencia žalovaného skutku. Najvyšší súd preto ponechal oslobodenie v platnosti. K použiteľnosti prepisov porovnaj aj neskorší výklad § 115 ods. 7 Trestného poriadku v rozsudku 3Tdo/64/2020.
 
-- *NS SR* ECLI ECLI:SK:NSSR:2020:9515100127.1, 2020-06-23
-  > „o tom, že nenaplnil objektívnu stránku trestného činu podľa § 266 ods. 1 Trestného zákona, pretože nerozhodoval o rozdelení stavebných dozorov na dve samostatné verejné obstarávania a ani nebol spôsobilý posudzovať správnosť takéhoto postupu, najvyšší súd dáva do pozornosti, že obžaloba mu nekládla za vinu to (a napokon ani napadnutým rozsudkom nebol uznaný za vinného), že by mal rozhodovať o rozdelení stavebných dozorov na dve verejné obstarávania, ale to, že na základe poverenia Ing."
-- *NS SR* ECLI ECLI:SK:NSSR:2019:9513100084.1, 2019-07-24
-  > „Vyslovil názor, že v zmysle § 7 ods. 2 cit. zákona, kritériom použitia informačno-technických prostriedkov (ďalej len „ITP") ako dôkazu v trestnom konaní aj v inej veci je zákonná možnosť použitia ITP aj v tejto inej veci, čomu žalovaný pôvodný zločin machinácií pri verejnom obstarávaní a verejnej dražbe podľa § 266 ods. 1, ods. 3 písm. a) Trestného zákona vyhovuje a pritom sa nemusia súčasne viesť viaceré trestné konania."
-- *NS SR* sp. zn. 6To/6/2018, 2019-07-24
-  > „Vyslovil názor, že v zmysle § 7 ods. 2 cit. zákona, kritériom použitia informačno-technických prostriedkov (ďalej len „ITP") ako dôkazu v trestnom konaní aj v inej veci je zákonná možnosť použitia ITP aj v tejto inej veci, čomu žalovaný pôvodný zločin machinácií pri verejnom obstarávaní a verejnej dražbe podľa § 266 ods. 1, ods. 3 písm. a) Trestného zákona vyhovuje a pritom sa nemusia súčasne viesť viaceré trestné konania."
-- *NS SR* ECLI ECLI:SK:NSSR:2019:1113220699.1, 2019-01-17
-  > „podal 13. júna 2013 Generálnej prokuratúre Slovenskej republiky oznámenie o podozrení z trestného činu machinácie pri verejnom obstarávaní a verejnej dražbe podľa § 266 Trestného zákona, ktoré odôvodnil existenciou dôvodného podozrenia, že pri spornej dražbe došlo k spáchaniu trestného činu."
+*NS SR, uznesenie zo dňa 24. 7. 2019, [6To/6/2018](https://www.nsud.sk/ws/opendata.php?getDecision&id=130012), ECLI:SK:NSSR:2019:9513100084.1.*
+
+**Oznámenie podozrenia v spore o neplatnosť dražby.** Odkaz na § 266 pochádza z opisu trestného oznámenia syna žalobkyne. Vyšetrovateľ nezistil dôvod na začatie trestného stíhania. Civilný senát posudzoval prípustnosť dovolania v spore o neplatnosť dražby. O naplnení znakov trestného činu nerozhodoval.
+
+*NS SR, uznesenie zo dňa 17. 1. 2019, [3Cdo/156/2018](https://www.nsud.sk/ws/opendata.php?getDecision&id=133031), ECLI:SK:NSSR:2019:1113220699.1.*
+
+**Zámer zvýhodniť súťažiteľa a skutočný výsledok.** V bode 41 ústavný súd akceptoval výklad dovolacieho súdu, podľa ktorého základná skutková podstata v posudzovanej veci nevyžadovala vznik škody ani skutočné získanie prospechu. Pri zákazke na stavebný dozor súdy vychádzali z podmienok vytvorených pre úspech vopred vybraných spoločností. Absencia skutočnej škody sa prejavila v kvalifikácii konania sťažovateľa iba podľa odseku 1.
+
+*Ústavný súd SR, uznesenie zo dňa 13. 12. 2022, [IV. ÚS 633/2022](https://www.ustavnysud.sk/docDownload/e1ac278d-d57d-49a6-bfcb-eb6c34c6e425).*
+
+**Zákazky pridelené vopred.** Podľa dôvodov dovolacieho súdu zachytených v uznesení boli zákazky od začiatku určené dvom konkrétnym spoločnostiam. Formálny priebeh obstarávania tak zakryl absenciu skutočnej súťaže. Ústavný súd považoval za dostatočné vysvetlenie, z akého konania vyplynul zámer zabezpečiť súťažiteľovi prospech a prečo pri základnej skutkovej podstate nebolo potrebné peňažne vyčísliť škodu (body 13 a 14).
+
+*Ústavný súd SR, uznesenie zo dňa 27. 6. 2023, [II. ÚS 345/2023](https://www.ustavnysud.sk/docDownload/1f76cf91-f400-4c1a-826f-47cf83f274ab).*
 
 ### § 267 — Marenie účasti na verejnom obstarávaní
 
@@ -721,11 +718,6 @@ Spolu s nasledujúcim § 268 postihuje konkurenčné praktiky smerujúce k umel�
 
 Zrkadlí konštrukciu § 267, avšak vo vzťahu k verejnej dražbe veci — postihuje prinútenie iného, aby sa zdržal podávania návrhov pri dražbe, ponúknutie alebo sľúbenie prospechu za takúto zdržanlivosť a žiadanie či prijatie prospechu výmenou za ňu. Rovnako ako v § 267 nemá ustanovenie v zdrojovom texte vlastný marginálny nadpis a chráni integritu dražobného procesu pred kartelovými dohodami účastníkov.
 
-**Citácia z odôvodnenia NS SR (dolovaná, nekurátorská):**
-
-- *NS SR* ECLI ECLI:SK:NSSR:2021:7220010522.2, 2021-04-22
-  > „Podľa § 386 ods. 1 Trestného poriadku sa vyslovuje, že uznesením Krajského súdu v Košiciach z 5. augusta 2020, sp. zn. 4Tos/78/2020, z dôvodu uvedeného v § 371 ods. 1 písm. g) a písm. j) Trestného poriadku b o l p o r u š e n ý z á k o n v § 193 ods. 1 písm. c) Trestného poriadku, § 295 ods. 2 v spojení s § 268 ods. 2 Trestného poriadku a § 73 ods. 1 Trestného zákona v n e p r o s p e c h Q."
-
 ### § 269 — Poškodzovanie spotrebiteľa
 
 > **§ 269**
@@ -759,15 +751,6 @@ Zrkadlí konštrukciu § 267, avšak vo vzťahu k verejnej dražbe veci — post
 Chráni spotrebiteľa pred klamlivým alebo inak nekalým konaním predávajúceho, ktoré mu spôsobí malú škodu — klamanie o kvalite, množstve alebo hmotnosti tovaru, resp. o druhu, akosti a množstve poskytovaných výkonov (písm. a), uvedenie na trh výrobkov, prác či služieb so zatajením ich podstatných vád (písm. b) a cenové praktiky nad rámec zákonom stanoveného cenového obmedzenia (písm. c).
 
 Kvalifikácie postupňujú trest podľa výšky získaného prospechu, postihu chránenej osoby, závažnejšieho spôsobu konania alebo recidívy (odsek 2), prospechu značného rozsahu alebo spôsobenia poruchy v zásobovaní (odsek 3) a prospechu veľkého rozsahu (odsek 4).
-
-**Citácia z odôvodnenia NS SR (dolovaná, nekurátorská):**
-
-- *NS SR* ECLI ECLI:SK:NSSR:2018:1112217000.1, 2018-09-13
-  > „Ďalším rozsudkom (Vojenského obvodného súdu Banská Bystrica z 8. decembra 1989 sp. zn. 3 T 140/98) bol žalobca opätovne uznaný vinným z trestného činu nenastúpenia služby v ozbrojených silách podľa § 269 ods. 1 Trestného zákona, za čo mu bol uložený trest odňatia slobody v trvaní 2 rokov nepodmienečne."
-- *NS SR* sp. zn. 3Cdo/19/2017, 2018-09-13
-  > „Ďalším rozsudkom (Vojenského obvodného súdu Banská Bystrica z 8. decembra 1989 sp. zn. 3 T 140/98) bol žalobca opätovne uznaný vinným z trestného činu nenastúpenia služby v ozbrojených silách podľa § 269 ods. 1 Trestného zákona, za čo mu bol uložený trest odňatia slobody v trvaní 2 rokov nepodmienečne."
-- *NS SR* sp. zn. 4 Tdo 58/2011, 2012-03-13
-  > „K., pre trestný čin nenastúpenia služby v ozbrojených silách podľa § 269 ods. 1 Trestného zákona účinného v čase spáchania skutku, o dovolaní obvineného podanom prostredníctvom obhajcu JUDr. Ľ."
 
 ### § 269a — Nekalé obchodné praktiky voči spotrebiteľovi
 
@@ -821,16 +804,21 @@ Kľúčová skutková podstata ochrany meny a cenných papierov pred falšovaní
 
 Kvalifikácie v odsekoch 3 a 4 postupňujú trest podľa závažnejšieho spôsobu konania, rozsahu (väčší/veľký) alebo spáchania ako člen nebezpečného zoskupenia, pričom horná hranica sadzby dosahuje až dvanásť rokov — jedna z najprísnejších v celej hlave, čo odráža zásadný verejný záujem na integrite peňažného obehu.
 
-**Citácia z odôvodnenia NS SR (dolovaná, nekurátorská):**
+**Prevod nepravého cenného papiera pod nominálnou hodnotou.** Páchateľ vedel, že údaje doplnené do zmenky nezodpovedali oprávneniu na jej vyplnenie. Prevodom zmenky čin dokonal. Pre ods. 4 písm. b) bola rozhodujúca hodnota zmenky 10 miliónov Sk, teda 331 939,19 eura. Predaj za 107 587,50 eura neznamenal, že vo zvyšku išlo o pokus.
 
-- *NS SR* ECLI ECLI:SK:NSSR:2020:9519100068.2, 2020-06-10
-  > „Obžalovaný je v prejednávanej veci stíhaný aj pre obzvlášť závažný zločin falšovania, pozmeňovania a neoprávnenej výroby peňazí a cenných papierov podľa § 270 ods. 2, ods. 4 písm. b) Trestného zákona spáchaného formou spolupáchateľstva podľa § 20 Trestného zákona, pričom najvyšší súd žiadne výnimočné okolnosti, ktoré by väzbu obžalovaného umožňovali dohľadom probačného a mediačného úradníka nahradiť, nezistil."
-- *NS SR* sp. zn. 3 Tost 10/2015, 2015-04-22
-  > „týkajúcej sa pôsobnosti Špecializovaného trestné súdu najvyšší súd poukazuje na ustanovenie § 14 písm. c/ Trestného poriadku, podľa ktorého pôsobnosť Špecializovaného trestného súdu sa vzťahuje na trestný čin falšovania, pozmeňovania a neoprávnenej výroby peňazí a cenných papierov podľa § 270 ods. 4 Trestného zákona."
-- *NS SR* ECLI ECLI:SK:NSSR:2018:9017200124.1, 2018-04-18
-  > „V doplnenom odvolaní poukázal na nesprávnu právnu kvalifikáciu trestného činu v oboch prípadoch a síce čiastočným štádiom pokusu podľa § 14 ods. 1 k § 270 ods. 4 písm. b) Trestného zákona a ustálením výšky škody pri § 221 Trestného zákona."
-- *NS SR* ECLI ECLI:SK:NSSR:2021:9519100068.6, 2021-01-12
-  > „pre obzvlášť závažný zločin falšovania, pozmeňovania a neoprávnenej výroby peňazí a cenných papierov podľa § 270 ods. 2, ods. 4 písm. b) Trestného zákona spáchaného formou spolupáchateľstva podľa § 20 Trestného zákona a iné, na verejnom zasadnutí konanom 12. januára 2021 v Bratislave, o odvolaniach obžalovaných Mgr. Q."
+*NS SR, rozsudok zo dňa 18. 4. 2018, [3To/5/2017](https://www.nsud.sk/ws/opendata.php?getDecision&id=138053), ECLI:SK:NSSR:2018:9017200124.1.*
+
+**Odovzdanie pri platení a samostatná držba.** Pri platení podľa odseku 2 stačilo, že obžalovaný odovzdal bankovku s úmyslom dať ju ako pravú, hoci čašníčka falzifikát ihneď rozpoznala. Pri ďalších bankovkách vo vozidle súd podľa odseku 1 skúmal vedomú neoprávnenú držbu. Nevyžadoval vznik škody ani zámer dať ich do obehu. Ich zameniteľnosť s pravými za nepriaznivých podmienok vyplývala z odborného posúdenia.
+
+*Krajský súd v Bratislave, uznesenie zo dňa 15. 5. 2018, [4To/47/2018](https://obcan.justice.sk/content/public/item/db091f7a-ed2a-4988-8077-86a581e61de8), ECLI:SK:KSBA:2018:1117010688.3.*
+
+**Námietka nepoužiteľnosti bankoviek v dovolaní.** Najvyšší súd sa stotožnil s kvalifikáciou platby podľa odseku 2 a prechovávania podľa odseku 1 a odseku 3 písm. b). Výhradu, že medzi zaistenými bankovkami boli aj nepoužiteľné kusy, vyhodnotil ako spochybnenie skutkových zistení. Kvalitu jednotlivých bankoviek preto znovu neposudzoval.
+
+*NS SR, uznesenie zo dňa 5. 10. 2020, [6Tdo/73/2019](https://www.nsud.sk/ws/opendata.php?getDecision&id=123539), ECLI:SK:NSSR:2020:1117010688.1.*
+
+**Plánovaný rozsah výroby a pôsobnosť súdu.** Najvyšší súd pri preskúmaní väzby vychádzal z dovtedajších zistení o výrobe a prechovávaní falošných eurobankoviek a zo zámeru vytlačiť bankovky v celkovej hodnote 500 miliónov eur. Týmito okolnosťami odôvodnil pôsobnosť Špecializovaného trestného súdu podľa vtedajšieho § 14 písm. c) Trestného poriadku. Suma označuje cieľ pripisovaný obvineným. V tomto konaní súd nerozhodoval o vine ani o výške skutočnej škody.
+
+*NS SR, uznesenie zo dňa 22. 4. 2015, [3 Tost 10/2015](https://www.nsud.sk/ws/opendata.php?getDecision&id=41633). Dátum podľa záhlavia a uznesenia 6 Tost 14/2015 z 14. mája 2015. Podpisová časť uvádza rok 2014.*
 
 ### § 271 — Uvádzanie falšovaných, pozmenených a neoprávnene vyrobených peňazí a cenných papierov
 
@@ -845,13 +833,6 @@ Kvalifikácie v odsekoch 3 a 4 postupňujú trest podľa závažnejšieho spôso
 **Výklad:**
 
 Nadväzuje na § 270 postihom uvádzania falzifikátov do obehu — konkrétne dovoz, vývoz, prepravu, prijatie alebo získanie falzifikátov s cieľom uviesť ich do obehu (odsek 1, sadzba zhodná s „primárnym“ konaním podľa § 270 ods. 2), ako aj osobitnú, miernejšie trestanú situáciu, keď páchateľ dostal falzifikát ako platbu v dobrej viere (ako pravý) a následne ho vedome pustí ďalej do obehu (odsek 2 pre peniaze, odsek 3 pre cenné papiere) — nižšia trestnosť je tu odôvodnená tým, že páchateľ sám bol pôvodne obeťou podvodu.
-
-**Citácia z odôvodnenia NS SR (dolovaná, nekurátorská):**
-
-- *NS SR* ECLI ECLI:SK:NSSR:2020:1117010688.1, 2020-10-05
-  > „Práve tento obvineným prezentovaný motív je zákonným znakom inej skutkovej podstaty trestného činu, a to prísnejšej skutkovej podstaty zločinu falšovania, pozmeňovania a neoprávnenej výroby peňazí a cenných papierov podľa § 271 odsek 1 Trestného zákona, kde je vyjadrený formuláciou „s cieľom uviesť ich (falšované peniaze - pozn."
-- *NS SR* ECLI ECLI:SK:NSSR:2020:7518010370.1, 2020-10-27
-  > „vinným z pokračovacieho obzvlášť závažného zločinu falšovania, pozmeňovania a neoprávnenej výroby peňazí a cenných papierov podľa § 271 ods. 2, ods. 3 písm. b) Trestného zákona, za ktoré mu podľa § 271 ods. 3 Trestného zákona, s prihliadnutím na poľahčujúcu okolnosť podľa § 36 písm. j) Trestného zákona a s použitím § 38 ods. 2, ods. 3 Trestného zákona uložil trest odňatia slobody vo výmere desať rokov, na výkon ktorého bol podľa § 48 ods. 4 Trestného zákona zaradený do ústavu na výkon trestu odňatia slobody so stredným stupňom stráženia."
 
 ### § 272 — Výroba a držba falšovateľského náčinia
 
@@ -877,11 +858,6 @@ Postihuje prípravnú fázu falšovania — výrobu, zadováženie alebo prechov
 
 Najmiernejšie trestaná skutková podstata v tomto diele postihuje odmietanie alebo poškodzovanie platných tuzemských peňazí bez zákonného dôvodu (napríklad účelové znehodnocovanie bankoviek alebo odopieranie ich prijatia ako zákonného platidla) sadzbou len do šiestich mesiacov; chráni dôveru v riadny obeh platnej meny nezávisle od úmyslu spôsobiť škodu.
 
-**Citácia z odôvodnenia NS SR (dolovaná, nekurátorská):**
-
-- *NS SR* ECLI ECLI:SK:NSSR:2019:5113011314.1, 2019-02-13
-  > „podľa § 273 ods. 3 Trestného zákona, § 38 ods. 3 Trestného zákona a § 36 písm. j) Trestného zákona trest odňatia slobody vo výmere 3 (tri) roky."
-
 ### § 274 — Falšovanie, pozmeňovanie a nedovolená výroba kolkových známok, poštových cenín, nálepiek a poštových pečiatok
 
 > **§ 274**
@@ -906,16 +882,9 @@ Najmiernejšie trestaná skutková podstata v tomto diele postihuje odmietanie a
 
 Rozširuje ochranu pred falšovaním z peňazí a cenných papierov aj na kolkové známky, tuzemské a cudzozemské poštové ceniny (vrátane stiahnutých z obehu), poštové nálepky a poštové pečiatky — postihuje ich falšovanie, pozmeňovanie alebo neoprávnenú výrobu v úmysle spôsobiť škodu alebo získať neoprávnený prospech, ako aj ich uvádzanie do obehu alebo použitie ako pravých (odsek 1). Kvalifikácie (odseky 2 a 3) postupňujú trest podľa výšky získaného prospechu, osobitného motívu, závažnejšieho spôsobu konania alebo spáchania ako člen nebezpečného zoskupenia.
 
-**Citácia z odôvodnenia NS SR (dolovaná, nekurátorská):**
+**Výsledok obžaloby pre falšovanie nálepiek.** Najvyšší súd pri opise rozsudku z 21. mája 2013 uvádza, že obžalovaného U. spod obžaloby pre skutok kvalifikovaný podľa § 274 ods. 1 a ods. 2 písm. a), sčasti v štádiu pokusu, oslobodili. Treba to odlíšiť od uznania viny za podvod pri predaji diaľničných nálepiek v bode 6. Rekapitulácia oslobodenia sama nevysvetľuje, ktorý znak skutkovej podstaty chýbal.
 
-- *NS SR* ECLI ECLI:SK:NSSR:2020:6212010256.3, 2020-05-20
-  > „bol rozsudkom Okresného súdu Frýdek-Místek, sp. zn. 5T/113/2010, z 19. januára 2011 v spojení s uznesením Krajského súdu v Ostrave, sp. zn. 6To/130/2011, z 8. apríla 2011 (právoplatný 8. apríla 2011) uznaný za vinného z prečinu ohrozenia pod vplyvom návykovej látky podľa § 274 ods. 1 Trestného zákona Českej republiky na tom skutkovom základe, že 5. apríla 2010 približne o 12.20 hod."
-- *NS SR* sp. zn. 1 Tost 29/2014, 2014-08-19
-  > „vo Z., bytom Z., Z. č. X./X., za účelom jeho vydania na trestné stíhanie do Českej republiky pre skutky kvalifikované ako trestný čin marenia výkonu úradného rozhodnutia a vykázania podľa § 337 ods. 1 písm. a/ českého Trestného zákona a ohrozenia 3 1 Tost 29/2014 pod vplyvom návykovej látky podľa § 274 ods. 1 českého Trestného zákona, ktoré mal spáchať tak, že dňa 25. marca 2014 okolo 17,10 hod."
-- *NS SR* ECLI ECLI:SK:NSSR:2013:9511100083.10, 2013-11-28
-  > „spod obžaloby za skutok kvalifikovaný ako prečin nedovolanej výroby omamných a psychotropných látok, jedov alebo prekurzorov, ich držania a obchodovania s nimi podľa § 171 ods. 2 Trestného zákona (D.) a prečin falšovania, pozmeňovania a nedovolenej výroby kolkových známok, poštových cenín, nálepiek a poštových pečiatok podľa § 274 ods. 1, ods. 2 písm. a/ Trestného zákona, z časti dokonaný."
-- *NS SR* sp. zn. 3 Tost 26/2012, 2012-07-18
-  > „v C., bytom K., občana Slovenskej republiky, do predbežnej väzby na základe európskeho zatýkacieho rozkazu vydaného Mestským súdom Szekesfehérvar, Maďarská republika dňa 16. apríla 2012 pod číslom konania 5 BNY 157/2012, za účelom trestného stíhania pre trestné činy krádeže podľa § 316 ods. 1, ods. 6 a § 274 ods. 1 maďarského Trestného zákona s tým, že väzba mu začala plynúť dňa 28. júna 2012 od 06.16 hod."
+*NS SR, rozsudok zo dňa 28. 11. 2013, [6To/6/2013](https://www.nsud.sk/ws/opendata.php?getDecision&id=173957), ECLI:SK:NSSR:2013:9511100083.10.*
 
 ### § 275 — Falšovanie a pozmeňovanie kontrolných technických opatrení na označenie tovaru
 
@@ -941,12 +910,9 @@ Rozširuje ochranu pred falšovaním z peňazí a cenných papierov aj na kolkov
 
 Obdobná skutková podstata ako § 274, avšak zameraná na kontrolné technické opatrenia označenia tovaru (kontrolné známky, kontrolné pásky a iné technické opatrenia) slúžiace na daňové alebo iné zákonom ustanovené účely — postihuje ich falšovanie a pozmeňovanie v úmysle spôsobiť škodu alebo získať prospech, ako aj ich uvádzanie do obehu, používanie ako pravých alebo prechovávanie (odsek 1), s rovnakou štruktúrou kvalifikácií podľa výšky prospechu, motívu a rozsahu ako predchádzajúce ustanovenie (odseky 2 a 3). Toto ustanovenie úzko súvisí s § 279, ktorý postihuje „druhú stranu“ — obchádzanie požiadavky označenia tovaru samotnými kontrolnými známkami.
 
-**Citácia z odôvodnenia NS SR (dolovaná, nekurátorská):**
+**Procesný osud výroku o vine v bode 14.** Uznesenie uvádza kvalifikáciu podľa odseku 1 v prehľade prvostupňových výrokov. Odvolací súd však rozsudok vo vzťahu k obžalovanému z bodu 14 zrušil a vec vrátil na nové prejednanie. Dôvodom rozhodnutia boli procesné nedostatky a pochybnosti o skutkových zisteniach. Z tohto uznesenia preto nevyplýva potvrdenie viny ani výklad znakov § 275.
 
-- *NS SR* ECLI ECLI:SK:NSSR:2012:9511100083.5, 2012-11-15
-  > „z prečinu falšovania a pozmeňovania kontrolných technických opatrení na označenie tovaru podľa § 275 ods. 1 Trestného zákona (bod 14/) na tom skutkovom základe, ako je uvedené v skutkovej vete výrokovej časti napadnutého I."
-- *NS SR* sp. zn. 6 To 4/2012, 2012-11-15
-  > „z prečinu falšovania a pozmeňovania kontrolných technických opatrení na označenie tovaru podľa § 275 ods. 1 Trestného zákona (bod 14/) na tom skutkovom základe, ako je uvedené v skutkovej vete výrokovej časti napadnutého I."
+*NS SR, uznesenie zo dňa 15. 11. 2012, [6To/4/2012](https://www.nsud.sk/ws/opendata.php?getDecision&id=171830), ECLI:SK:NSSR:2012:9511100083.5.*
 
 ### § 276 — Skrátenie dane a poistného
 
@@ -974,16 +940,25 @@ Základná daňová skutková podstata postihuje skrátenie dane, poistného na 
 
 Kvalifikácie postupňujú podľa recidívy, porušenia úradného uzáveru na uľahčenie činu, závažnejšieho spôsobu konania alebo väčšieho rozsahu (odsek 2), a ďalej podľa rozsahu značného (odsek 3) a veľkého (odsek 4) — konštrukcia postupného zvyšovania sadzby podľa peňažného rozsahu skrátenia je typická pre celú skupinu daňových trestných činov v tomto diele.
 
-**Citácia z odôvodnenia NS SR (dolovaná, nekurátorská):**
+**Rozdiel medzi priznaným a skutočným množstvom tabaku.** Podľa výroku o vine obžalovaní v období od januára do augusta 2013 uviedli do daňového voľného obehu mimo priznaného množstva ďalších 87 069,62 kg tabakových výrobkov. Súd zahrnul do rozsahu skrátenia spotrebnú daň aj DPH, spolu 7 744 812,32 eura. Vyhlásenia o vine prijal bez ďalšieho dokazovania o uznanom skutku.
 
-- *NS SR* ECLI ECLI:SK:NSSR:2020:5113011474.1, 2020-04-21
-  > „Z dôvodu totožnosti podstaty konaní tvoriacich objektívnu stránku skutkových podstát trestného činu neodvedenia dane a poistného podľa druhej aliney § 277 ods. 1 Trestného zákona a trestného činu skrátenia dane a poistného podľa § 276 Trestného zákona sa možno s otázkou, či skutková podstata súdeného trestného činu vyžaduje pre jeho spáchanie konanie špeciálneho subjektu, vysporiadať analogicky poukazom na ustálenú judikatúru."
-- *NS SR* ECLI ECLI:SK:NSSR:2021:5614010187.1, 2021-03-23
-  > „Obvinený Radim Kakalejčík bol v úvode označeným rozsudkom okresného súdu uznaný vinným z pokračovacieho zločinu skrátenia dane a poistného podľa § 276 ods. 1, ods. 4 Trestného zákona, pričom s takto ustáleným právnym posúdením zisteného skutku sa krajský súd, ako to vyplýva z jeho uznesenia, v plnom rozsahu stotožnil."
-- *NS SR* ECLI ECLI:SK:NSSR:2018:5111010223.1, 2018-11-21
-  > „Z vyššie uvedeného vyplýva, že skutková veta tak , ako bola ustálená, obsahuje všetky zákonné znaky trestného činu - zločinu skrátenia dane a poistného podľa § 276 ods. 1, ods. 2 písm. d) Trestného zákona, z ktorého bol obvinený Ing."
-- *NS SR* ECLI ECLI:SK:NSSR:2021:4119011634.1, 2021-03-31
-  > „B., pre pokračovací zločin skrátenia dane a poistného podľa § 276 ods. 1, ods. 4 Trestného zákona, prerokoval na neverejnom zasadnutí konanom 18. februára 2021 v Bratislave dovolanie obvineného podané prostredníctvom obhajcu JUDr. Ladislava Ščuryho proti rozsudku Krajského súdu v Žiline z 25. júna 2020, č. k."
+*Špecializovaný trestný súd, rozsudok zo dňa 22. 5. 2019, [3T/5/2019](https://obcan.justice.sk/content/public/item/c14457ac-f1db-4ac9-9616-4fe7b3639a37), ECLI:SK:SSPK:2019:9519100047.3.*
+
+**Fiktívne faktúry a dva spôsoby skrátenia dane.** Krajský súd rozlíšil zvýšenie nákladov pri dani z príjmov právnických osôb a odpočítanie DPH z fiktívnych faktúr. Výsledky daňových kontrol a výpovede pracovníčok správcu dane sa zhodovali so skoršou výpoveďou vystaviteľa faktúr o odmene za ich vystavenie. Výpovede o vykonaní prác nepreukazovali ich súvislosť s konkrétnymi faktúrami. Súd preto ponechal nedotknutý výrok o vine podľa vtedajších odsekov 1 a 4.
+
+*Krajský súd v Žiline, rozsudok zo dňa 25. 6. 2020, [3To/66/2019](https://obcan.justice.sk/content/public/item/1edaa6d4-5412-42e6-a3bd-53173e62748e), ECLI:SK:KSZA:2020:5416010171.5.*
+
+**Námietka nepreukázaného úmyslu.** Obvinený spochybnil hodnotenie výpovedí, z ktorých súdy vychádzali pri skrátení dane, a tvrdil, že mu nepreukázali úmysel. Najvyšší súd v tom videl skutkovú námietku. Obvinený neoznačil konkrétny rozpor medzi skutkovou vetou a právnou kvalifikáciou, ktorý by dovolací súd mohol posúdiť bez nového hodnotenia dôkazov.
+
+*NS SR, uznesenie zo dňa 18. 2. 2021, [5Tdo/71/2020](https://www.nsud.sk/ws/opendata.php?getDecision&id=122889), ECLI:SK:NSSR:2021:5416010171.1.*
+
+**K čomu sa musí vzťahovať úmysel pri skrátení dane.** Podľa NS musí úmysel zahŕňať aj samotné skrátenie povinnej platby alebo vylákanie výhody. Usudzovať naň možno z celého konania vrátane zásahov do účtovníctva, uchovávania dokladov a komunikácie s úradmi či partnermi. Hoci postačuje nepriamy úmysel, pri posudzovaných fiktívnych faktúrach NS zistil priamy úmysel.
+
+*NS SR, uznesenie zo dňa 21. 11. 2018, [3Tdo/53/2018](https://www.nsud.sk/ws/opendata.php?getDecision&id=133776), ECLI:SK:NSSR:2018:5111010223.1.*
+
+**Ako fiktívne faktúry ovplyvnili dve daňové povinnosti.** Okresný súd osobitne vyčíslil následok zahrnutia fiktívnych nákladov do výpočtu dane z príjmov a následok neoprávnených odpočtov DPH v jednotlivých zdaňovacích obdobiach. Preukázané zníženie dane, ktorá mala byť štátu zaplatená, posúdil ako pokračovacie skrátenie dane vo veľkom rozsahu podľa vtedajších odsekov 1 a 4.
+
+*Okresný súd Liptovský Mikuláš, rozsudok zo dňa 18. 6. 2018, [3T/35/2014](https://obcan.justice.sk/content/public/item/3ddcef9b-8099-4f93-9469-a013d11b08eb), ECLI:SK:OSLM:2018:5614010187.9.*
 
 ### § 277 — Neodvedenie dane a poistného
 
@@ -1005,16 +980,57 @@ Kvalifikácie postupňujú podľa recidívy, porušenia úradného uzáveru na u
 
 Na rozdiel od § 276 (aktívne skrátenie dane) postihuje § 277 pasívne konanie — zadržanie a neodvedenie už zrazenej alebo vybranej splatnej dane či poistného (typicky zrážková daň zo mzdy zamestnancov, poistné zrazené zamestnávateľom) určenému príjemcovi, v úmysle zadovážiť neoprávnený prospech (odsek 1); ide teda o zneužitie postavenia platiteľa, ktorý má povinnosť odviesť už vybraté prostriedky, nie o vlastnú daňovú povinnosť. Kvalifikácie postupujú obdobne ako pri § 276 podľa rozsahu a spôsobenej škody (odseky 2 až 4).
 
-**Citácia z odôvodnenia NS SR (dolovaná, nekurátorská):**
+**Dve alternatívy v znení účinnom do 30. septembra 2012.** Krajský súd pri neoprávnenom uplatnení nároku na vrátenie DPH vyžadoval aj zadržanie a neodvedenie splatnej dane. Najvyšší súd vysvetlil, že išlo o dve samostatné skutkové podstaty. Zrušil rozhodnutie krajského súdu a prikázal mu vec znovu prerokovať a rozhodnúť. Vo výroku aj pri vysvetlení oboch alternatív sa uvádza § 277. V závere odôvodnenia je pri opise druhej alternatívy odlišný odkaz na § 227.
 
-- *NS SR* ECLI ECLI:SK:NSSR:2020:5113011474.1, 2020-04-21
-  > „Z dôvodu totožnosti podstaty konaní tvoriacich objektívnu stránku skutkových podstát trestného činu neodvedenia dane a poistného podľa druhej aliney § 277 ods. 1 Trestného zákona a trestného činu skrátenia dane a poistného podľa § 276 Trestného zákona sa možno s otázkou, či skutková podstata súdeného trestného činu vyžaduje pre jeho spáchanie konanie špeciálneho subjektu, vysporiadať analogicky poukazom na ustálenú judikatúru."
-- *NS SR* ECLI ECLI:SK:NSSR:2019:4415010348.1, 2019-11-20
-  > „Pokiaľ ide o námietku obvineného k nezákonnosti príkazu na domovú prehliadku najvyšší súd uvádza nasledovné: Uvedenie nesprávnej právnej kvalifikácii zločinu neodvedenia dane a poistného podľa § 277 ods. 1, ods. 2 písm. b) Trestného zákona, pričom išlo o konanie vo veci obzvlášť závažného podvodu podľa § 221 ods. 1, ods. 4 písm. a) Trestného zákona v predmetnom príkaze posúdil aj dovolací súd jednoznačne ako pisársku chybu, ktorá nemá zásadný vplyv na zákonnosť daného príkazu."
-- *NS SR* ECLI ECLI:SK:NSSR:2020:4115010093.2, 2020-04-16
-  > „V súvislosti s nesprávnou právnou kvalifikáciou, uplatnenou v rámci dovolacieho dôvodu podľa § 371 ods. 1 písm. i) Tr. por. považuje najvyšší súd za potrebné opätovne zdôrazniť, že v zmysle § 277 Trestného zákona v znení účinnom do 30. septembra 2012, predmetné ustanovenie obsahovalo v sebe dve samostatné skutkové podstaty, prvú týkajúcu sa zadržania a neodvedenia splatnej dane a poistného, zrazených a vybratých podľa zákona (prvá alinea) a druhú, týkajúcu sa neoprávneného uplatňovania nároku na vrátenie DPH (alinea druhá)."
-- *NS SR* ECLI ECLI:SK:NSSR:2018:9513100016.1, 2018-12-18
-  > „R., a to za spáchanie zločinu zosnovania a podporovania zločineckej skupiny podľa § 296 Trestného zákona a za spáchanie zločinu neodvedenia dane a poistného podľa § 277 ods. 1 ods. 4 Trestného zákona) vykonáva Najvyšší súd Slovenskej republiky pod sp. zn. 2TdoV/13/2015, konanie o dovolaní podanom obvineným L."
+*NS SR, rozsudok zo dňa 16. 4. 2020, [5Tdo/79/2019](https://www.nsud.sk/ws/opendata.php?getDecision&id=126865), ECLI:SK:NSSR:2020:4115010093.2.*
+
+**Skutočná dodávka a účasť subdodávateľov pri nároku na vrátenie DPH v roku 2007.** Podľa vtedajšieho odseku 1 sa obžaloba týkala neoprávneného uplatnenia nároku na vrátenie dane. Najvyšší súd považoval za preukázané tak vyrobenie a dodanie krytov na vagóny, ako aj to, že tri spoločnosti sa na zákazke nepodieľali. V tejto súvislosti sa zaoberal významom ich zapojenia do fakturačného reťazca. Oslobodzujúci rozsudok v časti týkajúcej sa troch obvinených zrušil a vec vrátil okresnému súdu. O vine sám nerozhodol.
+
+*NS SR, rozsudok zo dňa 15. 5. 2019, [3Tdo/8/2018](https://www.nsud.sk/ws/opendata.php?getDecision&id=131139), ECLI:SK:NSSR:2019:6114010390.1.*
+
+**Zrazené poistné a zámer zadovážiť neoprávnený prospech.** Podľa Najvyššieho súdu pri poistnom zrazenom zo mzdy zamestnancov nestačilo uviesť sumu, ktorú konateľ zadržal a neodviedol. Zo skutkovej vety malo byť zrejmé aj to, že konal v úmysle zadovážiť sebe alebo inému neoprávnený prospech. Uprednostnenie vrátenia pôžičky spoločníkovi pri dostatku peňazí uviedol súd len ako príklad možného opisu skutku. V tejto veci taký skutkový záver neurobil.
+
+*NS SR, rozsudok zo dňa 26. 4. 2018, [3Tdo/85/2017](https://www.nsud.sk/ws/opendata.php?getDecision&id=138336), ECLI:SK:NSSR:2018:5114010975.1.*
+
+**Zrážky zo mzdy a zadržanie poistného.** Súd vychádzal zo zistenia, že štatutárna zástupkyňa zrazila zamestnancom poistné a zadržala ho s úmyslom zadovážiť sebe alebo inému neoprávnený prospech. Zamestnávateľ mal podľa znaleckého posudku v rozhodných termínoch prostriedky na odvod. Najvyšší súd prijal kvalifikáciu skutkov v bodoch 1a a 1b. Pochybenie zistil pri uložení povinnosti zaplatiť dlh spoločnosti v skúšobnej dobe.
+
+*NS SR, rozsudok zo dňa 28. 3. 2018, [3Tdo/9/2017](https://www.nsud.sk/ws/opendata.php?getDecision&id=138948), ECLI:SK:NSSR:2018:4214010220.1.*
+
+**Historické znenie pri priznaniach podaných v roku 2007.** Najvyšší súd posudzoval dve uplatnenia nadmerného odpočtu DPH na podklade fiktívnych faktúr. Obvinený z nevyplatenia odpočtu vyvodzoval, že išlo len o pokus. Súd zdôraznil, že vtedajšia skutková podstata zahŕňala už neoprávnené uplatnenie nároku na vrátenie dane, a akceptoval právne posúdenie ako pokračovacieho zločinu spáchaného spolupáchateľstvom.
+
+*NS SR, uznesenie zo dňa 6. 5. 2020, [3Tdo/1/2020](https://www.nsud.sk/ws/opendata.php?getDecision&id=126484), ECLI:SK:NSSR:2020:7115010380.1.*
+
+**Význam spôsobu spáchania činu pri porovnaní právnych úprav.** Pri porovnaní skoršej úpravy s úpravou účinnou od 1. januára 2006 Ústavný súd v bode 25 vychádzal z konkrétneho konania opísaného vo výroku o vine. Pod rovnakým názvom trestného činu rozlíšil zadržanie splatnej dane a neoprávnené uplatnenie nároku na jej vrátenie. Pri posudzovanom odpočte DPH nezistil splatnú daň, ktorú by sťažovateľ mohol dodatočne zaplatiť. Skutok bol posúdený podľa skoršieho zákona.
+
+*Ústavný súd SR, nález zo dňa 31. 8. 2017, [I. ÚS 212/2017](https://www.ustavnysud.sk/docDownload/a9cac78f-b47b-4c71-8921-004377ea4155).*
+
+**Časové rozlíšenie dvoch spôsobov konania.** Pri preskúmaní rozsudku vo veci nárokov na vrátenie DPH najvyšší súd upozornil na zmenu od 1. októbra 2012. Dovtedajší § 277 ods. 1 zahŕňal popri zadržaní a neodvedení vybranej alebo zrazenej sumy aj neoprávnené uplatnenie nároku na vrátenie dane. Pri výbere priaznivejšej úpravy bolo potrebné zohľadniť vyčlenenie druhej alternatívy do § 277a.
+
+*NS SR, uznesenie zo dňa 2. 8. 2013, [6To/2/2013](https://www.nsud.sk/ws/opendata.php?getDecision&id=174480), ECLI:SK:NSSR:2013:9013899434.1.*
+
+**Neoprávnené uplatnenie nároku podľa skoršieho znenia.** Pri nadmernom odpočte za február 2010 okresný súd vychádzal z druhej aliney vtedajšieho ods. 1. Predstieranie podmienok na vrátenie DPH pomocou fiktívnych dokladov posudzoval spolu s úmyslom zadovážiť sebe alebo inému neoprávnený prospech. Išlo o prvý skutok v rozsudku.
+
+*Okresný súd Žilina, rozsudok zo dňa 31. 5. 2018, [28T/199/2013](https://obcan.justice.sk/content/public/item/7fa43e32-a2f6-4d4d-9d97-9a65996c8b48), ECLI:SK:OSZA:2018:5113011474.13.*
+
+**Postavenie osoby, ktorá nebola platiteľom dane, podľa staršej úpravy.** V bodoch 50 až 54 ústavný súd akceptoval výklad dovolacieho súdu, podľa ktorého sa činu podľa vtedajšej druhej aliney ods. 1 mohla dopustiť aj osoba bez postavenia platiteľa dane. Význam malo jej úmyselné konanie smerujúce k vyplateniu neoprávneného nadmerného odpočtu a príčinná súvislosť s následkom.
+
+*Ústavný súd SR, uznesenie zo dňa 9. 2. 2021, [IV. ÚS 70/2021](https://www.ustavnysud.sk/docDownload/64d09a30-a028-438a-a361-951fc213c8f7).*
+
+**Nárok na vrátenie DPH podľa znenia do 30. septembra 2012.** Pri dodatočnom priznaní podanom vo februári 2011 okresný súd posudzoval druhú alternatívu vtedajšieho ods. 1. Pri nej zdôraznil potrebu preukázať úmysel zadovážiť sebe alebo inému neoprávnený prospech. V konaní ostalo sporné už to, či sa skutok stal tak, ako ho opísala obžaloba.
+
+*Okresný súd Topoľčany, rozsudok zo dňa 29. 11. 2017, [1T/6/2014](https://obcan.justice.sk/content/public/item/4bf1ae98-1774-4989-97d8-1098e4a33746), ECLI:SK:OSTO:2017:4614010015.19.*
+
+**Prvý prieskum úmyslu získať neoprávnený prospech.** V zrušujúcom uznesení krajský súd nepovažoval všeobecný odkaz na iné podnikateľské náklady za dostatočný. Pri hodnotení úmyslu žiadal objasniť, na čo zamestnávateľ zrazené sumy skutočne použil. Záver o vine označil v tomto štádiu za predčasný.
+
+*Krajský súd v Trenčíne, uznesenie zo dňa 31. 10. 2019, [2To/52/2019](https://obcan.justice.sk/content/public/item/4a37b716-4e64-4b64-85ef-f7e7996e15e0), ECLI:SK:KSTN:2019:3817010464.1.*
+
+**Doplnenie dokazovania po vrátení veci.** V novom rozsudku okresný súd spojil doplnok znaleckého posudku a výpovede s konkrétnymi investíciami do stavby mimo obchodného majetku. V použití zrazených súm na zhodnotenie súkromného majetku videl podklad pre záver o úmysle zadovážiť si neoprávnený prospech.
+
+*Okresný súd Prievidza, rozsudok zo dňa 9. 12. 2020, [1T/92/2017](https://obcan.justice.sk/content/public/item/45a4f630-7438-4166-95e4-007d762a2218), ECLI:SK:OSPD:2020:3817010464.15.*
+
+**Druhý prieskum použitia zrazených súm.** Krajský súd pri skutku z rokov 2007 až 2010 prihliadol na investície do novej stavby. Aj pri vysvetlení obžalovaného, že chcel rozšíriť prevádzku, súd odlíšil takéto použitie peňazí od ich odvedenia oprávneným príjemcom. Po doplnení dokazovania odvolanie zamietol.
+
+*Krajský súd v Trenčíne, uznesenie zo dňa 30. 11. 2021, [2To/18/2021](https://obcan.justice.sk/content/public/item/82b6a003-4e88-418e-bc27-fb4fd00871d4), ECLI:SK:KSTN:2021:3817010464.2.*
 
 ### § 277a — Daňový podvod
 
@@ -1042,16 +1058,17 @@ Samostatná a prísne trestaná skutková podstata daňového podvodu postihuje 
 
 Kvalifikácie v odsekoch 2 a 3 postupujú podľa recidívy, rozsahu (značný, veľký) alebo spáchania ako člen nebezpečného zoskupenia, pričom už základná sadzba (šesť mesiacov až tri roky) je prísnejšia než pri „obyčajnom“ skrátení dane v malom rozsahu podľa § 276 ods. 1, čo odzrkadľuje osobitnú škodlivosť podvodného vylákania štátnych prostriedkov oproti „iba“ neodvedeniu vlastnej povinnosti.
 
-**Citácia z odôvodnenia NS SR (dolovaná, nekurátorská):**
+**Prechod od skoršieho § 277 k daňovému podvodu.** Najvyšší súd pri posudzovaní faktúr z roku 2010 vysvetlil, že od 1. októbra 2012 je neoprávnené uplatnenie nároku na vrátenie dane upravené samostatne v § 277a. Konanie v preskúmavanej veci posudzoval podľa druhej alternatívy skoršieho § 277 ods. 1. Poukázal na doklady o fiktívnych dodávkach a na zníženie vlastnej daňovej povinnosti uplatnením nadmerného odpočtu.
 
-- *NS SR* ECLI ECLI:SK:NSSR:2020:5113011474.1, 2020-04-21
-  > „Na podporu prezentovaných záverov najvyšší súd dopĺňa, že súdený trestný čin (novelou Trestného zákona s účinnosťou od 1. októbra 2012 zakotvený ako "nová" skutková podstata trestného činu daňového podvodu do § 277a Trestného zákona) je jedným z dvoch samostatných daňových trestných činov, ktorých sa páchateľ dopúšťa podvodným spôsobom konania, a teda je z hľadiska svojej podstaty, spočívajúcej v jeho založení na podvodnom konaní na úseku daní, totožný s trestným činom skrátenia dane a poistného podľa § 276 Trestného zákona."
-- *NS SR* ECLI ECLI:SK:NSSR:2020:1317010541.1, 2020-01-14
-  > „K jednotlivým dovolacím námietkam obvineného vymedzených v rámci samostatne špecifikovaných okruhov najvyšší súd uvádza nasledovné: Podľa § 277a ods. 1 Trestného zákona, kto neoprávnene vo väčšom rozsahu uplatní nárok na vrátenie dane z pridanej hodnoty alebo spotrebnej dane v úmysle zadovážiť sebe alebo inému neoprávnený prospech, potrestá sa odňatím slobody na jeden až päť rokov."
-- *NS SR* ECLI ECLI:SK:NSSR:2020:4115010093.2, 2020-04-16
-  > „Novelou Trestného zákona č. 246/2012 s účinnosťou od 1. októbra 2012, bol vytvorený samostatný trestný čin daňového podvodu podľa § 277a Trestného zákona, ktorého spáchania sa páchateľ dopustí tým, že neoprávnene vo väčšom rozsahu uplatní nárok na vrátenie dane z pridanej hodnoty alebo spotrebnej dane v úmysle zadovážiť sebe alebo inému neoprávnený prospech."
-- *NS SR* sp. zn. 6Tost/1/2019, 2019-01-09
-  > „pre pokračujúci zločin skrátenia dane a poistného podľa § 276 ods. l, ods. 4 Trestného zákona v jednočinnom súbehu so zločinom daňového podvodu podľa § 277a ods. l, ods. 3 písm. a/ Trestného zákona s poukazom na 138 písm. i/ Trestného zákona, o sťažnosti obvineného MVDr."
+*NS SR, rozsudok zo dňa 16. 4. 2020, [5Tdo/79/2019](https://www.nsud.sk/ws/opendata.php?getDecision&id=126865), ECLI:SK:NSSR:2020:4115010093.2.*
+
+**Okamih dokonania a výška neoprávnene uplatneného nároku.** V daňovom priznaní za jún 2015 spoločnosť vykázala nadmerný odpočet 182 912,20 eura. Podľa skutkovej vety bola neoprávnene uplatnená časť 48 733,40 eura. Pri kontrole mali nárok podoprieť nepravdivé doklady o nájme a platbách. Najvyšší súd vychádzal z priameho úmyslu získať neoprávnený prospech. Pri splnení ostatných znakov považoval čin za dokonaný už neoprávneným uplatnením nároku v priznaní. Správca dane sumu nevyplatil. Neskoršie predloženie dokladov súd hodnotil v súvislosti s predstieraním oprávnenosti pôvodného nároku.
+
+*NS SR, uznesenie zo dňa 14. 1. 2020, [4Tdo/78/2019](https://www.nsud.sk/ws/opendata.php?getDecision&id=127916), ECLI:SK:NSSR:2020:1317010541.1.*
+
+**Zmena rozsahu pri neoprávnenom uplatnení nároku na vrátenie dane.** Najvyšší súd pri vrátení veci upozornil na zavedenie daňového podvodu od 1. októbra 2012. Pri porovnaní časových znení je významný aj rozsah konania. Kým § 277 ods. 1 do 30. septembra 2012 pri tejto alternatíve uvádzal malý rozsah, nový § 277a ods. 1 vyžadoval väčší rozsah. Zrušujúcim uznesením súd o vine podľa nového ustanovenia nerozhodol.
+
+*NS SR, uznesenie zo dňa 2. 8. 2013, [6To/2/2013](https://www.nsud.sk/ws/opendata.php?getDecision&id=174480), ECLI:SK:NSSR:2013:9013899434.1.*
 
 ### § 278 — Nezaplatenie dane a poistného
 
@@ -1067,16 +1084,13 @@ Kvalifikácie v odsekoch 2 a 3 postupujú podľa recidívy, rozsahu (značný, v
 
 Postihuje nezaplatenie splatnej dane, poistného na sociálne poistenie, verejného zdravotného poistenia alebo príspevku na starobné dôchodkové sporenie vo väčšom rozsahu (odsek 1) — na rozdiel od § 276 a § 277 tu absentuje aktívne skresľovanie alebo zneužitie zadržaných prostriedkov; ide o „čisté“ nezaplatenie vlastnej splatnej povinnosti bez ďalšieho kvalifikačného znaku úmyslu získať prospech, čo vysvetľuje miernejšiu základnú sadzbu (do dvoch rokov). Kvalifikácie postupujú podľa rozsahu — značného (odsek 2) a veľkého (odsek 3).
 
-**Citácia z odôvodnenia NS SR (dolovaná, nekurátorská):**
+**Poistné platené zamestnávateľom.** Najvyšší súd odlíšil nezaplatenie vlastnej odvodovej povinnosti zamestnávateľa od neodvedenia súm zrazených zamestnancom. Pri vlastnej povinnosti chýbali v skutkovej vete okolnosti, z ktorých by vyplývalo úmyselné nezaplatenie. Súd upozornil, že k neplateniu môže dôjsť aj pre platobnú neschopnosť. V dovolacom konaní sám nezisťoval, či bola spoločnosť v rozhodnom čase insolventná.
 
-- *NS SR* ECLI ECLI:SK:NSSR:2020:2119011042.1, 2020-07-22
-  > „33, 47), nemôže prevládnuť nad rešpektovaním zákona, najmä § 2 ods. 15 Trestného zákona, § 278 ods. 1 Trestného poriadku, ale aj judikatúry Najvyššieho súdu Slovenskej republiky - R 4/1969, R 37/1969, R 8/1984, R 9/1993, ktoré najvyšší súd len označil, bez potreby podrobne ich rozoberať, keďže konanie obvineného po dopravnej nehode nie je a nemôže byť, ani s ohľadom na podané dovolanie, predmetom tohto trestného konania."
-- *NS SR* ECLI ECLI:SK:NSSR:2018:5114010975.1, 2018-04-26
-  > „N., tak je potrebné s ohľadom na jeho odôvodnenie zaoberať sa v prvom rade tou skutočnosťou, či skutok tak ako bol ustálený vo výroku o vine prvostupňového rozsudku a následne bezo zmeny akceptovaný odvolacím súdom napĺňa skutočne všetky znaky skutkovej podstaty trestného činu neodvedenia dane a poistného podľa § 277 ods. 1, ods. 2 písm. b) Trestného zákona a trestného činu nezaplatenia dane a poistného podľa § 278 ods. 1 Trestného zákona, a teda či bol zo strany oboch, vo veci konajúcich súdov správne právne posúdený."
-- *NS SR* sp. zn. 3Tdo/85/2017, 2018-04-26
-  > „N., tak je potrebné s ohľadom na jeho odôvodnenie zaoberať sa v prvom rade tou skutočnosťou, či skutok tak ako bol ustálený vo výroku o vine prvostupňového rozsudku a následne bezo zmeny akceptovaný odvolacím súdom napĺňa skutočne všetky znaky skutkovej podstaty trestného činu neodvedenia dane a poistného podľa § 277 ods. 1, ods. 2 písm. b) Trestného zákona a trestného činu nezaplatenia dane a poistného podľa § 278 ods. 1 Trestného zákona, a teda či bol zo strany oboch, vo veci konajúcich súdov správne právne posúdený."
-- *NS SR* ECLI ECLI:SK:NSSR:2018:4214010220.1, 2018-03-28
-  > „Do skutkového stavu ustáleného súdmi nižších stupňov dovolací súd v zmysle vyššie uvedeného nie je oprávnený, a teda ani nebude zasahovať; najvyšší súd sa v súvislosti s už skôr citovanými právnymi úvahami obmedzí len na konštatovanie, že okresný súd skutok uvedený v obžalobe po vykonaní potrebných dôkazov správne a súlade s hmotným právom posúdil v bode 1a/ ako pokračovací zločin neodvedenia dane a poistného podľa § 277 ods. 1, ods. 2 písm. b/ Trestného zákona, v bode 1b/ ako pokračovací prečin neodvedenia dane a poistného podľa § 277 ods. 1 Trestného zákona, v bode 2a/ ako pokračovací prečin nezaplatenia dane a poistného podľa § 278 ods. 1 Trestného zákona a v bode 2b/ ako pokračovací prečin nezaplatenia dane a poistného podľa § 278 ods. 1 Trestného zákona."
+*NS SR, rozsudok zo dňa 26. 4. 2018, [3Tdo/85/2017](https://www.nsud.sk/ws/opendata.php?getDecision&id=138336), ECLI:SK:NSSR:2018:5114010975.1.*
+
+**Nezaplatené poistné a povinnosť konateľky.** V bodoch 2a a 2b súdy vychádzali z nezaplatenia splatného poistného a príspevkov vo väčšom rozsahu napriek tomu, že spoločnosť mala prostriedky na úhradu. Najvyšší súd uznal právne posúdenie oboch skutkov podľa odseku 1 za správne. Trestná zodpovednosť konateľky sama osebe neoprávňovala súd uložiť jej zaplatenie poistného za spoločnosť.
+
+*NS SR, rozsudok zo dňa 28. 3. 2018, [3Tdo/9/2017](https://www.nsud.sk/ws/opendata.php?getDecision&id=138948), ECLI:SK:NSSR:2018:4214010220.1.*
 
 ### § 278a — Marenie výkonu správy daní
 
@@ -1134,16 +1148,17 @@ Kvalifikácie postupujú podľa osobitného motívu alebo závažnejšieho spôs
 
 Dopĺňa ochranu kontrolných technických opatrení na označenie tovaru (kontrolné známky, pásky) z § 275 o postih na strane obchodníka s tovarom — nakladanie s kontrolnými opatreniami v rozpore s právnym predpisom v úmysle spôsobiť škodu alebo získať prospech, ako aj dovoz, vývoz, prepravu, uvádzanie do obehu alebo prechovávanie tovaru bez povinného označenia kontrolnými známkami či páskami na daňové alebo iné zákonom ustanovené účely (odsek 1) — typicky ide o obchod s neoznačeným (napríklad tabakovým alebo alkoholovým) tovarom mimo kontrolného a fiškálneho režimu. Kvalifikácie postupujú podľa výšky spôsobenej škody, motívu a závažnejšieho spôsobu konania (odsek 2), resp. rozsahu škody a spáchania ako člen nebezpečného zoskupenia (odsek 3).
 
-**Citácia z odôvodnenia NS SR (dolovaná, nekurátorská):**
+**Súvislosť s konaním o spotrebnej dani.** Žalobca žiadal, aby súd počkal na výsledok trestného konania podľa § 279. Správny senát nenašiel dôvod na prerušenie konania. Povinnosť podať priznanie a zaplatiť spotrebnú daň mala samostatný právny základ a nevyžadovala trestné stíhanie ani odsúdenie. O vine žalobcu senát nerozhodoval.
 
-- *NS SR* ECLI ECLI:SK:NSSR:2019:9518100008.4, 2019-11-12
-  > „Obžalovaný zaujal názor, že pri tomto skutku nie je možné na základe vykonaných dôkazov ustáliť skutkový dej ani právnu kvalifikáciu, skutky spočívajúce v držaní tovaru (napr. cigariet či liehu) neoznačeného kontrolnými známkami, kontrolnými páskami alebo inými technickými opatreniami na označenie tovaru na daňové účely boli vždy podľa ustálenej súdnej praxe kvalifikované len ako trestný čin porušenia predpisov o štátnych technických opatreniach na označenie tovaru podľa § 279 Trestného zákona."
-- *NS SR* ECLI ECLI:SK:NSSR:2021:7020200494.1, 2021-01-26
-  > „uznaný za vinného, je možné podľa slovenského Trestného zákona právne kvalifikovať ako trestný čin porušovania predpisov o štátnych technických opatreniach na označenie tovaru podľa § 279 ods. 1, ods. 2 písm. a) Trestného zákona s trestnou sadzbou 1-5 rokov."
-- *NS SR* ECLI ECLI:SK:NSSR:2018:6015200558.1, 2018-06-14
-  > „na prerušenie tohto konania do právoplatného skončenia súdneho konania sp. zn. 2T/154/2012 na Okresnom súde Piešťany, kde sa skúma, či zo strany žalobcu došlo (stíhanie za prečin porušenie predpisov o štátnych technických opatreniach na označenie tovaru podľa § 279 Trestného zákona) vôbec ku konaniu, ktorým by porušoval všeobecne záväzné predpisy pri nakladaní s kontrolnými známkami na označenie tovaru na daňové účely."
-- *NS SR* sp. zn. 6Sžf/31/2016, 2018-06-14
-  > „na prerušenie tohto konania do právoplatného skončenia súdneho konania sp. zn. 2T/154/2012 na Okresnom súde Piešťany, kde sa skúma, či zo strany žalobcu došlo (stíhanie za prečin porušenie predpisov o štátnych technických opatreniach na označenie tovaru podľa § 279 Trestného zákona) vôbec ku konaniu, ktorým by porušoval všeobecne záväzné predpisy pri nakladaní s kontrolnými známkami na označenie tovaru na daňové účely."
+*NS SR, rozsudok zo dňa 14. 6. 2018, [6Sžf/31/2016](https://www.nsud.sk/ws/opendata.php?getDecision&id=136881), ECLI:SK:NSSR:2018:6015200558.1.*
+
+**Označenie prepravovaného tovaru.** Skutková časť rozsudku opisuje cigarety s ukrajinskou kontrolnou známkou. V právnej vete schválenej dohody súd konanie kvalifikoval ako danie prepraviť tovar bez kontrolných známok podľa vtedajšieho odseku 1 a odseku 2 písm. c). Odôvodnenie osobitne nerozoberá význam zahraničnej známky. Z rozhodnutia preto nemožno vyvodiť všeobecné pravidlo o uznávaní takých známok.
+
+*Okresný súd Košice I, rozsudok zo dňa 20. 1. 2015, [5T/2/2015](https://obcan.justice.sk/content/public/item/bea97346-0dee-4391-89bd-ff9639d6fac9), ECLI:SK:OSKE1:2015:7115010035.2.*
+
+**Obojstranná trestnosť pri uznávaní talianskeho rozsudku.** Pri preprave a predaji 2 940 kg pašovaných tabakových výrobkov krajský súd uviedol ako možnú slovenskú kvalifikáciu § 279 ods. 1 a ods. 2 písm. a). Najvyšší súd na toto posúdenie odkázal pri kontrole obojstrannej trestnosti. Vtedajší odsek 2 písm. a) vyžadoval väčšiu škodu. Uznesenie neobsahuje jej samostatný výpočet. Údaj o hmotnosti preto nemožno použiť ako všeobecnú hranicu pre túto kvalifikáciu.
+
+*NS SR, uznesenie zo dňa 26. 1. 2021, [2Urto/1/2021](https://www.nsud.sk/ws/opendata.php?getDecision&id=124691), ECLI:SK:NSSR:2021:7020200494.1.*
 
 ### § 280 — Spoločné ustanovenie
 
@@ -1159,12 +1174,6 @@ Spoločné (interpretačné) ustanovenie tretieho dielu rozširuje rozsah trestn
 
 ## Štvrtý diel — Trestné činy proti priemyselným právam a proti autorskému právu
 
-**Citácia z odôvodnenia NS SR (dolovaná, nekurátorská):**
-
-- *NS SR* sp. zn. 2Tdo/78/2018, 2019-03-27
-  > „Vzhľadom na uvedené generálny prokurátor navrhol, aby Najvyšší súd Slovenskej republiky ako súd dovolací podľa § 386 ods. 1 Trestného poriadku vyslovil, že právoplatným uznesením Krajského súdu v Nitre zo 14. marca 2018, sp. zn. 2To/2/2018, bol z dôvodu uvedeného v ustanovení § 371 ods. 1 písm. i) Trestného poriadku porušený zákon v ustanovení § 10 ods. 2 Trestného zákona, § 360 ods. 1, ods. 2 písm. b) Trestného zákona s poukazom na § 139 ods. 1 písm. c) Trestného zákona, ako aj v ustanovení § 320 ods. 1 písm. a) Trestného poriadku, § 280 ods. 2 Trestného poriadku v prospech obvinenej K."
-- *NS SR* ECLI ECLI:SK:NSSR:2021:4616010287.1, 2021-05-18
-  > „Na základe uvedeného generálny prokurátor Slovenskej republiky navrhol: 1/ podľa § 386 ods. 1 Trestného poriadku, aby Najvyšší súd Slovenskej republiky vyslovil, že uznesením Krajského súdu v Nitre, sp. zn. 2To/88/2019 z 30. októbra 2019, bol porušený zákon v ustanoveniach § 10 ods. 2, § 364 ods. 1 písm. a), § 156 ods. 1, ods. 2 písm. a) Trestného zákona, s poukazom na § 139 ods. 1 písm. e), § 127 ods. 3 Trestného zákona, ako aj v ustanoveniach § 320 ods. 1 písm. a), § 280 ods. 2 Trestného poriadku v prospech obvineného V."
 
 ### § 281 — Porušovanie práv k ochrannej známke, označeniu pôvodu výrobku a obchodnému menu
 
@@ -1197,6 +1206,14 @@ Spoločné (interpretačné) ustanovenie tretieho dielu rozširuje rozsah trestn
 Chráni práva k ochrannej známke, označeniu pôvodu výrobku, zemepisnému označeniu a obchodnému menu pred neoprávneným používaním v obchodnom styku — uvedenie do obehu tovaru alebo poskytnutie služieb neoprávnene označených zhodným alebo zameniteľným označením s cudzou ochrannou známkou (odsek 1), a na dosiahnutie hospodárskeho prospechu aj neoprávnené použitie zapísaného označenia pôvodu či zemepisného označenia výrobku (odsek 2 písm. a), alebo cudzieho obchodného mena či názvu (odsek 2 písm. b).
 
 Kvalifikácie postupujú podľa výšky spôsobenej škody, osobitného motívu a závažnejšieho spôsobu konania (odsek 3), resp. rozsahu škody a spáchania ako člen nebezpečného zoskupenia (odsek 4).
+
+**Zameniteľnosť a úmysel.** Pri tovare uvádzanom do obehu v rokoch 2008 a 2009 súd porovnal označenia výrobkov a prihliadol na znalecké skúmanie. Zohľadnil opakované výzvy na zastavenie predaja aj pokračovanie výroby a distribúcie podľa pokynov obžalovaného. Podobnosť vyhodnotil ako zámerné využitie známosti ochrannej známky.
+
+*Okresný súd Prievidza, rozsudok zo dňa 9. 12. 2020, [1T/92/2017](https://obcan.justice.sk/content/public/item/45a4f630-7438-4166-95e4-007d762a2218), ECLI:SK:OSPD:2020:3817010464.15.*
+
+**Podklady na znalecké posúdenie.** Pri preskúmaní výroku o vine za neoprávnené označenie tovaru krajský súd odmietol námietku založenú iba na kontakte znalca s poškodeným. V tejto veci kontakt slúžil na získanie podkladov na vypracovanie posudku.
+
+*Krajský súd v Trenčíne, uznesenie zo dňa 30. 11. 2021, [2To/18/2021](https://obcan.justice.sk/content/public/item/82b6a003-4e88-418e-bc27-fb4fd00871d4), ECLI:SK:KSTN:2021:3817010464.2.*
 
 ### § 282 — Porušovanie priemyselných práv
 
@@ -1249,15 +1266,3 @@ Obdobná skutková podstata ako § 281 chráni širší okruh priemyselných pr�
 Uzatvára piatu hlavu ochranou autorského práva a s ním súvisiacich práv — neoprávnený zásah do zákonom chránených práv k dielu, umeleckému výkonu, zvukovému alebo zvukovo-obrazovému záznamu, rozhlasovému či televíznemu vysielaniu alebo databáze (odsek 1).
 
 Odsek 2 kvalifikuje čin okrem obvyklých okolností (väčšia škoda, závažnejší spôsob konania, osobitný motív) aj osobitným prostriedkom páchania — prostredníctvom počítačového systému (písm. d), čo reflektuje praktický význam online šírenia neoprávnených rozmnoženín pri porušovaní autorských práv. Ďalšie kvalifikácie (odseky 3 a 4) postupujú podľa výšky spôsobenej škody a spáchania ako člen nebezpečného zoskupenia.
-
-**Citácia z odôvodnenia NS SR (dolovaná, nekurátorská):**
-
-- *NS SR* ECLI ECLI:SK:NSSR:2019:6016897575.2, 2019-08-21
-  > „za zločin nedovolenej výroby a iného nakladania s omamnými a psychotropnými látkami a s jedmi podľa § 283 ods. 1, 2 písm. c/ Trestného zákona Českej republiky a iné, o sťažnosti odsúdeného proti uzneseniu Krajského súdu v Banskej Bystrici z 10. júla 2019, sp. zn. 3Ntc 10/2016, takto rozhodol: Podľa § 193 ods. 1 písm. c/ Tr. por. sťažnosť odsúdeného W."
-- *NS SR* sp. zn. 6Urtos/7/2019, 2019-08-21
-  > „za zločin nedovolenej výroby a iného nakladania s omamnými a psychotropnými látkami a s jedmi podľa § 283 ods. 1, 2 písm. c/ Trestného zákona Českej republiky a iné, o sťažnosti odsúdeného proti uzneseniu Krajského súdu v Banskej Bystrici z 10. júla 2019, sp. zn. 3Ntc 10/2016, takto r o z h o d o l : Podľa § 193 ods. 1 písm. c/ Tr. por. sťažnosť odsúdeného W."
-- *NS SR* ECLI ECLI:SK:NSSR:2017:9017200195.1, 2017-12-06
-  > „pre obzvlášť závažný zločin nedovolenej výroby a iného nakladania s omamnými a psychotropnými látkami a s jedmi podľa § 283 ods. 1, ods. 3 písm. c), ods. 4 písm. c) Trestného zákona Českej republiky, o odvolaní odsúdeného proti rozsudku Krajského súdu v Banskej Bystrici z 31. októbra 2017, sp. zn. 5Ntc/16/2017, takto rozhodol: Podľa § 518 ods. 4, veta druhá Tr. por. odvolanie odsúdeného H."
-- *NS SR* sp. zn. 2Urto/9/2017, 2017-12-06
-  > „pre obzvlášť závažný zločin nedovolenej výroby a iného nakladania s omamnými a psychotropnými látkami a s jedmi podľa § 283 ods. 1, ods. 3 písm. c), ods. 4 písm. c) Trestného zákona Českej republiky, o odvolaní odsúdeného proti rozsudku Krajského súdu v Banskej Bystrici z 31. októbra 2017, sp. zn. 5Ntc/16/2017, takto r o z h o d o l : Podľa § 518 ods. 4, veta druhá Tr. por. odvolanie odsúdeného H."
-

@@ -21,6 +21,10 @@ Zánik trestnosti podľa § 84 nastáva priamo zo zákona (ex lege), bez potreby
 - *NSSSR* 2Stk/6/2023 — Rozsudok, 2024-11-26, ECLI ECLI:SK:NSSSR:2024:7022200122.1 (Zbierka rozhodnutí)
   > „K tvrdeniam sťažovateľa, že oneskorené prihlásenie zamestnanca do registra poistencov a porušenie zákazu nelegálneho zamestnávania (vo vzťahu k tomu istému zamestnancovi) nie je identickým skutkom, kasačný súd uvádza, že hoci porušenie povinnosti zamestnávateľa prihlásiť nového zamestnanca do registra poistencov nesie so sebou i následok v podobe naplnenia objektívnej stránky správneho deliktu zákazu nelegálneho zamestnávania, dôležitý je obsah konania vedúci k tomuto následku, a tým je v oboch prípadoch nemenne omisívne konanie – neprihlásenie zamestnanca do registra poistencov (alternatívne jeho oneskorené prihlásenie)."
 
+**Dočasné vypustenie trestnosti činu.** V časti III.A plénum uviedlo príklad, v ktorom skutok pôvodne napĺňal znaky trestného činu, ďalší zákon príslušné ustanovenie zrušil a až nasledujúci zákon konanie opäť označil za trestné. Práve na posúdenie účinku medzičasom prijatej úpravy poukázalo na § 84 ako doplnenie pravidiel časovej pôsobnosti.
+
+*Ústavný súd SR, nález zo dňa 10. 9. 2014, [PL. ÚS 9/2013](https://www.ustavnysud.sk/docDownload/5d61667e-1700-40e6-a146-3515c41c322c).*
+
 ### § 85 — Účinná ľútosť pri vybraných trestných činoch (I)
 
 > **§ 85**
@@ -37,14 +41,17 @@ Zánik trestnosti podľa § 84 nastáva priamo zo zákona (ex lege), bez potreby
 
 Zákon stanovuje dve alternatívne cesty k zániku trestnosti: buď páchateľ dobrovoľne škodlivý následok zamedzí alebo napraví (písm. a) — teda aktívne odstráni už hroziaci alebo čiastočne nastúpivší následok, alebo urobí o trestnom čine oznámenie orgánu činnému v trestnom konaní či Policajnému zboru, a to v čase, keď sa následku ešte dalo zabrániť (písm. b). Pre vojakov a osoby vo výkone trestu odňatia slobody alebo väzby zákon doplnkovo pripúšťa oznámenie aj nadriadenému, služobnému orgánu, respektíve príslušníkovi Zboru väzenskej a justičnej stráže, čo zohľadňuje ich obmedzenú možnosť priameho kontaktu s orgánmi činnými v trestnom konaní. Kľúčovou podmienkou oboch alternatív je dobrovoľnosť konania páchateľa — nesmie ísť o vynútené konanie (napríklad pod hrozbou bezprostredného odhalenia) a v prípade oznámenia musí byť urobené v čase, keď má ešte reálny zmysel, teda kým sa dá škodlivému následku zabrániť.
 
-**Citácia z odôvodnenia NS SR (dolovaná, nekurátorská):**
+**Vrátenie príspevku a hranice účinnej ľútosti.** Hoci prijímateľ vrátil celý príspevok pred trestným oznámením, súd odmietol rozšíriť taxatívny výpočet na úmyselný prečin podľa § 261 ods. 1. V rozhodnom znení výpočet zahŕňal nedbanlivostný čin podľa § 263. Dobrovoľnú náhradu súd zohľadnil pri posudzovaní závažnosti.
 
-- *NS SR* ECLI ECLI:SK:NSSR:2019:1217010239.1, 2019-03-20
-  > „Najvyšší súd podotýka, že účinná ľútosť je možná len pri trestných činoch taxatívne vymenovaných v ustanovení § 85 a § 86 Trestného zákona a prichádza do úvahy za splnenia predpísaných zákonných podmienok."
-- *NS SR* ECLI ECLI:SK:NSSR:2013:7012200313.1, 2013-06-11
-  > „Obdobne tak vec posúdil aj najvyšší súd, ktorý vo svojom rozhodnutí skonštatoval, že nejde o dobrovoľnú nápravu škodlivých následkov trestného činu krátenia dane a poistného v zmysle § 85 Trestného zákona o účinnej ľútosti, ak páchateľ trestného činu konal až vtedy, keď vedel, že jeho činnosť bola vykonanou kontrolou vyzradená a k zaplateniu dlžnej dane pristúpil až pod tlakom reálnej hrozby vedenia trestného stíhania voči jeho osobe."
-- *NS SR* ECLI ECLI:SK:NSSR:2020:7115010380.1, 2020-05-06
-  > „Obvinený mal v priebehu celého konania obhajcu, mohol v plnej miere realizovať právo obhajoby a nemožno vyvodzovať naplnenie dovolacieho dôvodu podľa § 371 ods. 1 písm. c) Trestného poriadku na tom základe, že nebol zo strany súdu poučený podľa § 85 - § 86 Trestného zákona."
+*NS SR, rozsudok zo dňa 5. 9. 2018, [3To/2/2018](https://www.nsud.sk/ws/opendata.php?getDecision&id=135226), ECLI:SK:NSSR:2018:9517100215.1.*
+
+**Výber medzi § 85 a § 86.** Najvyšší súd zdôraznil, že pri účinnej ľútosti treba najprv určiť, či zákon daný trestný čin vôbec zahŕňa do výpočtu. Pri zanedbaní povinnej výživy sa potom riadil osobitnými podmienkami § 86 ods. 1 písm. a). Skúmal spôsob a čas dodatočného splnenia vyživovacej povinnosti aj to, či čin zanechal trvalo nepriaznivé následky.
+
+*NS SR, rozsudok zo dňa 20. 3. 2019, [3Tdo/2/2019](https://www.nsud.sk/ws/opendata.php?getDecision&id=131904), ECLI:SK:NSSR:2019:1217010239.1.*
+
+**Účinná ľútosť pri správnom delikte.** Pri preskúmaní pokuty za nelegálne zamestnávanie Najvyšší súd odlíšil všeobecné zásady trestného práva od zákonom vymedzených prípadov účinnej ľútosti. Z uplatnenia trestnoprávnych zásad v správnom trestaní preto nevyvodil zánik zodpovednosti zamestnávateľa po dodatočnom prihlásení zamestnanca. Príklad dodatočného zaplatenia dane v časti III rozsudku je súčasťou vyjadrenia žalovaného inšpektorátu.
+
+*NS SR, rozsudok zo dňa 11. 6. 2013, [3Sžo/4/2013](https://www.nsud.sk/ws/opendata.php?getDecision&id=174915), ECLI:SK:NSSR:2013:7012200313.1.*
 
 ### § 86 — Účinná ľútosť pri vybraných trestných činoch (II)
 
@@ -74,16 +81,33 @@ Pri zanedbaní povinnej výživy (písm. a) a nevyplatení mzdy a odstupného (p
 
 Pri zločineckej a teroristickej skupine (písm. e) a pri korupčných trestných činoch (písm. f) je konštrukcia bližšia klasickej účinnej ľútosti podľa § 85 — vyžaduje sa dobrovoľné oznámenie orgánu činnému v trestnom konaní alebo Policajnému zboru (s rovnakými alternatívami pre vojakov a osoby vo výkone trestu alebo väzby ako v § 85), pričom pri korupcii (písm. f) je navyše vyžadovaná podmienka, že páchateľ úplatok alebo nenáležitú výhodu poskytol alebo sľúbil len preto, že o to bol požiadaný (teda nebol iniciátorom korupčného vzťahu), a oznámenie urobil bez odkladu.
 
-**Citácia z odôvodnenia NS SR (dolovaná, nekurátorská):**
+**Účinná ľútosť a vratka DPH.** Pri výklade § 86 ods. 1 písm. e) v znení účinnom do 30. júna 2018 najvyšší súd odlíšil dodatočné zaplatenie splatnej dane od vrátenia neoprávnene vyplateného nadmerného odpočtu. Pri vratke v tejto veci účinnú ľútosť nepripustil. Osobitne však posúdil oneskorené poučenie obvineného a jeho dôsledky pre možnosť uložiť trest prepadnutia majetku.
 
-- *NS SR* ECLI ECLI:SK:NSSR:2021:7218010254.1, 2021-01-13
-  > „Vo vzťahu k ustanoveniam o účinnej ľútosti platné a účinné do 30. septembra 2012 bolo v praxi sporné, či sa ustanovenie § 86 písm. e) Trestného zákona vzťahovalo aj na trestný čin neodvedenia dane a poistného podľa § 277 ods. 1 alinea druhá TZ., t."
-- *NS SR* ECLI ECLI:SK:NSSR:2020:7115010380.1, 2020-05-06
-  > „ÚS 316/2011 zo 14. decembra 2011, podľa ktorého v čase, keď sa mal obvinený dopustiť skutkov, relevantná právna úprava obsiahnutá v Trestnom zákone v § 86 písm. e) Trestného zákona nevymedzovala účinky účinnej ľútosti vo vzťahu k prvej a druhej alinei trestného činu neodvedenia dane a poistného podľa § 277 Trestného zákona, preto sa ustanovenie o účinnej ľútosti vzťahovalo aj na skutky, z ktorých bol obvinený právoplatne uznaný za vinného."
-- *NS SR* ECLI ECLI:SK:NSSR:2016:9015898418.1, 2016-08-16
-  > „Ďalej upozornil na to, že pri tomto trestnom čine bolo potrebné na jeho osobu aplikovať zákon priaznivejší, a to nový Trestný zákon účinný od 1. januára 2006. Podľa § 86 písm. e/ Tr. zák. v znení účinnom od 1. januára 2006 trestnosť trestného činu neodvedenia dane a poistného podľa § 277 zaniká, ak splatná daň bola zaplatená najneskôr nasledujúci deň po dni, keď sa páchateľ po skončení vyšetrovania mohol oboznámiť s jeho výsledkami."
-- *NS SR* sp. zn. 1 TdoV 9/2015, 2016-08-16
-  > „6 1 TdoV 9/2015 Ďalej upozornil na to, ţe pri tomto trestnom čine bolo potrebné na jeho osobu aplikovať zákon priaznivejší, a to nový Trestný zákon účinný od 1. januára 2006. Podľa § 86 písm. e/ Tr. zák. v znení účinnom od 1. januára 2006 trestnosť trestného činu neodvedenia dane a poistného podľa § 277 zaniká, ak splatná daň bola zaplatená najneskôr nasledujúci deň po dni, keď sa páchateľ po skončení vyšetrovania mohol oboznámiť s jeho výsledkami."
+*NS SR, uznesenie zo dňa 13. 1. 2021, [3Tdo/49/2020](https://www.nsud.sk/ws/opendata.php?getDecision&id=172574), ECLI:SK:NSSR:2021:7218010254.1.*
+
+**Vrátenie vyplateného preplatku a preskúmanie väzby.** Ústavný súd v bodoch 26 až 32 nálezu z roku 2011 vychádzal z vtedajšieho znenia § 277 ods. 1, ktoré zahŕňalo aj neoprávnené uplatnenie nároku na vrátenie dane. Včasné vrátenie už vyplateného preplatku považoval za dodatočné zaplatenie dane. Pri preskúmaní rozhodnutí o žiadosti o prepustenie z väzby vyslovil porušenie práva na osobnú slobodu a práva na slobodu a bezpečnosť. O vine sťažovateľa tým nerozhodoval.
+
+*ÚS SR, nález zo dňa 14. 12. 2011, [I. ÚS 316/2011](https://www.ustavnysud.sk/docDownload/98c3a775-2900-4611-9ede-2475d769f404).*
+
+**Posúdenie priaznivejšieho zákona pri skutkoch z roku 2001.** Ústavný súd v bode 25 nálezu z roku 2017 akceptoval záver o priaznivosti skoršieho Trestného zákona. Pri posúdení možnosti použiť neskoršiu úpravu účinnej ľútosti rozlíšil neodvedenie splatnej dane od neoprávneného uplatnenia odpočtu DPH. V posudzovanom prípade podľa súdu nešlo o splatnú daň, ktorú by sťažovateľ mohol dodatočne zaplatiť. Namietané porušenie práv nezistil.
+
+*ÚS SR, nález zo dňa 31. 8. 2017, [I. ÚS 212/2017](https://www.ustavnysud.sk/docDownload/a9cac78f-b47b-4c71-8921-004377ea4155), ECLI:SK:USSR:2017:1.US.212.2017.2.*
+
+**Nevyplatený nadmerný odpočet pri skutkoch z roku 2007.** Obvinený tvrdil, že mal dostať možnosť oznámiť neoprávnenosť nároku na vrátenie DPH. Najvyšší súd vychádzal z toho, že konanie spočívalo už v neoprávnenom uplatnení odpočtu podľa vtedajšieho § 277. Nešlo o neodvedenie splatnej dane, ktorú by bolo možné dodatočne zaplatiť. Súd preto neprijal námietku zániku trestnosti pre účinnú ľútosť.
+
+*NS SR, uznesenie zo dňa 6. 5. 2020, [3Tdo/1/2020](https://www.nsud.sk/ws/opendata.php?getDecision&id=126484), ECLI:SK:NSSR:2020:7115010380.1.*
+
+**Zaplatenie výživného prostredníctvom inej osoby.** Podľa Najvyššieho súdu môže páchateľ dodatočne splniť povinnosť aj tým, že sám zabezpečí úhradu za seba. Na jeho žiadosť iná osoba vložila celý nedoplatok na účet v deň verejného zasadnutia. Súd považoval úhradu za včasnú. Rozhodujúce bolo splnenie pred odchodom súdu na záverečnú poradu. Oznámenie viažuce úhradu len na termín zasadnutia tento okamih nevystihovalo. Súd osobitne uviedol, že zo spisu nevyplývali trvalo nepriaznivé následky činu.
+
+*NS SR, rozsudok zo dňa 20. 3. 2019, [3Tdo/2/2019](https://www.nsud.sk/ws/opendata.php?getDecision&id=131904), ECLI:SK:NSSR:2019:1217010239.1.*
+
+**Dodatočné priznanie k DPH v dovolaní obvineného.** Obvinený sa dovolával zániku trestnosti a poukazoval na dodatočné daňové priznania. Najvyšší súd vychádzal zo skutku ustáleného vo výroku o vine. Skutkové zistenia v tomto konaní nemohol meniť. Právnu námietku o výbere priaznivejšieho zákona preskúmal a dovolanie zamietol. Pri čítaní námietky treba rozlíšiť označenie písm. e) v prednese obvineného a písm. d), pod ktorým bola úprava dodatočného zaplatenia dane v znení § 86 účinnom 1. januára 2006.
+
+*NS SR, uznesenie zo dňa 16. 8. 2016, [1TdoV/9/2015](https://www.nsud.sk/ws/opendata.php?getDecision&id=154798), ECLI:SK:NSSR:2016:9015898418.1.*
+
+**Dodatočné splnenie vyživovacej povinnosti.** Oslobodzujúci výrok podľa § 285 písm. f) Trestného poriadku zachytáva obe okolnosti zodpovedajúce vtedajšiemu odseku 1 písm. a). Povinnosť bola splnená pred záverečnou poradou a čin nemal trvalo nepriaznivé následky. Ide o údaje z výroku skráteného rozsudku.
+
+*Okresný súd Prievidza, rozsudok zo dňa 24. 10. 2017, [2T/118/2017](https://obcan.justice.sk/content/public/item/c49ca87f-0b11-42da-b96b-ac8ff8655efd), ECLI:SK:OSPD:2017:3813010711.1.*
 
 ### § 87 — Premlčanie trestného stíhania
 
@@ -145,16 +169,21 @@ Odseky 3 a 4 upravujú inštitút **prerušenia** premlčania, ktoré je potrebn
 
 Odsek 6 predlžuje štandardné premlčacie doby pre zločiny a prečiny spadajúce do vybraných hláv osobitnej časti (prvá, druhá, tretia a deviata hlava, teda okrem iného trestné činy proti životu a zdraviu, proti slobode a dôstojnosti a proti rodine a mládeži) s najvyššou hornou hranicou sadzby — pri takých zločinoch je premlčacia doba 20 rokov namiesto štandardných 15, pri prečinoch 5 rokov namiesto štandardných 5 (upravené osobitným kritériom hornej hranice sadzby najmenej tri roky namiesto prevyšujúcej tri roky), pričom sa výslovne vylučuje súbežné použitie zodpovedajúceho písmena odseku 1. Odseky 7 a 8 zavádzajú samostatný, na obsahu odseku 1 nezávislý režim premlčania pre taxatívne vymenované trestné činy, ktorých spáchaním dochádza k poškodzovaniu finančných záujmov Európskej únie (daňové, colné a súvisiace delikty a korupcia s európskym rozmerom) — ide o transpozíciu záväzku Slovenskej republiky voči Európskej únii zabezpečiť účinnú ochranu jej finančných záujmov primeranými premlčacími dobami a o zachovanie účinkov už nastalého prerušenia premlčania aj pri následnom skrátení zákonnej premlčacej doby.
 
-**Citácia z odôvodnenia NS SR (dolovaná, nekurátorská):**
+**Zrušené uznesenie o vznesení obvinenia (§ 87 ods. 3 písm. a)).** Pri zmene kvalifikácie z podvodu na spreneveru zostala podľa súdu totožnosť skutku zachovaná. Pre účinky na premlčanie však bolo rozhodujúce, že uznesenie z 12. januára 2006 bolo na základe sťažnosti zrušené pre nedostatok dôkazov na vznesenie obvinenia. Súd preto posúdil plynutie lehoty tak, akoby uznesenie nebolo vydané. Trestné stíhanie sa premlčalo 14. januára 2007. Najvyšší súd dovolanie ministra spravodlivosti odmietol.
 
-- *NS SR* ECLI ECLI:SK:NSSR:2020:7113010503.2, 2020-04-07
-  > „účinného v čase spáchania skutku, § 2 ods. 1 Trestného zákona č. 300/2005 Z. z. a uviedol že je zrejmé, že len ak pri porovnávaní súhrnu všetkých do úvahy prichádzajúcich ustanovení viacerých trestných zákonov, ktoré nadobudli účinnosť od času spáchania činu do vynesenia rozsudku, je aj pri zohľadnení ustanovení o premlčaní trestného stíhania podľa § 87 Trestného zákona č. 300/2005 Z. z. tento zákon najpriaznivejší pre páchateľa na posúdenie trestnosti činu, použije sa tento nový Trestný zákon."
-- *NS SR* ECLI ECLI:SK:NSSR:2015:9014898891.1, 2015-07-21
-  > „Podľa § 87 ods. 3 písm. a/ Trestného zákona č. 300/2005 Z. z. (ďalej len Tr. zák.) premlčanie trestného stíhania sa prerušuje vznesením obvinenia pre trestný čin, o ktorého premlčanie ide, ako aj po ňom nasledujúcimi úkonmi orgánu činného v trestnom konaní, sudcu pre prípravné konanie alebo súdu smerujúcimi k trestnému stíhaniu páchateľa."
-- *NS SR* sp. zn. 4 Tdo 46/2014, 2015-07-21
-  > „Podľa § 87 ods. 3 písm. a/ Trestného zákona č. 300/2005 Z. z. (ďalej len Tr. zák.) premlčanie trestného stíhania sa prerušuje vznesením obvinenia pre trestný čin, o ktorého premlčanie ide, ako aj po ňom nasledujúcimi úkonmi orgánu činného v trestnom konaní, sudcu pre prípravné konanie alebo súdu smerujúcimi k trestnému stíhaniu páchateľa."
-- *NS SR* sp. zn. 3 Tost 4/2015, 2015-05-06
-  > „o zahladenie odsúdenia, uznesením z 13. januára 2015, sp. zn. 4T 55/1996, rozhodol tak, že podľa § 87 ods. 1 Trestného zákona účinného do 31. decembra 2005 v spojení s § 470 2 3 Tost 4/2015 ods. 3 Trestného poriadku u odsúdeného M."
+*NS SR, uznesenie zo dňa 21. 7. 2015, [4Tdo/46/2014](https://www.nsud.sk/ws/opendata.php?getDecision&id=163627), ECLI:SK:NSSR:2015:9014898891.1.*
+
+**Premlčanie ako hmotnoprávna otázka v dovolaní.** Najvyšší súd zaradil nesprávne použitie ustanovení o premlčaní pod § 371 ods. 1 písm. i) Trestného poriadku. Obvinený podmienil námietku tým, že súd vylúči obzvlášť zavrhnutiahodnú pohnútku. Súd však túto pohnútku pri prvom skutku potvrdil. V doplňujúcom rozbore odvodil dvadsaťročnú dobu z § 67 ods. 1 písm. a) v spojení s § 219 ods. 2 písm. h) zákona č. 140/1961 Zb. Odkaz na § 87 preto nemožno čítať ako určenie dĺžky tejto doby podľa novšieho zákona.
+
+*NS SR, uznesenie zo dňa 7. 4. 2020, [3Tdo/23/2019](https://www.nsud.sk/ws/opendata.php?getDecision&id=126921), ECLI:SK:NSSR:2020:7113010503.2.*
+
+**Premlčanie a následný spor o trovy obhajoby.** Pri rozhodovaní o náhrade škody Najvyšší súd odlíšil uplynutie premlčacej doby od zistenia, že sa skutok nestal, nebol trestným činom alebo ho nespáchal obvinený. Zastavenie stíhania pre premlčanie samo osebe nevyvrátilo predpoklad, z ktorého vychádzalo obvinenie. Civilný rozsudok riešil dôsledok premlčania pre náhradu škody, nie výpočet premlčacej doby.
+
+*NS SR, rozsudok zo dňa 23. 7. 2018, [1Cdo/167/2016](https://www.nsud.sk/ws/opendata.php?getDecision&id=136099), ECLI:SK:NSSR:2018:1312208747.1.*
+
+**Dva rôzne účinky vznesenia obvinenia.** V časti III.B nálezu plénum odlíšilo vznesenie obvinenia pre stíhaný čin podľa vtedajšieho § 87 ods. 3 písm. a) od dokazovania ďalšieho úmyselného činu podľa písm. b). Pri prvom dôvode upozornilo, že neskoršie čisto formálne úkony bez nových zistení nemusia premlčanie prerušiť. Pri druhom vyžadovalo právoplatné rozhodnutie o spáchaní ďalšieho činu v premlčacej dobe. Samotné obvinenie z tohto ďalšieho činu vzhľadom na prezumpciu neviny nestačilo.
+
+*Ústavný súd SR, nález zo dňa 10. 9. 2014, [PL. ÚS 9/2013](https://www.ustavnysud.sk/docDownload/5d61667e-1700-40e6-a146-3515c41c322c).*
 
 ### § 88 — Nepremlčateľnosť trestného stíhania niektorých trestných činov
 
@@ -167,17 +196,6 @@ Odsek 6 predlžuje štandardné premlčacie doby pre zločiny a prečiny spadaj�
 Ustanovenie zakotvuje výnimku zo zásady premlčateľnosti trestného stíhania pre trestné činy uvedené v dvanástej hlave osobitnej časti (podľa zaradenia ide predovšetkým o trestné činy proti mieru, proti ľudskosti a vojnové zločiny) — tieto sa vôbec nepremlčujú, čo zodpovedá medzinárodným záväzkom Slovenskej republiky (najmä dohovorom o nepremlčateľnosti vojnových zločinov a zločinov proti ľudskosti) a povahe činov, ktoré patria k najzávažnejším porušeniam medzinárodného práva. Zákon však z tejto dvanástej hlavy vyčleňuje deväť konkrétnych skutkových podstát, na ktoré sa nepremlčateľnosť nevzťahuje a ktoré sa naopak premlčujú podľa štandardného režimu § 87 — ide o porušenie reštriktívneho opatrenia a o okruh extrémistických trestných činov (šírenie hnutí potláčajúcich základné práva a slobody, prejav sympatie k nim, výroba, rozširovanie a prechovávanie extrémistického materiálu, popieranie a schvaľovanie holokaustu a zločinov politických režimov, hanobenie národa, rasy a presvedčenia a podnecovanie k nenávisti).
 
 Rozlíšenie medzi nepremlčateľnými trestnými činmi (typicky genocída, trestné činy proti ľudskosti a vojnové zločiny v užšom zmysle) a premlčateľnými extrémistickými trestnými činmi v rámci tej istej hlavy osobitnej časti odráža rozdielnu závažnosť a povahu chránených záujmov — kým pri prvej skupine ide o najťažšie zločiny medzinárodného práva spravidla páchané v kontexte ozbrojeného konfliktu alebo systematického prenasledovania, extrémistické trestné činy, hoci spoločensky nebezpečné, nedosahujú z hľadiska medzinárodnoprávnych záväzkov rovnakú kvalifikáciu odôvodňujúcu vylúčenie premlčania.
-
-**Citácia z odôvodnenia NS SR (dolovaná, nekurátorská):**
-
-- *NS SR* ECLI ECLI:SK:NSSR:2019:9018200037.1, 2019-04-29
-  > „Rovnako bolo (je) potrebné v konkrétnom prípade skúmať podmienky § 88 Trestného zákona vo vyššie uvedenom znení vo vzťahu ku okolnostiam podmieňujúcim použitie vyššej trestnej sadzby.“ Pokiaľ ide napokon o samotné riešenie v danom dovolacom konaní posudzovanej otázky, k tomu dovolací súd uviedol: „V rozhodnutí odvolacieho súdu absentuje akékoľvek relevantné vysvetlenie vo vzťahu ku kritériám určujúcim materiálny korektív (§ 3 ods. 4 Tr. zák.) Tieto nahrádza téza odvolacieho súdu o použití princípu „ultima ratio“, ktorá je ale, tak ako je použitá, zásadne nesprávna."
-- *NS SR* sp. zn. 1TdoV/2/2018, 2019-04-29
-  > „Rovnako bolo (je) potrebné v konkrétnom prípade skúmať podmienky § 88 Trestného zákona vo vyššie uvedenom znení vo vzťahu ku okolnostiam podmieňujúcim použitie vyššej trestnej sadzby.“ Pokiaľ ide napokon o samotné riešenie v danom dovolacom konaní posudzovanej otázky, k tomu dovolací súd uviedol: „V rozhodnutí odvolacieho súdu absentuje akékoľvek relevantné vysvetlenie vo vzťahu ku kritériám určujúcim materiálny korektív (§ 3 ods. 4 Tr. zák.) Tieto nahrádza téza odvolacieho súdu o použití princípu „ultima ratio“, ktorá je ale, tak ako je použitá, zásadne nesprávna."
-- *NS SR* sp. zn. 3 To 5/2007, 2009-04-08
-  > „Najvyšší súd na tomto základe dospel k záveru, že rozsudok krajského súdu vo výroku o treste nie je možné prijať, keďže ním došlo k porušeniu ustanovenia Trestného zákona (§ 88)."
-- *NS SR* sp. zn. 6 Tdo 45/2011, 2012-01-19
-  > „dovolateľa kvalifikoval podľa § 10 ods. 1 písm. c/ (pomoc) k nesprávne pouţitom právnom posúdení trestného činu sprenevery podľa § 248 ods. 1, ods. 4 písm. c/, § 9 ods. 2 (spolupáchateľstvo) aj pri nesprávne pouţitom právnom posúdení ako podvod podľa § 250 ods. 1, ods. 4 písm. b/ Tr. zák. Porušený bol aj Trestný zákon v ustanovení § 35 ods. 1 (úhrnný trest), v § 88 Tr. zák. (pouţitie prísnejšej skutkovej podstaty), v § 4 písm. a/, písm. b/ Tr. zák. a v § 420 ods. 2, § 442 ods. 1 Občianskeho zákonníka."
 
 ### § 89 — Odpustenie alebo zmiernenie trestu
 
@@ -192,17 +210,6 @@ Rozlíšenie medzi nepremlčateľnými trestnými činmi (typicky genocída, tre
 Ustanovenie premieta do trestného zákona ústavné právo prezidenta Slovenskej republiky udeľovať individuálnu milosť (odpustenie alebo zmiernenie trestu konkrétnemu odsúdenému) — na rozdiel od amnestie, ktorá pôsobí plošne na okruh páchateľov vymedzený všeobecnými znakmi. Odsek 1 rieši prípad úplného odpustenia trestu, ktorého dôsledkom je, že sa už uložený trest nevykoná; odsek 2 rieši prípad zmiernenia trestu, kedy sa vykoná trest v zmiernenej podobe určenej rozhodnutím prezidenta.
 
 Obe ustanovenia obsahujú zhodnú výhradu — ak bolo páchateľovi popri odpustenom alebo zmiernenom treste uložených viac trestov súbežne (napríklad trest odňatia slobody a peňažný trest), rozhodnutie prezidenta sa vzťahuje len na trest, ktorého sa výslovne týka, a ostatné tresty ostávajú nedotknuté a vykonajú sa v pôvodnom rozsahu, pokiaľ rozhodnutie prezidenta výslovne neustanoví inak. Toto ustanovenie tak zabezpečuje, že individuálna milosť pôsobí presne v rozsahu, v akom ju hlava štátu udelila, a nezasahuje automaticky do celého súhrnu uložených trestov.
-
-**Citácia z odôvodnenia NS SR (dolovaná, nekurátorská):**
-
-- *NS SR* ECLI ECLI:SK:NSSR:2020:4603899940.1, 2020-08-25
-  > „Podľa § 89 ods. 26 Trestného zákona organizovanou skupinou sa rozumie spolčenie najmenej troch osôb na účely spáchania trestného činu, ktoré sa vyznačuje deľbou úloh medzi jednotlivými členmi skupiny, ich plánovaním a koordinovanosťou."
-- *NS SR* ECLI ECLI:SK:NSSR:2018:9506100087.1, 2018-01-31
-  > „Naposledy najvyšší súd rozsudkom z 19. júna 2012, sp. zn. 1 Tdo V 16/2011 rozhodol, že uznesením Najvyššieho súdu Slovenskej republiky z 13. decembra 2010, sp. zn. 2 Toš 1/2009, bol porušený zákon v ustanovení §§ 319, 213 ods. 3 Trestného poriadku, § 89 ods. 19 Trestného zákona a čl. 6 Dohovoru o ochrane ľudských práv a základných slobôd v neprospech obvinených Mgr. H."
-- *NS SR* sp. zn. 3To/10/2016, 2018-01-31
-  > „Naposledy najvyšší súd rozsudkom z 19. júna 2012, sp. zn. 1 Tdo V 16/2011 rozhodol, že uznesením Najvyššieho súdu Slovenskej republiky z 13. decembra 2010, sp. zn. 2 Toš 1/2009, bol porušený zákon v ustanovení §§ 319, 213 ods. 3 Trestného poriadku, § 89 ods. 19 Trestného zákona a čl. 6 Dohovoru o ochrane ľudských práv a základných slobôd v neprospech obvinených Mgr. H."
-- *NS SR* ECLI ECLI:SK:NSSR:2015:4306010439.1, 2015-04-22
-  > „Podobne vo vzťahu k skutkom 2/ a 3/ rozsudku krajského súdu v čase ich spáchania (keďže išlo o pokračovací trestný čin, skutok bol dokonaný až spáchaním posledného čiastkového skutku - v danom prípade v marci 2002) platil Trestný zákon v znení zákona č. 485/2001 Z. z., kde podľa § 89 ods. 13 vychádzajúc z nariadenia vlády Slovenskej republiky č. 411/2001 Z. z. značná škoda predstavovala sumu 492 000 Sk."
 
 ### § 90 — Premlčanie výkonu trestu
 
@@ -236,12 +243,17 @@ Kým § 87 upravuje premlčanie trestného stíhania (teda zánik možnosti pác
 
 Odsek 2 určuje začiatok plynutia premlčacej doby — spravidla právoplatnosťou rozsudku, avšak pri podmienečných formách trestu (podmienečné odsúdenie, podmienečné odsúdenie s dohľadom, podmienečné prepustenie a podmienečné prepustenie s dohľadom) až právoplatnosťou osobitného rozhodnutia, že sa trest napokon vykoná — logicky, keďže dovtedy trest fakticky "čaká" na to, či páchateľ v skúšobnej dobe osvedčí. Odsek 3 vymedzuje dobu, ktorá sa do plynutia nezapočítava (pobyt v cudzine s úmyslom vyhnúť sa trestu, výkon iného trestu odňatia slobody, počas ktorého nemožno súbežne vykonávať premlčaný trest), zatiaľ čo odseky 4 a 5 zrkadlia konštrukciu prerušenia premlčania z § 87 ods. 3 a 4 — prerušuje ho opatrenie súdu smerujúce k výkonu trestu, alebo nové úmyselné odsúdenie v premlčacej dobe za čin s rovnakou alebo prísnejšou sadzbou, pričom prerušením začína plynúť celá nová premlčacia doba.
 
-**Citácia z odôvodnenia NS SR (dolovaná, nekurátorská):**
+**Začiatok lehoty pri podmienečnom odsúdení.** Pri uznávaní českého rozhodnutia krajský súd počítal päť rokov podľa § 90 ods. 1 písm. d) od 18. mája 2018, keď nadobudlo právoplatnosť uznesenie o výkone šesťmesačného trestu. Pôvodný trestný príkaz bol právoplatný už 24. februára 2015. Rozdiel vysvetľuje § 90 ods. 2 v znení účinnom v roku 2019. Najvyšší súd prevzal záver, že výkon v čase uznania nebol premlčaný. Dátum 18. mája 2023 označoval predpokladaný koniec lehoty. O jej skutočnom uplynutí súdy v tomto konaní nerozhodovali.
 
-- *NS SR* ECLI ECLI:SK:NSSR:2019:8018200719.1, 2019-04-17
-  > „bol uložený trest vo výmere 6 mesiacov s konečnou platnosťou 18.05.2018, k jeho premlčaniu by došlo podľa § 90 ods. 1 písm. d/ Trestného zákona 18.05.2023. Rozhodnutie o uznaní a výkone rozhodnutí justičného orgánu štátu pôvodu nie je závislé od súhlasu odsúdeného k výkonu trestu odňatia slobody, keďže tento je štátnym občanom Slovenskej republiky a má na jeho území trvalý pobyt."
-- *NS SR* ECLI ECLI:SK:NSSR:2014:9014899066.1, 2014-10-08
-  > „Odôvodnenie Okresný súd Bratislava I uznesením z 28. novembra 2013, sp. zn. 2T 113/1994, podľa § 406 ods. 2 Tr. por. s použitím § 413 ods. 2 Tr. por. (per analogiam), § 90 ods. 2 písm. c/, ods. 3 Trestného zákona zamietol žiadosť obvineného Ing."
+*NS SR, uznesenie zo dňa 17. 4. 2019, [3Urto/5/2019](https://www.nsud.sk/ws/opendata.php?getDecision&id=131679), ECLI:SK:NSSR:2019:8018200719.1.*
+
+**Pobyt v cudzine a úmysel vyhnúť sa trestu.** V časti II.2 ústavný súd pri posúdení spočívania premlčacej doby podľa § 90 ods. 3 skúmal, z čoho všeobecné súdy vyvodili vedomosť o odsúdení a úmysel vyhnúť sa výkonu trestu. Zohľadnil vedomosť o trestnom stíhaní, spôsob, akým odsúdený neoznámil svoj pobyt, aj zmenu mena v spojení s ďalšími okolnosťami. Návštevy Slovenska tento záver nevyvrátili, keďže orgány vtedy o zmene mena nevedeli. Ústavný súd považoval záver o nepremlčaní výkonu trestu za ústavne udržateľný.
+
+*Ústavný súd SR, uznesenie zo dňa 23. 4. 2015, [II. ÚS 266/2015](https://www.ustavnysud.sk/docDownload/f778ea15-5ea5-470f-b9b2-182c58cac389).*
+
+**Pokračovanie alebo nový začiatok lehoty.** Pri výklade § 90 v časti III.C nálezu plénum rozlíšilo spočívanie a prerušenie premlčania výkonu trestu. Po odpadnutí prekážky podľa odseku 3 pokračuje plynutie pôvodnej doby. Ak však súd urobil opatrenie smerujúce k výkonu príslušného trestu alebo odsúdený v premlčacej dobe spáchal úmyselný trestný čin, podľa vtedajších odsekov 4 a 5 začala plynúť nová doba.
+
+*Ústavný súd SR, nález zo dňa 10. 9. 2014, [PL. ÚS 9/2013](https://www.ustavnysud.sk/docDownload/5d61667e-1700-40e6-a146-3515c41c322c).*
 
 ### § 91 — Nepremlčateľnosť výkonu trestu pri niektorých trestných činoch
 
@@ -286,16 +298,29 @@ Odsek 3 umožňuje súdu na žiadosť odsúdeného zahladiť odsúdenie predčas
 - *NSSSR* 14Svp/3/2022 — Rozsudok, 2023-02-03, ECLI ECLI:SK:NSSSR:2023:9622200228.1 (Zbierka rozhodnutí)
   > „Prekážkou práva byť volený nie je právoplatné odsúdenie za akýkoľvek trestný čin, ale len za trestný čin úmyselný, pričom zároveň platí, že v prípade, ak došlo k zahladeniu takéhoto trestného činu, prekážka práva byť volený neexistuje.             Ak rozhodnutím trestného súdu došlo k upusteniu od uloženia súhrnného trestu, zahladenie takéhoto rozhodnutia sa materiálne musí viazať na zahladenie toho rozhodnutia, vzhľadom ku ktorému došlo k upusteniu od uloženia súhrnného trestu."
 
-**Citácia z odôvodnenia NS SR (dolovaná, nekurátorská):**
+**Vykonanie zákazu činnosti (§ 92 ods. 2).** Pri zákaze vedenia motorových vozidiel nastalo podľa Najvyššieho súdu zahladenie jeho vykonaním 23. júna 2015. Skutočnosť, že v ten istý deň skončila aj skúšobná doba pri podmienečne odloženom treste odňatia slobody, neznamenala, že už vtedy nastala fikcia neodsúdenia aj pri tomto treste.
 
-- *NS SR* ECLI ECLI:SK:NSSR:2020:2119011042.1, 2020-07-22
-  > „Podľa § 92 ods. 2 Trestného zákona, ak ide o odsúdenie na tresty uvedené v § 32 písm. b) až l) , k zahladeniu dochádza ich vykonaním."
-- *NS SR* ECLI ECLI:SK:NSSR:2016:5014200668.1, 2016-06-08
-  > „Žalobca má za to, že tým že zaplatil peňažný trest vo výške 800,- €, jeho vykonaním došlo k zahladeniu podľa § 92 ods. 2 Trestného zákona, a teda sa na neho hľadí ako keby nebol odsúdený v zmysle § 93 ods. 1 Trestného zákona, čo preukazuje podľa jeho názoru aj výpis z registra trestov."
-- *NS SR* sp. zn. 4Sžo/113/2015, 2016-06-08
-  > „Ţalobca má za to, ţe tým ţe zaplatil peňaţný trest vo výške 800,- €, jeho vykonaním došlo k zahladeniu podľa § 92 ods. 2 Trestného zákona, a teda sa na neho hľadí ako keby nebol odsúdený v zmysle § 93 ods. 1 Trestného zákona, čo preukazuje podľa jeho názoru aj výpis z registra trestov."
-- *NS SR* ECLI ECLI:SK:NSSR:2014:8712010322.1, 2014-10-16
-  > „Podľa § 92 ods. 2 Trestného zákona č. 300/2005 Z. z. v znení neskorších zmien a doplnkov, ak ide o odsúdenie na tresty uvedené v § 32 písm. b/ až k/, k zahladeniu odsúdenia dochádza ich vykonaním."
+*NS SR, uznesenie zo dňa 22. 7. 2020, [3Tdo/15/2020](https://www.nsud.sk/ws/opendata.php?getDecision&id=124144), ECLI:SK:NSSR:2020:2119011042.1.*
+
+**Výkon samostatného peňažného trestu.** Obvinený zaplatil 300 eur 28. apríla 2014, ešte pred podaním dovolania. Najvyšší súd spojil zahladenie odsúdenia zo zákona s okamihom výkonu tohto trestu. Jeho ďalší záver o neprípustnosti dovolania treba odlíšiť od neskoršieho ústavného výkladu uvedeného nižšie.
+
+*NS SR, uznesenie zo dňa 16. 10. 2014, [5Tdo/61/2014](https://www.nsud.sk/ws/opendata.php?getDecision&id=166534), ECLI:SK:NSSR:2014:8712010322.1.*
+
+**Vykonanie trestu a prístup k dovolaciemu súdu.** Ústavný súd v inej veci odlíšil zahladenie odsúdenia od existencie právoplatného odsudzujúceho rozhodnutia. Samotná fikcia neodsúdenia nemohla odôvodniť odopretie prístupu odsúdeného k dovolaciemu súdu.
+
+*ÚS SR, nález z 2. 6. 2015, [III. ÚS 114/2015](https://www.ustavnysud.sk/docDownload/ab0d48c4-d91a-4809-9ee1-8f1c2377040c), ECLI:SK:USSR:2015:3.US.114.2015.2, s. 17 až 19.*
+
+**Zaplatenie trestu a služobný pomer.** Žalobca poukazoval na zaplatenie peňažného trestu 800 eur a na zahladenie odsúdenia. Súd pri posúdení prepustenia profesionálneho vojaka podľa vtedajšieho zákona č. 346/2005 Z. z. vychádzal z osobitnej úpravy. Pri právoplatnom odsúdení za úmyselný prečin ani zahladenie neodstránilo dôvod prepustenia.
+
+*NS SR, rozsudok zo dňa 8. 6. 2016, [4Sžo/113/2015](https://www.nsud.sk/ws/opendata.php?getDecision&id=157713), ECLI:SK:NSSR:2016:5014200668.1.*
+
+**Zahladenie po výkone peňažného trestu.** Ústavný súd oddelil účinok vykonania trestu podľa vtedajšieho odseku 2 od otázky prípustnosti dovolania. Spor sa týkal toho, či zaplatením peňažného trestu a následným zahladením odsúdenia stratil odsúdený možnosť napadnúť zákonnosť právoplatného odsudzujúceho rozhodnutia. Samotné zahladenie podľa súdu takú prekážku nevytvorilo.
+
+*Ústavný súd SR, nález zo dňa 12. 8. 2015, [II. ÚS 249/2015](https://www.ustavnysud.sk/docDownload/33c09c7e-d471-486d-8bb0-2e909878d3e2).*
+
+**Výkon peňažného trestu a možnosť nápravy.** Plénum riešilo prípad, keď odsúdený peňažný trest zaplatil a tým nastalo zahladenie odsúdenia. Podľa prijatého stanoviska mu len z tohto dôvodu nemožno odoprieť právo podať dovolanie. Dôvody uvedené v časti II.B vysvetľujú, prečo môže mať na preskúmaní záujem aj po výkone trestu.
+
+*Ústavný súd SR, uznesenie zo dňa 18. 3. 2015, [PLz. ÚS 4/2015](https://www.ustavnysud.sk/docDownload/04c928b6-cab7-4f82-b5d3-814eb34e4476).*
 
 ### § 93 — Účinky zahladenia odsúdenia
 
@@ -311,14 +336,34 @@ Odsek 1 vyjadruje samotnú podstatu a účinok zahladenia odsúdenia — ide o p
 
 Odsek 2 rieši prípad súbehu viacerých trestov uložených popri sebe (napríklad trest odňatia slobody spolu s peňažným trestom alebo trestom zákazu činnosti) — v takom prípade nemožno pristúpiť k zahladeniu odsúdenia ako celku skôr, než uplynie doba potrebná na zahladenie prísnejšieho z trestov, konkrétne trestu odňatia slobody podľa § 92 ods. 1, ak bol popri iných trestoch uložený. Ide o logický dôsledok toho, že zahladenie sa vzťahuje na odsúdenie ako celok, nie na jednotlivé uložené tresty izolovane — preto musí byť splnená najdlhšia z rozhodných dôb predtým, než môže nastať jednotný účinok podľa odseku 1.
 
-**Citácia z odôvodnenia NS SR (dolovaná, nekurátorská):**
+**Účinok rozhodnutia o zahladení.** Najvyšší súd vo výroku najprv zahladil odsúdenie za čin spáchaný v mladistvom veku a následne výslovne uviedol, že sa na páchateľa hľadí, ako keby nebol odsúdený. Pri posudzovaní jeho správania rozlíšil aj skoršie odsúdenie, pri ktorom už podľa odpisu registra trestov tento účinok nastal.
 
-- *NS SR* ECLI ECLI:SK:NSSR:2016:5014200668.1, 2016-06-08
-  > „Žalobca má za to, že tým že zaplatil peňažný trest vo výške 800,- €, jeho vykonaním došlo k zahladeniu podľa § 92 ods. 2 Trestného zákona, a teda sa na neho hľadí ako keby nebol odsúdený v zmysle § 93 ods. 1 Trestného zákona, čo preukazuje podľa jeho názoru aj výpis z registra trestov."
-- *NS SR* sp. zn. 4Sžo/113/2015, 2016-06-08
-  > „Ţalobca má za to, ţe tým ţe zaplatil peňaţný trest vo výške 800,- €, jeho vykonaním došlo k zahladeniu podľa § 92 ods. 2 Trestného zákona, a teda sa na neho hľadí ako keby nebol odsúdený v zmysle § 93 ods. 1 Trestného zákona, čo preukazuje podľa jeho názoru aj výpis z registra trestov."
-- *NS SR* sp. zn. 3 Tost 4/2015, 2015-05-06
-  > „Podľa § 93 ods. 1 Trestného zákona účinného od 1. januára 2006 sa na M."
-- *NS SR* ECLI ECLI:SK:NSSR:2014:8712010322.1, 2014-10-16
-  > „V ustanovení o druhoch trestov je peňažný trest uvedený v § 32 písm. d/ Tr. zák. Podľa § 93 ods. 1 Trestného zákona č. 300/2005 Z. z. v znení neskorších zmien a doplnkov, ak bolo odsúdenie zahladené, hľadí sa na páchateľa, ako keby nebol odsúdený."
+*NS SR, uznesenie zo dňa 6. 5. 2015, [3 Tost 4/2015](https://www.nsud.sk/ws/opendata.php?getDecision&id=42650).*
 
+**Starší názor na procesné účinky fikcie.** Najvyšší súd považoval dovolanie obvineného po výkone samostatného peňažného trestu za neprípustné. Vychádzal z fikcie neodsúdenia a zo záujmu na stabilite právnych vzťahov. Tento záver o prípustnosti dovolania je v rozpore s neskorším ústavným výkladom v inej veci.
+
+*NS SR, uznesenie zo dňa 16. 10. 2014, [5Tdo/61/2014](https://www.nsud.sk/ws/opendata.php?getDecision&id=166534), ECLI:SK:NSSR:2014:8712010322.1.*
+
+**Účinky odsúdenia po zahladení.** Ústavný súd upozornil, že aj po zahladení môžu pretrvávať ďalšie následky uloženého trestu. Pri posudzovaní prístupu odsúdeného k dovolaniu považoval za rozhodujúcu existenciu právoplatného odsudzujúceho rozhodnutia. Zrušil uznesenie v konaní 1 TdoV 5/2013 a vec vrátil najvyššiemu súdu.
+
+*ÚS SR, nález z 2. 6. 2015, [III. ÚS 114/2015](https://www.ustavnysud.sk/docDownload/ab0d48c4-d91a-4809-9ee1-8f1c2377040c), ECLI:SK:USSR:2015:3.US.114.2015.2, s. 17 až 19.*
+
+**Výpis a odpis z registra trestov.** Pri skúmaní bezúhonnosti profesionálneho vojaka podľa vtedajšieho zákona č. 346/2005 Z. z. súd odlíšil výpis, na ktorý sa odvolával žalobca, od odpisu zahŕňajúceho aj zahladené odsúdenia. Zahladenie neznamenalo výmaz záznamu. Súd potvrdil rozsudok krajského súdu vo veci prepustenia vojaka.
+
+*NS SR, rozsudok zo dňa 8. 6. 2016, [4Sžo/113/2015](https://www.nsud.sk/ws/opendata.php?getDecision&id=157713), ECLI:SK:NSSR:2016:5014200668.1.*
+
+**Zahladenie a hodnotenie skoršieho života.** Zahladené odsúdenie pomocníka súd vylúčil ako priťažujúcu okolnosť podľa § 37 písm. m). Pri inom obžalovanom skúmal v rámci § 36 písm. j) aj odstup od zahladeného odsúdenia a závažnosť neskorších priestupkov. V jeho prípade dospel k záveru, že pred činom viedol riadny život.
+
+*Špecializovaný trestný súd, rozsudok zo dňa 16. 7. 2020, [4T/31/2019](https://obcan.justice.sk/content/public/item/edeb0416-4aae-41fa-8b5b-4e902837506c), ECLI:SK:SSPK:2020:9519100240.7.*
+
+**Medze fikcie neodsúdenia.** Ústavný súd rozlíšil účinok zahladenia voči osobe a ďalšiu existenciu právoplatného rozsudku. Rozsudok zostal právnym základom vykonaného trestu. Ani to, že sa zahladené odsúdenie neuvádza vo výpise z registra trestov, neznamená zánik všetkých nepriaznivých následkov. Súd poukázal aj na uplatnenie práv poškodeného na náhradu škody a trov.
+
+*Ústavný súd SR, nález zo dňa 12. 8. 2015, [II. ÚS 249/2015](https://www.ustavnysud.sk/docDownload/33c09c7e-d471-486d-8bb0-2e909878d3e2).*
+
+**Čo zostáva po zahladení.** Pri rozhodovaní o prístupe k dovolaniu treba odlíšiť postavenie osoby od existencie rozsudku. V časti II.B druhý senát vysvetlil, že právnym základom už vykonaného peňažného trestu zostáva odsudzujúce rozhodnutie. Fikcia neodsúdenia sama neodstraňuje všetky následky výkonu trestu.
+
+*Ústavný súd SR, uznesenie zo dňa 18. 3. 2015, [PLz. ÚS 4/2015](https://www.ustavnysud.sk/docDownload/04c928b6-cab7-4f82-b5d3-814eb34e4476).*
+
+**Fikcia neodsúdenia pri hodnotení osoby na účely väzby.** Pri preskúmaní preventívnej väzby NS odlíšil účinky vykonania peňažného trestu od posúdenia konkrétneho rizika ďalšej trestnej činnosti. Pripustil zohľadnenie skoršieho konania daňového charakteru v súvislosti s povahou nového podozrenia. Išlo o hodnotenie osoby pre rozhodnutie o väzbe, nie o ukladanie ďalšieho trestu.
+
+*NS SR, uznesenie zo dňa 23. 6. 2015, [2 Tost 20/2015](https://www.nsud.sk/ws/opendata.php?getDecision&id=45384).*

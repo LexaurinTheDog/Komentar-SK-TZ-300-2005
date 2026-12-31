@@ -18,10 +18,9 @@
 
 Ustanovenie vymedzuje vekové rozpätie kategórie mladistvého — od dovŕšenia štrnásteho roku (spodná hranica trestnej zodpovednosti podľa § 22) do neprekročenia osemnásteho roku veku (hranica zletilosti). Odsek 2 zakotvuje vzťah tejto hlavy k zvyšku Trestného zákona ako vzťah **lex specialis k lex generalis** — osobitná úprava má prednosť, vo zvyšku sa mladistvý posudzuje podľa všeobecných ustanovení (napr. o zavinení, štádiách trestnej činnosti či okolnostiach vylučujúcich protiprávnosť).
 
-**Citácia z odôvodnenia NS SR (dolovaná, nekurátorská):**
+**Spojenie všeobecných pravidiel s úpravou pre mladistvých.** Okresný súd upravil sadzbu podľa § 117 ods. 1. Pri rozhodovaní o odklade výkonu trestu použil cez § 94 ods. 2 všeobecné podmienky § 49 ods. 1 písm. a) a pri uložení povinnosti nahradiť škodu § 51 ods. 4 písm. c). Dvojročnú skúšobnú dobu určil podľa osobitného § 119 ods. 1.
 
-- *NS SR* ECLI ECLI:SK:NSSR:2021:1618010708.1, 2021-02-16
-  > „- podľa § 212 ods. 4 Trestného zákona s poukazom na § 36 písm. l), § 37 písm. h), § 38 ods. 2 Trestného zákona, s použitím § 41 ods. 1 Trestného zákona a za použitia § 117 ods. 1 Trestného zákona úhrnný trest odňatia slobody vo výmere osemnásť mesiacov, výkon ktorého podľa § 49 ods. 1 písm. a) v spojení s § 94 ods. 2 Trestného zákona podmienečne odložil a podľa § 119 ods. 1 Trestného zákona určil skúšobnú dobu vo výmere dva roky."
+*Okresný súd Malacky, rozsudok zo dňa 1. 2. 2019, [1T/101/2018](https://obcan.justice.sk/content/public/item/7bda8fcb-416f-4d68-ab50-40f0d3f45f3e), ECLI:SK:OSMA:2019:1618010708.2.*
 
 ### § 95 — Trestná zodpovednosť
 
@@ -59,6 +58,10 @@ Ustanovenie zavádza pre mladistvých samostatnú, výrazne skrátenú stupnicu 
 
 ---
 
+**Osobitná dĺžka lehoty a všeobecné pravidlá jej plynutia.** V časti III.B plénum vysvetlilo, ako sa pri mladistvých dopĺňajú § 96 a § 87. Osobitná úprava určuje dĺžku premlčacej doby. Na spočívanie a prerušenie sa podľa súdu použijú všeobecné ustanovenia, keďže § 94 ods. 2 na ne odkazuje tam, kde štvrtá hlava neobsahuje osobitné pravidlo.
+
+*Ústavný súd SR, nález zo dňa 10. 9. 2014, [PL. ÚS 9/2013](https://www.ustavnysud.sk/docDownload/5d61667e-1700-40e6-a146-3515c41c322c).*
+
 ## Tretí diel — Ukladanie sankcií a výchovných opatrení mladistvému
 
 ### § 97 — Účel sankcií a výchovných opatrení
@@ -74,6 +77,10 @@ Ustanovenie zavádza pre mladistvých samostatnú, výrazne skrátenú stupnicu 
 **Výklad:**
 
 Kľúčové programové ustanovenie celej hlavy. Odsek 1 stanovuje, že u mladistvého má trest **predovšetkým výchovnú funkciu** (na rozdiel od trestu dospelého, kde je pomer represie a výchovy vyváženejší) — má viesť k náprave, obnove narušených vzťahov a začleneniu do rodinného a sociálneho prostredia, popri tom plní aj preventívnu a ochrannú funkciu voči spoločnosti. Odsek 2 formuluje obdobný, výslovne pozitívny (nie represívny) účel pre ochranné a výchovné opatrenia — pôsobiť na duševný, mravný a sociálny vývoj mladistvého. Odsek 3 stanovuje individualizačné kritériá záväzné pre voľbu akejkoľvek sankcie či opatrenia — osobnosť, vek, vyspelosť, zdravotný stav a rodinno-sociálne pomery mladistvého, s požiadavkou proporcionality k povahe a závažnosti činu.
+
+**Výchovný účel skúšobnej doby.** Pri voľbe medzi peňažným trestom a podmienečným odsúdením súd prihliadol na opakované priestupky mladistvého. Za dôležité považoval, aby mladistvý počas ďalšieho obdobia preukázal schopnosť viesť riadny život. Túto možnosť mu poskytol odkladom výkonu trestu spojeným s povinnosťou nahradiť škodu.
+
+*Okresný súd Malacky, rozsudok zo dňa 1. 2. 2019, [1T/101/2018](https://obcan.justice.sk/content/public/item/7bda8fcb-416f-4d68-ab50-40f0d3f45f3e), ECLI:SK:OSMA:2019:1618010708.2.*
 
 ### Upustenie od potrestania
 
@@ -104,17 +111,6 @@ Fakultatívne upustenie od potrestania je najmiernejším spôsobom vybavenia ve
 **Výklad:**
 
 Dopĺňa § 98 o dva ďalšie samostatné dôvody upustenia od potrestania za prečin. Písmeno a) rieši situáciu, keď čin súvisel s duševnou poruchou mladistvého, ktorá ešte nedosahuje intenzitu nepríčetnosti (tá by viedla k vylúčeniu trestnej zodpovednosti podľa § 95 ods. 1, prípadne § 23) — namiesto trestu súd uloží ochranné liečenie, ak je spôsobilé zaistiť nápravu lepšie ako trest. Písmeno b) rieši prekrytie sankcií — ak sa voči mladistvému už vykonáva ochranné alebo výchovné opatrenie, ktoré samo osebe postačuje na dosiahnutie účelu zákona, je uloženie trestu popri ňom nadbytočné.
-
-**Citácia z odôvodnenia NS SR (dolovaná, nekurátorská):**
-
-- *NS SR* ECLI ECLI:SK:NSSR:2017:6017897534.1, 2017-08-03
-  > „- Y., Slovenská republika, t.č. vo výkone trestu odňatia slobody v Rakúsku, uznaný vinným zo zločinu lúpeže podľa § 142 ods. 1/ rakúskeho Trestného zákona, prečinu pozbavenia osobnej slobody podľa § 99 ods. 1/ rakúskeho Trestného zákona a prečinu utajenia dokladov podľa § 229 ods. 1/ rakúskeho Trestného zákona, ktorých sa dopustil na tom skutkovom základe, že J."
-- *NS SR* sp. zn. 6 Urto 6/2017, 2017-08-03
-  > „v D., trvale bytom D.Š., Slovenská republika, t.č. vo výkone trestu odňatia slobody v Rakúsku, uznaný vinným zo zločinu lúpeže podľa § 142 ods. 1/ rakúskeho Trestného zákona, prečinu pozbavenia osobnej slobody podľa § 99 ods. 1/ rakúskeho Trestného zákona a prečinu utajenia dokladov podľa § 229 ods. 1/ rakúskeho Trestného zákona, ktorých sa dopustil na tom skutkovom základe, že M."
-- *NS SR* sp. zn. 6Urto/6/2017, 2017-08-03
-  > „- Y., Slovenská republika, t.č. vo výkone trestu odňatia slobody v Rakúsku, uznaný vinným zo zločinu lúpeže podľa § 142 ods. 1/ rakúskeho Trestného zákona, prečinu pozbavenia osobnej slobody podľa § 99 ods. 1/ rakúskeho Trestného zákona a prečinu utajenia dokladov podľa § 229 ods. 1/ rakúskeho Trestného zákona, ktorých sa dopustil na tom skutkovom základe, že J."
-- *NS SR* sp. zn. 6 Tost 32/2016, 2016-08-31
-  > „v konaní o európskom zatýkacom rozkaze pre trestný čin ozbrojenej a organizovanej lúpeţe podľa § 99, § 142, § 143, § 229 rakúskeho Trestného zákona na neverejnom zasadnutí konanom 31. augusta 2016 v Bratislave, o sťaţnosti B."
 
 ### § 100 — Účinky upustenia od potrestania
 
@@ -222,11 +218,6 @@ Rieši osobitnú situáciu osôb pod hranicou trestnej zodpovednosti (§ 22) —
 
 ## Piaty diel — Výchovné opatrenia
 
-**Citácia z odôvodnenia NS SR (dolovaná, nekurátorská):**
-
-- *NS SR* ECLI ECLI:SK:NSSR:2014:4013000045.1, 2014-01-30
-  > „B/ prečinu nátlaku podľa § 15, § 105 odsek 1 Trestného zákona na tom skutkovom základe, že: T."
-
 ### § 106 — Druhy výchovných opatrení a ich ukladanie
 
 > **§ 106**
@@ -246,11 +237,6 @@ Rieši osobitnú situáciu osôb pod hranicou trestnej zodpovednosti (§ 22) —
 **Výklad:**
 
 Odsek 2 taxatívne vymenúva dva druhy výchovných opatrení — výchovné povinnosti a obmedzenia (rozvedené v § 107) a napomenutie s výstrahou (§ 108). Podľa odseku 1 sa ukladajú buď pri podmienečnom upustení od potrestania (§ 101), alebo už v prípravnom konaní, teda ešte pred rozhodnutím súdu vo veci samej. Odsek 3 umožňuje, aby v prípravnom konaní výchovné opatrenie uložil aj prokurátor, výlučne so súhlasom mladistvého, ktorý môže byť kedykoľvek odvolaný, čím sa výkon opatrenia ukončí (procesná záruka dobrovoľnosti). Odsek 4 pamätá na situáciu, keď je plnenie opatrenia objektívne nemožné alebo mladistvý zavinene neplní — súd, respektíve prokurátor, opatrenie zruší alebo zmení.
-
-**Citácia z odôvodnenia NS SR (dolovaná, nekurátorská):**
-
-- *NS SR* ECLI ECLI:SK:NSSR:2012:5011200974.1, 2012-11-29
-  > „Keďže v danom prípade, ako vyplýva z obsahu spisu, realizáciu odkladu výkonu rozhodnutia nebolo možné v danej veci zabezpečiť orgánmi činnými v trestnom konaní (nejde o trestný čin marenia výkonu úradného rozhodnutia (§ 348 Trestného zákona) ani v stavebnom konaní (nejde o priestupok podľa § 106 stavebného zákona), postup podľa § 5 OZ by prichádzal do úvahy za splnenia zákonom stanovených podmienok, ako sú popísané vyššie."
 
 ### § 107 — Výchovné povinnosti a obmedzenia
 
@@ -318,13 +304,6 @@ Najmiernejšie z výchovných opatrení — spočíva vo formálnom, dôraznom v
 
 Taxatívny, uzavretý katalóg ôsmich trestov, ktoré možno uložiť mladistvému — je užší ako všeobecný katalóg trestov dostupných pri dospelých páchateľoch (chýba napríklad trest odňatia slobody na doživotie, ktorý je s vekovou kategóriou mladistvých nezlučiteľný) a jeho jednotlivé zložky sú v nasledujúcich ustanoveniach modifikované osobitnými, prísnejšími podmienkami a nižšími sadzbami zohľadňujúcimi vek a vývojovú fázu páchateľa.
 
-**Citácia z odôvodnenia NS SR (dolovaná, nekurátorská):**
-
-- *NS SR* sp. zn. 10Sžr/141/2011, 2012-05-23
-  > „Krajský súd v Nitre v odôvodnení svojho rozsudku konštatoval, že medzi účastníkmi konania nebolo sporné, že rozsudkom Okresného súdu v Nitre sp. zn. 5T 231/81 zo dňa 10. decembra 1981 boli navrhovatelia uznaní vinnými z trestného činu opustenia republiky podľa § 109 ods. 2 Trestného zákona."
-- *NS SR* sp. zn. 5 Cdo 222/2007, 2008-05-30
-  > „7To 58/71, zo dňa 19.3.1971 bol právny predchodca navrhovateľov uznaný vinným z trestného činu opustenia republiky podľa § 109 ods. 2 Trestného zákona a odsúdený na trest odňatia slobody a podľa § 51 ods. 2 Trestného 5 Cdo 222/2007 4 zákona bol vyslovený aj trest prepadnutia celého majetku."
-
 ### § 110 — Ukladanie trestu
 
 > **§ 110**
@@ -337,12 +316,9 @@ Taxatívny, uzavretý katalóg ôsmich trestov, ktoré možno uložiť mladistv�
 
 Odsek 1 zavádza osobitnú poľahčujúcu okolnosť špecifickú pre mladistvých — spôsob, akým splnil skôr uložené výchovné povinnosti a obmedzenia podľa § 107, sa zohľadní pri výmere trestu. Odsek 2 rieši prípad páchateľa, ktorý časť trestnej činnosti spáchal ako mladistvý a časť už ako dospelý — pri ukladaní úhrnného alebo súhrnného trestu sa postupuje podľa všeobecných pravidiel (§ 41 a § 42), avšak trestné sadzby za činy spáchané pred dovŕšením osemnásteho roku sa naďalej posudzujú podľa zníženého rámca pre mladistvých (§ 117).
 
-**Citácia z odôvodnenia NS SR (dolovaná, nekurátorská):**
+**Úhrnný trest pri dvoch skutkoch.** Pri obžalovanom, ktorý sa okrem všeobecného ohrozenia dopustil aj marenia výkonu úradného rozhodnutia, krajský súd použil odsek 2 spolu s § 117 ods. 1 a § 41 ods. 2. Po odvolaní prokurátora zvýšil úhrnný trest z troch rokov na tri a pol roka.
 
-- *NS SR* sp. zn. 3 Tost 11/2014, 2014-03-26
-  > „X., trvale bytom B., Slovenská republika, t.č. vo vydávacej väzbe v Ústave na výkon väzby v Bratislave, pre dva trestné činy, a to zločinného spolčovania podľa § 416 talianskeho Trestného zákona a pokusu krádeže s priťažením podľa § 56, § 110, § 624 ods. 1 a § 625 ods. 2 – 5 talianskeho Trestného zákona, ktorých sa mal dopustiť na tom skutkovom základe, že 1/ R. L., T."
-- *NS SR* sp. zn. 3 Tost 12/2014, 2014-03-26
-  > „GIP na účely trestného stíhania pre dva trestné činy účasti na trestom zoskupení, organizovaní ozbrojenej lúpeže podľa § 416, § 56, § 110, § 624 ods. 1 a § 625 ods. 2 – 5 a § 61 ods. 5 talianskeho Trestného zákona."
+*Krajský súd v Košiciach, rozsudok zo dňa 27. 3. 2013, [4To/20/2013](https://obcan.justice.sk/content/public/item/219d75c3-3f4a-4342-adf8-7521e328d75d), ECLI:SK:KSKE:2013:7611010972.1.*
 
 ### § 111 — Trest povinnej práce
 
@@ -389,11 +365,6 @@ Ustanovenie s písmenovým označením "a" bolo do katalógu doplnené novelizá
 **Výklad:**
 
 Trest vyhostenia možno mladistvému uložiť len v rozpätí jeden až päť rokov (užšom než pri dospelých) a súd je pritom výslovne povinný zohľadniť rodinné a osobné pomery mladistvého tak, aby ho vyhostením nevystavil nebezpečenstvu "spustnutia" — teda sociálneho a mravného úpadku v dôsledku vytrhnutia z doterajšieho prostredia bez primeraného zázemia.
-
-**Citácia z odôvodnenia NS SR (dolovaná, nekurátorská):**
-
-- *NS SR* ECLI ECLI:SK:NSSR:2017:2112010764.1, 2017-02-01
-  > „Navrhol, aby Najvyšší súd Slovenskej republiky podľa § 386 ods. 1 Trestného poriadku vyslovil rozsudkom porušenie zákona v ustanovení § 319 Trestného poriadku, v ustanovení § 172 ods. 1 písm. a/, písm. c/, písm. d/, ods. 2 písm. c/ Trestného zákona v spojení s § 138 písm. j/ Trestného zákona, v ustanovení § 38 ods. 1 Trestného zákona, v ustanovení § 113 ods. 2 Trestného poriadku, v ustanovení § 119 ods. 2 Trestného poriadku a v ustanovení § 263 ods. 4 Trestného poriadku v neprospech obvineného R. X."
 
 ### § 114 — Peňažný trest
 
@@ -467,16 +438,21 @@ Aj toto ustanovenie nesie písmenové označenie "a", čo naznačuje jeho dodato
 
 Kľúčové ustanovenie tohto dielu. Odsek 1 zavádza všeobecné **prelomenie zákonných trestných sadzieb u mladistvých na polovicu**, súčasne s absolútnymi stropmi — horná hranica akejkoľvek zníženej sadzby nesmie presiahnuť sedem rokov, dolná dva roky, bez ohľadu na to, aká vysoká by bola polovičná sadzba u konkrétneho trestného činu. Odsek 2 zakotvuje **subsidiaritu nepodmienečného trestu odňatia slobody** — možno ho uložiť len vtedy, ak by iný (miernejší) trest zjavne neviedol k dosiahnutiu účelu trestu. Odsek 3 obsahuje výnimku z absolútneho stropu siedmich rokov — pri obzvlášť závažnom zločine s mimoriadne vysokou mierou spoločenskej závažnosti (pre zavrhnutiahodný spôsob, pohnútku alebo ťažký následok) môže súd uložiť trest až do pätnásť rokov, ak zníženú sadzbu podľa odseku 1 považuje za nepostačujúcu. Odsek 4 stanovuje osobitný spôsob výkonu trestu odňatia slobody u osôb do 18 rokov — v ústavoch pre mladistvých odsúdených, oddelene od dospelej väzenskej populácie.
 
-**Citácia z odôvodnenia NS SR (dolovaná, nekurátorská):**
+**Trest mladistvého v schválenej dohode.** Pri pokračovacom zločine lúpeže okresný súd pri ukladaní trojročného trestu odňatia slobody použil aj odsek 1. Najvyšší súd tento postup uviedol v opise rozsudku o schválení dohody o vine a treste. Pre nedostatok oprávnenia obvineného podať dovolanie výmeru trestu vecne nepreskúmal.
 
-- *NS SR* ECLI ECLI:SK:NSSR:2019:6714010218.1, 2019-05-22
-  > „Horná hranica takto zvýšenej trestnej sadzby pritom nesmie prevyšovať 25 (dvadsaťpäť) rokov a u mladistvého páchateľa niektorú z trestných sadzieb určených v § 117 ods. 1 a ods. 3 Trestného zákona; pre určovanie trestnej sadzby sa uplatní rovnaký postup, ako podľa § 38 ods. 8 Trestného zákona."
-- *NS SR* ECLI ECLI:SK:NSSR:2020:7918010262.1, 2020-04-14
-  > „za to podľa § 188 ods. 1 Trestného zákona s použitím § 117 ods. 1 Trestného zákona, § 36 písm. j), písm. l) Trestného zákona uložil okresný súd trest odňatia slobody vo výmere 30 (tridsať) mesiacov."
-- *NS SR* ECLI ECLI:SK:NSSR:2016:7112011585.1, 2016-08-22
-  > „Za to obvinenému súd uložil podľa § 20, § 188 ods. 2, § 38 ods. 3, § 36 písm. j/, písm. l/ Trestného zákona, § 117 ods. 1 Trestného zákona trest odňatia slobody v trvaní 3 (troch) rokov."
-- *NS SR* sp. zn. 6 Tdo 6/2016, 2016-08-22
-  > „Za to obvinenému súd uloţil podľa § 20, § 188 ods. 2, § 38 ods. 3, § 36 písm. j/, písm. l/ Trestného zákona, § 117 ods. 1 Trestného zákona trest odňatia slobody v trvaní 3 (troch) rokov."
+*NS SR, uznesenie zo dňa 22. 8. 2016, [6Tdo/6/2016](https://www.nsud.sk/ws/opendata.php?getDecision&id=155496), ECLI:SK:NSSR:2016:7112011585.1.*
+
+**Zníženie sadzby a posúdenie krajnej možnosti väzenia.** Pri krádeži z augusta 2018 súd mladistvému znížil sadzbu na polovicu a uložil trest na jej dolnej hranici vo výmere osemnásť mesiacov. Osobitne skúmal, či je potrebný nepodmienečný výkon. Napriek skorším priestupkom videl v postoji mladistvého ku skutku známky nápravy a výkon trestu odložil.
+
+*Okresný súd Malacky, rozsudok zo dňa 1. 2. 2019, [1T/101/2018](https://obcan.justice.sk/content/public/item/7bda8fcb-416f-4d68-ab50-40f0d3f45f3e), ECLI:SK:OSMA:2019:1618010708.2.*
+
+**Význam predchádzajúceho podmienečného odsúdenia.** Pri námietke proti nepodmienečnému trestu Najvyšší súd poukázal na to, že skoršie podmienečné odsúdenie neviedlo k náprave a obvinený sa opätovne dopustil trestnej činnosti. V týchto okolnostiach považoval iný druh trestu za nedostatočný na dosiahnutie jeho účelu.
+
+*NS SR, uznesenie zo dňa 31. 3. 2015, [2Tdo/18/2015](https://www.nsud.sk/ws/opendata.php?getDecision&id=166944), ECLI:SK:NSSR:2015:7611010972.1.*
+
+**Úprava sadzby a následné zníženie trestu.** Okresný súd pri mladistvom vychádzal zo sadzby sedem až pätnásť rokov. Pri prevahe poľahčujúcich okolností zohľadnil zníženie hornej hranice a následne pravidlá pre mladistvých. Uloženie jedného roka odôvodnil osobitne aj podľa § 118 a § 39 ods. 1.
+
+*Okresný súd Nové Mesto nad Váhom, rozsudok zo dňa 29. 3. 2018, [2T/92/2017](https://obcan.justice.sk/content/public/item/8591b9b9-493c-4f82-9936-37d7f2263032), ECLI:SK:OSNM:2018:3517010541.12.*
 
 ### § 118 — Mimoriadne zníženie trestu odňatia slobody
 
@@ -490,12 +466,13 @@ Kľúčové ustanovenie tohto dielu. Odsek 1 zavádza všeobecné **prelomenie z
 
 Odsek 1 zmierňuje u mladistvých všeobecnú úpravu mimoriadneho zníženia trestu (§ 39 ods. 1 alebo 2) tak, že súd nie je viazaný obmedzeniami, ktoré inak (podľa § 39 ods. 3) limitujú mieru možného zníženia trestu pod dolnú hranicu sadzby — u mladistvých je teda priestor na zníženie trestu širší. Odsek 2 túto výhodu vylučuje pri trestných činoch, za ktoré zákon dovoľuje uložiť trest odňatia slobody na doživotie, kde sa uplatní osobitný, prísnejší režim § 117 ods. 3.
 
-**Citácia z odôvodnenia NS SR (dolovaná, nekurátorská):**
+**Mimoriadne zníženie trestu mladistvému.** Okresný súd pri uložení súhrnného trestu odňatia slobody na šesť mesiacov uviedol popri § 117 ods. 1 aj § 39 ods. 1 a § 118 ods. 1. Kým § 117 ods. 1 upravuje zníženie sadzieb pre mladistvých, § 118 ods. 1 pri splnení podmienok mimoriadneho zníženia umožňuje súdu postupovať bez obmedzení podľa § 39 ods. 3. Najvyšší súd výrok o treste iba reprodukoval. Z uznesenia nemožno vyčítať, ktoré konkrétne okolnosti viedli okresný súd k mimoriadnemu zníženiu.
 
-- *NS SR* ECLI ECLI:SK:NSSR:2020:3517010541.1, 2020-03-31
-  > „podľa § 208 ods. 3 Trestného zákona, § 117 ods. 1 Trestného zákona s poukazom § 36 písm. j) Trestného zákona, § 38 ods. 2, ods. 3, ods. 8 Trestného zákona, s použitím § 39 ods. 1, § 118 Trestného zákona uložil trest odňatia slobody vo výmere jeden rok, výkon ktorého mu podľa § 119 ods. 1, § 49 ods. 1 písm. a) a § 51 ods. 1, ods. 2 Trestného zákona podmienečne odložil na skúšobnú dobu troch rokov a zároveň uložil probačný dohľad nad jeho správaním v skúšobnej dobe."
-- *NS SR* ECLI ECLI:SK:NSSR:2020:7215011427.1, 2020-07-15
-  > „uložený podľa § 188 ods. 1, § 38 ods. 2, § 36 písm. j), § 37 písm. m), § 42 ods. 1, § 41 ods. 2, § 117 ods. 1, § 39 ods. 1, § 118 ods. 1 Trestného zákona súhrnný trest odňatia slobody vo výmere 6 (šesť) mesiacov, výkon ktorého bol obvinenému podľa § 49 ods. 1 písm. a) Trestného zákona podmienečne odložený a podľa § 119 ods. 1 Trestného zákona určená skúšobná doba 18 (osemnásť) mesiacov."
+*NS SR, uznesenie zo dňa 15. 7. 2020, [3Tdo/46/2020](https://www.nsud.sk/ws/opendata.php?getDecision&id=124162), ECLI:SK:NSSR:2020:7215011427.1.*
+
+**Podstatne oslabené ovládacie schopnosti mladistvého.** Okresný súd zohľadnil bezúhonnosť, nezrelosť a ovplyvniteľnosť mladistvého. Podľa znaleckých záverov boli jeho ovládacie schopnosti podstatne znížené, ale nezanikli. Súd preto zachoval trestnú zodpovednosť a pri mimoriadnom znížení trestu uložil jeden rok odňatia slobody s podmienečným odkladom.
+
+*Okresný súd Nové Mesto nad Váhom, rozsudok zo dňa 29. 3. 2018, [2T/92/2017](https://obcan.justice.sk/content/public/item/8591b9b9-493c-4f82-9936-37d7f2263032), ECLI:SK:OSNM:2018:3517010541.12.*
 
 ### § 119 — Podmienečný odklad výkonu trestu a podmienečný odklad výkonu trestu s probačným dohľadom
 
@@ -517,16 +494,17 @@ Odsek 1 zmierňuje u mladistvých všeobecnú úpravu mimoriadneho zníženia tr
 
 Odsek 1 určuje skúšobnú dobu pri podmienečnom odklade výkonu trestu odňatia slobody (bez alebo s probačným dohľadom) na rozpätie jeden až tri roky, s možnosťou kontroly technickými prostriedkami. Odsek 2 dáva súdu, obdobne ako pri § 101 ods. 3, priestor ponechať podmienečný odklad v platnosti aj napriek tomu, že mladistvý zavdal príčinu na nariadenie výkonu trestu — namiesto toho môže zaviesť či sprísniť probačný dohľad, predĺžiť skúšobnú dobu (najviac o dva roky, celkovo však nie nad päť rokov), uložiť ďalšie výchovné opatrenie podľa § 106 ods. 2 alebo nariadiť technickú kontrolu doteraz uložených obmedzení.
 
-**Citácia z odôvodnenia NS SR (dolovaná, nekurátorská):**
+**Skúšobná doba s probačným dohľadom.** V rozsudku o schválení dohody okresný súd mladistvému podmienečne odložil výkon trojročného trestu odňatia slobody. Skúšobnú dobu s probačným dohľadom určil na tri roky. Najvyšší súd zaznamenal tento výrok pri opise veci a dovolanie odmietol z procesného dôvodu.
 
-- *NS SR* ECLI ECLI:SK:NSSR:2020:7918010262.1, 2020-04-14
-  > „Podľa § 49 ods. 1 písm. a), § 119 ods. 1 Trestného zákona mu bol výkon uloženého trestu odňatia slobody podmienečne odložený na skúšobnú dobu 4 (štyri) roky."
-- *NS SR* ECLI ECLI:SK:NSSR:2016:7112011585.1, 2016-08-22
-  > „Podľa § 49 ods. 1 písm. a/, § 119 ods. 1 Trestného zákona súd podmienečne odložil výkon trestu na skúšobnú dobu s probačným dohľadom v trvaní 3 (troch) rokov."
-- *NS SR* sp. zn. 6 Tdo 6/2016, 2016-08-22
-  > „Podľa § 49 ods. 1 písm. a/, § 119 ods. 1 Trestného zákona súd podmienečne odloţil výkon trestu na skúšobnú dobu s probačným dohľadom v trvaní 3 (troch) rokov."
-- *NS SR* ECLI ECLI:SK:NSSR:2020:2218011793.1, 2020-10-27
-  > „Z týchto dôvodov obvinená navrhla, aby Najvyšší súd Slovenskej republiky rozhodol, že napadnutým uznesením krajského súdu a v konaní, ktoré mu predchádzalo, bol porušený zákon v ust. § 2 ods. 9, ods. 10, § 119 ods. 1 Trestného poriadku, § 34 Trestného zákona a čl. 6 a 7 Dohovoru o ochrane ľudských práv a základných slobôd v jej neprospech."
+*NS SR, uznesenie zo dňa 22. 8. 2016, [6Tdo/6/2016](https://www.nsud.sk/ws/opendata.php?getDecision&id=155496), ECLI:SK:NSSR:2016:7112011585.1.*
+
+**Skúšobná doba ako príležitosť preukázať nápravu.** Krajský súd pri zamietnutí odvolania mladistvého akceptoval dvojročnú skúšobnú dobu s povinnosťou nahradiť škodu. Zvážil predchádzajúce priestupky aj priznanie, ľútosť a vyhlásenie o vine. Podľa súdu mohol mladistvý počas tejto doby preukázať, že dokáže viesť riadny život bez potreby nariadiť výkon trestu.
+
+*Krajský súd v Bratislave, rozsudok zo dňa 2. 5. 2019, [4To/40/2019](https://obcan.justice.sk/content/public/item/e889ec2e-3e54-4c3a-95e9-29ee604d5c07), ECLI:SK:KSBA:2019:1618010708.1.*
+
+**Skúšobná doba mladistvého.** Okresný súd pri podmienečnom odklade výkonu ročného trestu určil trojročnú skúšobnú dobu. Probačný dohľad spojil s povinnosťami zameranými na ochranu poškodených aj na ďalšiu prácu s mladistvým.
+
+*Okresný súd Nové Mesto nad Váhom, rozsudok zo dňa 29. 3. 2018, [2T/92/2017](https://obcan.justice.sk/content/public/item/8591b9b9-493c-4f82-9936-37d7f2263032), ECLI:SK:OSNM:2018:3517010541.12.*
 
 ### § 120 — Premlčanie výkonu trestu
 
@@ -543,6 +521,10 @@ Odsek 1 určuje skúšobnú dobu pri podmienečnom odklade výkonu trestu odňat
 **Výklad:**
 
 Odsek 1 stanovuje pre mladistvých kratšie premlčacie doby výkonu trestu ako u dospelých — desať rokov pri najprísnejšom treste podľa § 117 ods. 3 (mimoriadne vysoká závažnosť obzvlášť závažného zločinu), inak tri roky. Odsek 2 vylučuje premlčanie výkonu trestu za trestné činy dvanástej hlavy osobitnej časti (trestné činy proti mieru, ľudskosti a s tým súvisiace zločiny), s výslovnou dielčou výnimkou pre skupinu extremistických trestných činov (§ 421 – § 424) — tie sa naopak, aj keď spadajú do rovnakej hlavy, u mladistvého premlčujú podľa všeobecného pravidla odseku 1.
+
+**Premlčanie výkonu trestu mladistvého.** Pri porovnávaní časových účinkov dvoch úprav plénum v časti III.C nálezu upozornilo na osobitné lehoty pre mladistvých. Podľa vtedajšieho § 120 ods. 1 rozlišovalo desať rokov pri treste uloženom podľa § 117 ods. 3 a tri roky v ostatných prípadoch. Samotné predĺženie všeobecnej lehoty pre dospelých preto nevystihovalo dopad zmeny na mladistvého.
+
+*Ústavný súd SR, nález zo dňa 10. 9. 2014, [PL. ÚS 9/2013](https://www.ustavnysud.sk/docDownload/5d61667e-1700-40e6-a146-3515c41c322c).*
 
 ### § 121 — Zahladenie odsúdenia
 
@@ -568,14 +550,18 @@ Odsek 1 stanovuje pre mladistvých kratšie premlčacie doby výkonu trestu ako 
 
 Uzatvárajúce ustanovenie komplexne upravuje fikciu neodsúdenia (zahladenie odsúdenia) pre mladistvých podľa druhu uloženého trestu, pričom u kratších alebo miernejších trestov nastupuje priamo zo zákona, kým pri závažnejších je potrebné rozhodnutie súdu. Odsek 1 zavádza automatické zahladenie pri treste odňatia slobody nepresahujúcom jeden rok (vrátane prípadov milosti prezidenta), a to dňom výkonu alebo právoplatného upustenia od výkonu. Odsek 2 vyžaduje pri dlhších trestoch odňatia slobody osobitné rozhodnutie súdu po výkone trestu, s prihliadnutím na správanie mladistvého počas výkonu. Odsek 3 preberá pre podmienečne odsúdených a podmienečne prepustených mladistvých fikciu neodsúdenia naviazanú na vyslovenie osvedčenia (rovnako ako § 100 a § 101 ods. 6). Odseky 4 až 8 postupne stanovujú okamih nástupu fikcie neodsúdenia pre zvyšné druhy trestov z katalógu § 109 — peňažný trest, prepadnutie veci, povinnú prácu a zákaz činnosti, vyhostenie a zákaz účasti na verejných podujatiach — vždy naviazaný na riadny výkon alebo právoplatné upustenie od výkonu (prípadne jeho zvyšku).
 
-**Citácia z odôvodnenia NS SR (dolovaná, nekurátorská):**
+**Kedy nastal účinok zahladenia (§ 121 ods. 1).** Páchateľovi bol ako mladistvému uložený trest odňatia slobody presne na jeden rok. Najvyšší súd ho zahrnul do zákonnej hranice jedného roka. Za rozhodujúci považoval deň vykonania trestu, 26. september 2012. Od tohto dňa sa na páchateľa hľadelo, akoby nebol odsúdený. Preto súd pri posúdení námietky o neuložení súhrnného trestu na toto odsúdenie neprihliadal.
 
-- *NS SR* sp. zn. 3 Tost 4/2015, 2015-05-06
-  > „Najvyšší súd preto pri rozhodovaní o zahladení odsúdenia postupoval podľa Trestného zákona účinného od 1. januára 2006. Podľa § 121 ods. 2 Trestného zákona účinného od 1. januára 2006 o tom, či sa odsúdenie mladistvého na trest odňatia slobody, na ktoré sa nevzťahuje § 121 ods. 1 Trestného zákona účinného od 1. januára 2006, zahladzuje, rozhodne súd, prihliadajúc na správanie mladistvého vo výkone trestu odňatia slobody, po výkone tohto trestu."
-- *NS SR* ECLI ECLI:SK:NSSR:2021:6118010275.1, 2021-06-01
-  > „Odôvodnenie Uznesením Okresného súdu Banská Bystrica zo 6. júna 2018, sp. zn. 1Nt/26/2018, bola podľa § 121 ods. 2 Trestného zákona zamietnutá žiadosť odsúdeného Z. Z., nar."
-- *NS SR* ECLI ECLI:SK:NSSR:2016:3510010220.1, 2016-05-11
-  > „Pokiaľ dovolateľ poukázal na naplnenie dovolacieho dôvodu podľa § 371 ods. 1 písm. i/ Trestného poriadku aj pre to, že mu nebol uložený súhrnný trest, tak v tejto súvislosti je nutné upriamiť pozornosť na ustanovenie § 121 ods. 1 Trestného zákona, z ktorého vyplýva, že na mladistvého, ktorému bol uložený, alebo rozhodnutím prezidenta Slovenskej republiky zmiernený alebo odpustený trest odňatia slobody v dĺžke neprevyšujúcej jeden rok, sa hľadí, ako keby nebol odsúdený dňom výkonu tohto trestu alebo dňom, keď bolo právoplatne od takého trestu alebo jeho zvyšku upustené."
-- *NS SR* sp. zn. 6Tdo/11/2016, 2016-05-11
-  > „Pokiaľ dovolateľ poukázal na naplnenie dovolacieho dôvodu podľa § 371 ods. 1 písm. i/ Trestného poriadku aj pre to, že mu nebol uložený súhrnný trest, tak v tejto súvislosti je nutné upriamiť pozornosť na ustanovenie § 121 ods. 1 Trestného zákona, z ktorého vyplýva, že na mladistvého, ktorému bol uložený, alebo rozhodnutím prezidenta Slovenskej republiky zmiernený alebo odpustený trest odňatia slobody v dĺžke neprevyšujúcej jeden rok, sa hľadí, ako keby nebol odsúdený dňom výkonu tohto trestu alebo dňom, keď bolo právoplatne od takého trestu alebo jeho zvyšku upustené."
+*NS SR, uznesenie zo dňa 11. 5. 2016, [6Tdo/11/2016](https://www.nsud.sk/ws/opendata.php?getDecision&id=156767), ECLI:SK:NSSR:2016:3510010220.1.*
 
+**Oneskorené rozhodnutie o zahladení odsúdenia mladistvého.** Päťročný trest odsúdený vykonal v januári 2001. O zahladení mal súd rozhodnúť z úradnej povinnosti už pri prepustení. Najvyšší súd v roku 2015 použil zákon účinný v čase rozhodovania, ale správanie odsúdeného posudzoval podľa okolností, ktoré tu boli pri skončení výkonu trestu. Neskoršiu trestnú činnosť mu preto nepričítal na ujmu. Ústav už nemohol vypracovať hodnotenie pre skartáciu dokladov. V spise však zostalo rozhodnutie o udelení voľna za vzorné správanie a plnenie pracovných úloh. Najvyšší súd odsúdenie zahladil.
+
+*NS SR, uznesenie zo dňa 6. 5. 2015, [3 Tost 4/2015](https://www.nsud.sk/ws/opendata.php?getDecision&id=42650).*
+
+**Predbežné posúdenie a rozhodnutie o zahladení.** Obvinený namietal, že o zahladení jeho odsúdenia z mladistvého veku sa rozhodovalo dvakrát. Najvyšší súd rozlíšil predbežný záver v rozsudku z 20. apríla 2018, že na odsúdenie nemožno prihliadať, a samostatné rozhodnutie o žiadosti o zahladenie. Prvý rozsudok odvolací súd zrušil. Pri novom rozhodovaní o treste už súdy vychádzali z právoplatného zamietnutia žiadosti. Predbežný záver nemohol toto rozhodnutie nahradiť.
+
+*NS SR, uznesenie zo dňa 28. 4. 2020, [4Tdo/33/2019](https://www.nsud.sk/ws/opendata.php?getDecision&id=126903), ECLI:SK:NSSR:2020:6117010728.1.*
+
+**Hranice prieskumu zamietnutej žiadosti.** Okresný súd zamietol žiadosť o zahladenie podľa § 121 ods. 2 a krajský súd zamietol sťažnosť. V dovolaní odsúdený namietal, že obhajca nemal oprávnenie žiadosť podať. Najvyšší súd dovolanie odmietol pre neprípustnosť. Neposudzoval oprávnenie obhajcu ani to, ako súd vyhodnotil správanie mladistvého vo výkone trestu.
+
+*NS SR, uznesenie zo dňa 1. 6. 2021, [2Tdo/38/2021](https://www.nsud.sk/ws/opendata.php?getDecision&id=172224), ECLI:SK:NSSR:2021:6118010275.1.*
