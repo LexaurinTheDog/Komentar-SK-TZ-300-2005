@@ -47,6 +47,8 @@
 - <a name="jud-sk-136435"></a>*NS SR* [7Sžo/77/2016](https://www.nsud.sk/data/att/95b/644496.e4fbd4.pdf#page=10) — 2018-06-28, PDF, s. 10 · [karta rozhodnutia](judikatura/NS-SR-7Sžo-77-2016.md) · Historická citácia, [znenie ku dňu rozhodnutia](https://static.slov-lex.sk/static/SK/ZZ/2005/300/20180101.html#paragraf-122) sa líši od znenia v komentári.
   > „Pri pokračovacom správnom delikte pri nedostatku špeciálnej úpravy je potrebné použiť „analogiae legis“ § 122 ods. 10 Trestného zákona.“
 
+  **Analogické použitie v správnom trestaní.** Pri absencii osobitnej úpravy pokračovacieho správneho deliktu použil súd § 122 ods. 10 analogicky. Pri nečinnosti právnickej osoby v oblasti ochrany lesa skúmal časovú súvislosť, spôsob porušovania povinností a predmet útoku. Pre takto spojené čiastkové útoky vychádzal z uloženia jednej sankcie podľa predpisov o správnom delikte. Tieto úvahy sú viazané na posúdenie správneho deliktu právnickej osoby. [S. 10–11](https://www.nsud.sk/data/att/95b/644496.e4fbd4.pdf#page=10)
+
 **Výklad:**
 
 Toto najobsiahlejšie ustanovenie hlavy definuje kvalifikačné okolnosti spôsobu spáchania, ktoré sa ako znaky opakovane vracajú v desiatkach skutkových podstát osobitnej časti. Odsek 1 rozširuje pojem konania aj na opomenutie, ak mal páchateľ povinnosť konať (nepravé omisívne delikty). Odsek 2 definuje verejné spáchanie (médiá, počítačová sieť alebo prítomnosť viac ako dvoch osôb súčasne) — táto okolnosť je typickým znakom trestných činov proti cti, extrémizmu a šírenia poplašnej správy. Odsek 3 definuje spáchanie so zbraňou vrátane širokého pojmu zbrane („každá vec, ktorou možno urobiť útok proti telu dôraznejším") a dôležitého rozšírenia na napodobeninu zbrane používanú s úmyslom vydávať ju za pravú — postačuje teda aj hrozba atrapou.
@@ -62,18 +64,156 @@ Odsek 13 rieši procesnoprávne dôležitú otázku pokračovania v páchaní tr
 - *NSSSR* 31D/18/2023 — Rozhodnutie, 2024-09-24, ECLI ECLI:SK:NSSSR:2024:9623200496.1
   > „Porušená povinnosť v predchádzajúcom odsudzujúcom rozhodnutí bola iná ako povinnosť vytýkaná disciplinárne obvinenému v tomto konaní. Z tohto dôvodu nešlo o okolnosť, ktorá by škodlivosť konania zvyšovala natoľko, aby konanie disciplinárne obvineného napĺňalo znaky závažného disciplinárneho previnenia."
 - *NSSSR* 31D/24/2021 — Rozhodnutie, 2022-09-07, ECLI ECLI:SK:NSSSR:2022:9621200129.2 (Zbierka rozhodnutí)
+  **Zrušené rozhodnutie. Po vrátení veci bola sudkyňa oslobodená spod disciplinárneho návrhu.** Nález Ústavného súdu SR IV. ÚS 212/2023 zo 7. novembra 2023 ([ECLI:SK:USSR:2023:4.US.212.2023.2](https://www.ustavnysud.sk/docDownload/436804d6-5554-46c9-9441-607248c315a1), výrok 2, body 33 až 35 a 45) rozlišuje trvanie nečinnosti a zavinenie. Pri posúdení nečinnosti ako trváceho deliktu ústavný súd rozlíšil dokonanie vyvolaním protiprávneho stavu a dokončenie jeho ukončením. V tejto veci stav skončil nariadením pojednávania 4. októbra 2021. Na záver o zavinení však nestačilo poukázať na prednosť veci. V rozhodnutí 31D/15/2023 zo 6. februára 2024 ([ECLI:SK:NSSSR:2024:9623200478.1](https://obcan.justice.sk/content/public/item/96e8d0ee-81d2-42c5-afca-83b89f707827), body 26 až 31) Najvyšší správny súd SR zohľadnil, že aj novšie vybavené veci boli prednostné, ako aj pracovné zaťaženie sudkyne. Zavinené porušenie povinnosti nebolo preukázané. Súvis s § 122 ods. 1 a 12 spočíva v posudzovaní opomenutia a trvania protiprávneho stavu v disciplinárnej veci. Nasledujúca právna veta pochádza zo zbierkového spracovania pôvodného rozhodnutia (51/2023).
   > „Okamihom, kedy Ústavný súd Slovenskej republiky vyslovil, že v určitej veci dochádza k porušovaniu práva na prerokovanie veci bez zbytočných prieťahov a prikázal vo veci ďalej konať, je súd ako orgán verejnej moci povinný všetkými dostupnými prostriedkami vykonať tento príkaz Ústavného súdu Slovenskej republiky. Pre konkrétneho sudcu to znamená, že od tohto okamihu musí takúto vec považovať za prednostnú, rovnako ako iné prednostné veci uvedené v rozvrhu práce."
 
-**Citácia z odôvodnenia NS SR (dolovaná, nekurátorská):**
+**Pochybnosti o jednote skutku pri rozhodovaní o väzbe.** ÚS SR, nález II. ÚS 276/2015 z 12. augusta 2015, s. 12 až 14 ([ECLI:SK:USSR:2015:2.US.276.2015.2](https://www.ustavnysud.sk/docDownload/2fe73915-4724-4ba4-b71c-59b040a25e89)). Krajský súd vychádzal zo samostatnosti skutkov, kým sa nepreukážu všetky podmienky pokračovania podľa odseku 10. Ústavný súd tento postup odmietol. „Naznačenú prezumpciu nie je možné z ústavnoprávneho hľadiska pripustiť.“ Pri pretrvávajúcich pochybnostiach bol v tejto veci pre obvineného priaznivejší záver o jednom skutku. Po skoršom prepustení by sa totiž ďalšie vzatie do väzby muselo posúdiť podľa § 71 ods. 2 Trestného poriadku. Ústavný súd uznesenie krajského súdu zrušil. Vec mu nevrátil, keďže sťažovateľ už nebol vo väzbe.
 
-- *NS SR* ECLI ECLI:SK:NSSR:2020:2114012497.1, 2020-04-22
-  > „Podľa ustálenej súdnej praxe trestný čin porušovania domovej slobody v ustanovení § 194 ods. 1, ods. 2 písm. b) Trestného zákona predpokladá taký spôsob prekonania prekážky, ktorej účelom je zabránenie vniknutiu do obydlia, ktorý nenapĺňa znaky vlámania podľa § 122 ods. 4 Trestného zákona."
-- *NS SR* ECLI ECLI:SK:NSSR:2021:6116010595.1, 2021-06-08
-  > „Minister navrhol, aby Najvyšší súd Slovenskej republiky: 1/ podľa § 386 ods. 1 Trestného poriadku vyslovil, že rozsudkom Okresného súdu Banská Bystrica, sp. zn. 2T/51/2016 zo dňa 23. augusta 2016, bol porušený zákon v ustanovení § 41 ods. 3 a § 122 ods. 10 Trestného zákona, v neprospech obvineného Q."
-- *NS SR* ECLI ECLI:SK:NSSR:2020:1418010393.1, 2020-05-27
-  > „Podľa § 122 ods. 3 Trestného zákona trestný čin je spáchaný so zbraňou, ak páchateľ alebo s jeho vedomím niektorý zo spolupáchateľov použije zbraň na útok, na prekonanie alebo zamedzenie odporu alebo ju má na taký účel pri sebe, zbraňou sa rozumie, ak z jednotlivého ustanovenia nevyplýva niečo iné, každá vec, ktorou možno urobiť útok proti telu dôraznejším."
-- *NS SR* ECLI ECLI:SK:NSSR:2020:7612010532.1, 2020-05-13
-  > „Obaja obvinení konali v priamom úmysle, motorové vozidlo i strelná zbraň sú jednoznačne spôsobilé urobiť útok proti telu dôraznejším podľa § 122 ods. 3 Trestného zákona."
+**Čiastkové útoky v cudzine a väzba podľa skoršieho znenia.** ÚS SR, uznesenie I. ÚS 259/2019 z 11. júna 2019, body 42 až 47 ([ECLI:SK:USSR:2019:1.US.259.2019.1](https://www.ustavnysud.sk/docDownload/3a3867ec-2304-48b0-8b1d-b22b6c0e9b44)). Sťažovateľ namietal, že pre čiastkové útoky toho istého skutku mu plynú samostatné lehoty väzby. Pri posúdení útokov v Českej republike vychádzal ústavný súd z vtedajšej výnimky v odseku 10 pre útoky spáchané mimo územia Slovenskej republiky. Podľa súdu názor o samostatnom skutku „nie je bez ďalšieho ani arbitrárny, ani zjavne neodôvodnený“. V tejto veci nezistil účelové rozdelenie stíhania na predĺženie väzby a námietku odmietol ako zjavne neopodstatnenú.
+
+Výnimka bola ešte v [znení z 1. júla 2019](https://www.slov-lex.sk/static/SK/ZZ/2005/300/20190701.html#paragraf-122). V [znení od 1. augusta 2019](https://www.slov-lex.sk/static/SK/ZZ/2005/300/20190801.html#paragraf-122) už chýba. Samotné miesto útoku v zahraničí preto nemožno podľa tohto uznesenia považovať za dôvod na oddelené posúdenie útokov podľa novšieho znenia. Treba skúmať aj časovú súvislosť, spôsob páchania, predmet útoku a jednotiaci zámer.
+
+Na skorší prípad odkazuje súd v bode 44. V uznesení I. ÚS 72/2015 z 11. februára 2015, body 33 až 35 ([ECLI:SK:USSR:2015:1.US.72.2015.1](https://www.ustavnysud.sk/docDownload/d0f0e045-d574-4f9e-bad6-7b15fec07ee7)), prihliadol aj na rozdielne štádiá konaní. Kým o domácej činnosti už konal súd, útoky v Rakúsku a Českej republike boli v prípravnom konaní. Ani tam nezistil, že by sa konania viedli oddelene „s cieľom úmyselného predlžovania ich obmedzenia na osobnej slobode“. Tento záver sa viaže na konkrétne okolnosti oboch konaní a vtedajšie znenie odseku 10.
+
+**Vozidlo použité na útok (§ 122 ods. 3).** Vodič sa pohol dopredu, narazil do človeka stojaceho pred vozidlom a tlačil ho približne osem metrov. Najvyšší súd považoval vozidlo za zbraň vzhľadom na spôsob, akým ho vodič použil. Vozidlo zvýšilo nebezpečenstvo pre telesnú integritu napadnutého a urobilo útok dôraznejším.
+
+*NS SR, rozsudok zo dňa 13. 5. 2020, [3Tdo/43/2019](https://www.nsud.sk/ws/opendata.php?getDecision&id=126451), ECLI:SK:NSSR:2020:7612010532.1.*
+
+**Jediný predaj uvedený pri dvoch veriteľoch.** Skutková veta zachytávala predaj toho istého súboru nehnuteľností z 19. februára 2008 dvakrát, zakaždým v súvislosti s inou pohľadávkou. Najvyšší súd v tom videl duplicitný opis jediného konania. Chýbala mnohosť čiastkových útokov potrebná na posúdenie činu ako pokračovacieho podľa odseku 10.
+
+*NS SR, rozsudok zo dňa 17. 7. 2019, [6Tdo/26/2019](https://www.nsud.sk/ws/opendata.php?getDecision&id=130198), ECLI:SK:NSSR:2019:4112010481.1.*
+
+**Prekonanie prekážky bez vlámania.** Najvyšší súd pri posúdení podľa § 194 ods. 2 písm. b) vychádzal z toho, že spôsob prekonania prekážky nesmie napĺňať znaky vlámania podľa § 122 ods. 4. V posudzovanej veci sa obvinený prehol cez bránu, otvoril západku z vnútornej strany a odstránil voľne visiaci zámok. Súd potvrdil posúdenie vstupu ako prekonania prekážky bez vlámania.
+
+*NS SR, uznesenie zo dňa 27. 9. 2017, [3Tdo/17/2017](https://www.nsud.sk/ws/opendata.php?getDecision&id=144151), ECLI:SK:NSSR:2017:4615010278.1.*
+
+**Prekonanie oplotenia pri vniknutí na pozemok.** Obvinený prestrihol pletivo, prešiel na susedný pozemok a zvnútra otvoril plechovú bránu vytiahnutím zarážky. Najvyšší súd pri posúdení vlámania podľa odseku 4 poukázal na prekonanie zabezpečenia uzavretého priestoru. Kľúče od odcudzeného auta pritom zostali v spínacej skrinke.
+
+*NS SR, uznesenie zo dňa 17. 9. 2019, [4Tdo/35/2019](https://www.nsud.sk/ws/opendata.php?getDecision&id=129214), ECLI:SK:NSSR:2019:2517010267.1.*
+
+**Čiastkové útoky po zmene kvalifikácie.** Odvolací súd usporiadal jedenásť čiastkových útokov pokračovacieho prijímania úplatku pod body A. aa) až ak). Dovolací súd označil prečíslovanie za úpravu štruktúry výroku. Zmena spočívala v právnej kvalifikácii konania zo § 328 na § 329 ods. 1.
+
+*NS SR, uznesenie zo dňa 14. 5. 2018, [1TdoV/6/2017](https://www.nsud.sk/ws/opendata.php?getDecision&id=137626), ECLI:SK:NSSR:2018:9513100142.1.*
+
+**Vlámanie do nákladového priestoru.** Okresný súd pri použití odseku 4 poukázal na poškodenie rámu okna a kľučky bočných dverí i rozbitie zadného okna, po ktorom obžalovaní odcudzili náradie zvnútra vozidla. Konkrétny použitý predmet sa nezistil. Strany sa sporili o právnu kvalifikáciu krádeže, samotné vlámanie bolo nesporné.
+
+*Okresný súd Malacky, rozsudok zo dňa 1. 2. 2019, [1T/101/2018](https://obcan.justice.sk/content/public/item/7bda8fcb-416f-4d68-ab50-40f0d3f45f3e), ECLI:SK:OSMA:2019:1618010708.2.*
+
+**Zbraň, vlámanie a obydlie v jednom skutku.** Pri odseku 3 najvyšší súd vysvetlil, že aj sklenená misa a poháre hodené po poškodenom mohli zosilniť útok proti telu. Pri odseku 4 poukázal na vylomenie otvoru vo dverách silou. Pri vymedzení obydlia podľa odseku 5 skúmal samostatne uzamknutú izbu s vlastným vstupom z dvora a okruh osôb oprávnených užívať práve tento priestor.
+
+*NS SR, rozsudok zo dňa 22. 4. 2020, [4Tdo/76/2019](https://www.nsud.sk/ws/opendata.php?getDecision&id=126774), ECLI:SK:NSSR:2020:2114012497.1.*
+
+**Rozdelenie pokračovania oznámením vznesenia obvinenia.** Pri opakovaných internetových podvodoch súd oddelil útoky v bodoch 1 až 5 od útokov v bodoch 6 až 9. Obžalovaný totiž v rovnakom konaní pokračoval aj po oznámení vznesenia obvinenia. Tento procesný úkon bol pre súd hranicou medzi dvoma samostatnými pokračovacími trestnými činmi.
+
+*Okresný súd Zvolen, rozsudok zo dňa 1. 3. 2019, [1T/93/2016](https://obcan.justice.sk/content/public/item/dd72a7d5-115c-48f8-ae77-11e28e8e215c), ECLI:SK:OSZV:2019:6716010381.20.*
+
+**Viac úkonov s jednou zmenkou.** Pri úvahe o pokračovaní súd odlíšil čiastkové útoky spojené objektívnou a subjektívnou súvislosťou od viacerých úkonov týkajúcich sa tej istej zmenky. V posudzovanej veci pokračovací trestný čin nezistil. Prevodom listiny bol čin dokonaný.
+
+*NS SR, rozsudok zo dňa 18. 4. 2018, [3To/5/2017](https://www.nsud.sk/ws/opendata.php?getDecision&id=138053), ECLI:SK:NSSR:2018:9017200124.1.*
+
+**Jednota opakovaného prijímania úplatkov.** Pri útokoch od 30. januára 2003 do 6. novembra 2007 súd skúmal časovú súvislosť, spôsob spáchania a predmet útokov spolu s jednotiacim zámerom. Preto ich posúdil ako jeden pokračovací čin. Po zrušení rozsudku voči príjemcovi odvolací súd v konaní 2To/13/2014 zachoval pokračovanie aj pri novej kvalifikácii.
+
+*Špecializovaný trestný súd, rozsudok zo dňa 31. 7. 2014, [1T/23/2013](https://obcan.justice.sk/content/public/item/4ed55d9b-5bf2-4baa-b97e-f9dfe60f4040), ECLI:SK:SSPK:2014:9513100142.3.*
+
+**Verejná dostupnosť príspevkov.** Pri bode 1 výroku súd zachytil sprístupnenie obrazových materiálov prostredníctvom internetu na verejne prístupnom profile sociálnej siete. Osobitne uviedol čas zverejnenia aj trvanie dostupnosti materiálov. Po prijatí vyhlásenia o vine vykonal dokazovanie len o treste. Iba výrok o treste bol v konaní 2To/10/2020 zrušený.
+
+*Špecializovaný trestný súd, rozsudok zo dňa 20. 8. 2020, [4T/17/2020](https://obcan.justice.sk/content/public/item/5e7bc2b5-bf52-4089-b1ed-ecf2994a4eeb), ECLI:SK:SSPK:2020:9520100123.3.*
+
+**Pôvodné posúdenie rozjazdu vozidla.** Krajský súd pri prvom rozhodovaní prihliadol na očakávaný pohyb vozidla a postavenie policajta pred vozidlom. Nepovažoval spôsob použitia auta za zosilnenie útoku podľa odseku 3. Najvyšší súd tento záver odmietol a rozsudok v konaní 3Tdo/46/2017 zrušil.
+
+*Krajský súd v Nitre, rozsudok zo dňa 8. 12. 2016, [4To/82/2016](https://obcan.justice.sk/content/public/item/141536f0-c094-4b15-a4cd-2859593403d1), ECLI:SK:KSNR:2016:4316010004.3.*
+
+**Spôsobilosť vozidla zosilniť útok.** Najvyšší súd pri výklade odseku 3 vychádzal zo spôsobu použitia vozidla proti policajtovi. Už rozjazdom z pokoja sa rýchlosť zvyšovala. Nasmerovanie vozidla proti policajtovi s cieľom zabrániť kontrole zvýšilo nebezpečenstvo pre jeho telesnú integritu a urobilo útok dôraznejším.
+
+*NS SR, rozsudok zo dňa 20. 2. 2019, [3Tdo/46/2017](https://www.nsud.sk/ws/opendata.php?getDecision&id=132127), ECLI:SK:NSSR:2019:4316010004.1.*
+
+**Spojenie útokov z viacerých konaní.** Po oboznámení sa so skoršími spismi súd pri úverovom podvode porovnal spôsob, čas a predmet útokov. Popri týchto objektívnych väzbách zistil aj jednotiaci zámer obžalovanej. Preto posúdil skutky z obžaloby a dvoch skorších rozhodnutí ako jeden pokračovací zločin.
+
+*Okresný súd Trnava, rozsudok zo dňa 27. 9. 2018, [5T/58/2014](https://obcan.justice.sk/content/public/item/810d7d7d-8505-4e40-9d56-d94e3eddb920), ECLI:SK:OSTT:2018:2114010845.13.*
+
+**Pokračovanie vyvodené z výroku o treste.** Pri jednom obžalovanom chýbalo výslovné označenie dvoch pokračovacích trestných činov. Najvyšší súd z absencie zvýšenia hornej hranice sadzby vyvodil, ako okresný súd oba útoky posúdil. Pri samostatných skutkoch by síce odpadlo sčítanie škôd, ale pribudol by viacčinný súbeh.
+
+*NS SR, uznesenie zo dňa 18. 8. 2020, [2Tdo/33/2020](https://www.nsud.sk/ws/opendata.php?getDecision&id=123826), ECLI:SK:NSSR:2020:6112010674.1.*
+
+**Súvislosť útokov prejednaných štyrmi súdmi.** Najvyšší súd pri skúmaní pokračovania vychádzal z časovej súvislosti, spôsobu páchania, predmetu útokov a jednotiaceho zámeru. Útoky prejednané v štyroch rozhodnutiach posúdil ako jeden podvod. Procesná samostatnosť jednotlivých útokov nebránila uloženiu jediného spoločného trestu.
+
+*NS SR, rozsudok zo dňa 8. 6. 2021, [4Tdo/8/2020](https://www.nsud.sk/ws/opendata.php?getDecision&id=172472), ECLI:SK:NSSR:2021:6116010595.1.*
+
+**Oplotenie v dvoch súvislostiach.** Pri určení rozsahu obydlia podľa odseku 5 súd zahrnul do ochrany aj uzavretý pozemok patriaci k domu. Pri vlámaní podľa odseku 4 skúmal spôsob vstupu. Preskočenie plota vysokého 1,8 metra posúdil ako prekonanie zabezpečovacej prekážky silou.
+
+*Okresný súd Trnava, rozsudok zo dňa 13. 3. 2018, [0T/244/2017](https://obcan.justice.sk/content/public/item/e379668d-3011-4d49-b0a1-5df17c6eff7e), ECLI:SK:OSTT:2018:2117000424.2.*
+
+**Prečo všetky štyri útoky netvorili jeden pokračovací trestný čin.** Najvyšší súd vyzdvihol požiadavku podradenia útokov pod tú istú skutkovú podstatu. Posledný útok bol samostatnou lúpežou, kým skoršie skutky súdy posúdili ako vydieranie. Preto odmietol návrh zahrnúť všetky útoky pod jeden pokračovací trestný čin.
+
+*NS SR, uznesenie zo dňa 22. 5. 2019, [3Tdo/4/2019](https://www.nsud.sk/ws/opendata.php?getDecision&id=131192), ECLI:SK:NSSR:2019:6714010218.1.*
+
+**Prekonanie uzamknutia kľúčom.** Pri posúdení vlámania súd skúmal spôsob vstupu do uzavretého bytu. Použitie kľúčov bez súhlasu vlastníčky za zistených okolností vyhodnotil ako nedovolené prekonanie uzamknutia ľsťou.
+
+*Špecializovaný trestný súd, rozsudok zo dňa 7. 9. 2020, [4T/13/2020](https://obcan.justice.sk/content/public/item/89c7ef2e-e632-427f-b0b3-de3ff353de30), ECLI:SK:SSPK:2020:9520100086.4.*
+
+**Jedno konanie a okruh osôb.** V prípade predaja viacerým osobám v určitom čase a na určitom mieste, ktorý tvoril jedno konanie, najvyšší súd nepovažoval jednotlivé predaje podľa osôb za čiastkové útoky pokračovacieho trestného činu. Tento záver sa premietol do posúdenia neskoršieho spresnenia skutku.
+
+*NS SR, uznesenie zo dňa 29. 10. 2019, [4Tdo/49/2019](https://www.nsud.sk/ws/opendata.php?getDecision&id=128847), ECLI:SK:NSSR:2019:1616010510.1.*
+
+**Násilie proti telesnej integrite.** Najvyšší súd vztiahol odsek 7 na údery a kopanie po páde poškodeného. Pre posúdenie lúpeže následne skúmal, ako tento útok obmedzil odpor poškodeného a umožnil páchateľom zmocniť sa jeho vecí.
+
+*NS SR, uznesenie zo dňa 14. 1. 2020, [4Tdo/71/2018](https://www.nsud.sk/ws/opendata.php?getDecision&id=127920), ECLI:SK:NSSR:2020:6713010092.1.*
+
+**Sledovanie v obydlí.** Pri odkaze na odsek 5 v súvislosti s § 194a Najvyšší súd vysvetlil, že sledovanie býva dlhodobejšie. Význam pripísal aj jeho intenzite a povahe použitých prostriedkov. Nevylúčil, že objektívnu stránku môže naplniť aj jednorazové sledovanie.
+
+*NS SR, uznesenie zo dňa 22. 5. 2019, [3Tdo/81/2018](https://www.nsud.sk/ws/opendata.php?getDecision&id=131178), ECLI:SK:NSSR:2019:1116010758.1.*
+
+**Hranica trváceho trestného činu.** Pri súbežnom zanedbávaní školskej dochádzky dvoch detí najvyšší súd zistil jeden následok vo vzťahu k dvom predmetom útoku. Nešlo o čiastkové útoky pokračovacieho trestného činu. Oznámenie vznesenia obvinenia 18. marca 2016 oddelilo prvý skutok od konania od nasledujúceho dňa do konca júna.
+
+*NS SR, rozsudok zo dňa 24. 7. 2019, [3Tdo/66/2018](https://www.nsud.sk/ws/opendata.php?getDecision&id=130016), ECLI:SK:NSSR:2019:8116011840.1.*
+
+**Čas ukončenia pokračovacieho prečinu.** Pri rozhodovaní o odvolaní proti trestu bol výrok o vine už právoplatný. Krajský súd vychádzal z jediného prečinu s dvoma útokmi. Pre časový vzťah k odsúdeniu v inej veci zohľadnil aj druhý útok z apríla 2016, ktorý zostal v štádiu pokusu.
+
+*Krajský súd v Trnave, uznesenie zo dňa 6. 6. 2019, [5To/25/2019](https://obcan.justice.sk/content/public/item/5efab38d-c5d0-475a-850a-748cf7461519), ECLI:SK:KSTT:2019:2217010540.2.*
+
+**Spojenie útokov pri skresľovaní údajov v registroch.** Najvyšší súd pri posúdení pokračovania zdôraznil jednotiaci úmysel, obdobný spôsob konania a miestnu i časovú súvislosť. Spoločne posúdil útoky súvisiace s podkladmi pre obchodný register aj zmluvou zaistenou pred podaním návrhu na vklad do katastra.
+
+*NS SR, uznesenie zo dňa 9. 4. 2018, [6Tdo/54/2017](https://www.nsud.sk/ws/opendata.php?getDecision&id=138304), ECLI:SK:NSSR:2018:6112010785.1.*
+
+**Prítomné osoby a prístup na miesto.** Pri výklade výtržníctva odvolací súd odlíšil konanie pred najmenej tromi súčasne prítomnými osobami od prístupnosti miesta pre širší, individuálne neurčený okruh ľudí. Prístupný verejnosti môže byť aj uzavretý priestor. Pri posudzovaní incidentu v bistre skúmal obe okolnosti.
+
+*NS SR, uznesenie zo dňa 7. 4. 2020, [4To/8/2019](https://www.nsud.sk/ws/opendata.php?getDecision&id=126909), ECLI:SK:NSSR:2020:9519100167.1.*
+
+**Čiastkové útoky pri prenasledovaní.** Krajský súd označil dve skupiny e-mailov za nepreukázané čiastkové útoky a vypustil ich. Pri posudzovaní dlhodobosti rozlíšil súhrn útokov, z ktorých každý zodpovedá niektorej z foriem podľa § 360a ods. 1, a jediný dlhodobý útok. Vo výroku zostalo sledovanie a nechcené kontaktovanie.
+
+*Krajský súd v Trnave, rozsudok zo dňa 20. 12. 2018, [5To/75/2018](https://obcan.justice.sk/content/public/item/c1e2ca46-0e4a-4ba1-94c8-9409e68e88f2), ECLI:SK:KSTT:2018:2317010125.2.*
+
+**Psychický nátlak na svedkov.** Súd pri výklade hrozby inej ťažkej ujmy v § 344 ods. 1 písm. d) poukázal aj na ods. 8. Hrozbu spájal s vážnym ohrozením významného záujmu bez použitia fyzického násilia. V posudzovanej veci išlo o spojenie výpovede s možnou stratou pobytu a možnosti doštudovať.
+
+*Okresný súd Banská Bystrica, rozsudok zo dňa 10. 9. 2015, [1T/19/2015](https://obcan.justice.sk/content/public/item/f571955d-9fce-4bbc-8166-f39acd76878f), ECLI:SK:OSBB:2015:6115010232.3.*
+
+**Miesto útokov pri pokračovaní.** Oba exekútorské zápisy podpísali obžalovaní v Prahe v ten istý deň. Pri použití odseku 10 súd výslovne riešil aj výhradu týkajúcu sa útokov spáchaných mimo Slovenska. Nadviazal na posúdenie miesta hroziaceho následku podľa § 3 ods. 2 písm. b), na základe ktorého považoval čin za spáchaný na území Slovenskej republiky. Oba útoky posúdil ako jeden pokračovací čin v štádiu pokusu.
+
+*Špecializovaný trestný súd, rozsudok zo dňa 17. 2. 2015, [2T/23/2012](https://obcan.justice.sk/content/public/item/b2bbc902-45d9-4683-9e07-3ab46d83bdda), ECLI:SK:SSPK:2015:9512100097.2.*
+
+**Použitie zbrane na zamedzenie odporu.** Obvinený vytiahol nabitú expanznú zbraň, namieril ju na poškodeného a vyzval ho, aby odišiel. Podľa Najvyššieho súdu už vytiahnutie a namierenie zbrane vyjadrovalo hrozbu útoku proti telesnej integrite poškodeného. Pre posúdenie skutku podľa § 122 ods. 3 bolo významné, že obvinený takto podporil svoju požiadavku, aby ho poškodený prestal sledovať.
+
+*NS SR, rozsudok zo dňa 27. 5. 2020, [4Tdo/58/2019](https://www.nsud.sk/ws/opendata.php?getDecision&id=126062), ECLI:SK:NSSR:2020:1418010393.1.*
+
+**Násilie proti veci iného podľa ods. 7.** Kasačný súd v bode 22 zaradil objednané podpálenie cudzích vecí pod násilie proti majetku iného. Tento spôsob spáchania bol významný pri posúdení bezúhonnosti podľa vtedajšieho § 19 ods. 1 písm. b) zákona č. 190/2003 Z. z. Zo záveru o podpálení nemožno vyvodiť, že každé poškodenie veci je násilné.
+
+*NS SR, rozsudok zo dňa 31. 7. 2019, [5Sžk/5/2018](https://www.nsud.sk/ws/opendata.php?getDecision&id=130161), ECLI:SK:NSSR:2019:3016200519.1.*
+
+**Prekonanie brány a vlámanie.** V bode 22 ústavný súd vysvetlil, ako dovolací súd odlíšil dve fázy skutku. Preskočenie brány domu za daných okolností posúdil dovolací súd ako prekonanie prekážky brániacej vstupu. Vlámanie spájal až s neskorším konaním pri humne, ktoré priradil k pokračujúcej krádeži. Sťažnosť preto vychádzala z omylu, keď dovolaciemu súdu pripisovala záver o vlámaní už pri vstupe cez bránu.
+
+*Ústavný súd SR, uznesenie zo dňa 2. 3. 2023, [III. ÚS 99/2023](https://www.ustavnysud.sk/docDownload/b4b40af1-78d3-430f-b5ae-c082f66e2095).*
+
+**Intenzita násilia podľa odseku 7.** Súd odlíšil neočakávané vytrhnutie kabelky od silného trhnutia proti odporu poškodenej. Poukázal pritom na poškodenie veci aj na ujmu na zdraví pri páde.
+
+*Najvyšší súd SR, uznesenie zo dňa 23. 1. 2018, [2Tdo/13/2017](https://www.nsud.sk/ws/opendata.php?getDecision&id=140686), ECLI:SK:NSSR:2018:6615010114.1.*
+
+**Tyč použitá pri útoku.** Použitie železnej tyče na útok proti poškodenému súd posúdil podľa odseku 3 ako konanie so zbraňou. Na tento záver nadviazal pri posúdení závažnejšieho spôsobu konania podľa § 138 písm. a).
+
+*Okresný súd Košice - okolie, rozsudok zo dňa 26. 1. 2016, [2T/93/2015](https://obcan.justice.sk/content/public/item/d4501c24-7c8f-4240-bdd2-a42840a0f7fd), ECLI:SK:OSKE3:2016:7515010432.6.*
+
+**Hranica skutku pri výživnom.** Pri použití odseku 13 súd rozlíšil vyhlásenie prvostupňového rozsudku a v prípade odvolania okamih, keď sa odvolací súd odobral na záverečnú poradu. Aj obdobie, ktoré pre zákaz zmeny k horšiemu nemohol odvolací súd dopísať do výroku, patrilo k pôvodnému skutku.
+
+*Najvyšší súd SR, rozsudok zo dňa 27. 7. 2017, [5Tdo/32/2017](https://www.nsud.sk/ws/opendata.php?getDecision&id=145115), ECLI:SK:NSSR:2017:3813010711.1.*
 
 ### § 123 — Ujma na zdraví
 
@@ -111,16 +251,37 @@ Ustanovenie vytvára trojstupňovú škálu závažnosti poškodenia zdravia, na
 
 Rozlíšenie medzi ujmou na zdraví, ublížením na zdraví a ťažkou ujmou na zdraví je kľúčové pre právnu kvalifikáciu takmer všetkých násilných trestných činov — určuje, či pôjde o základnú, alebo o kvalifikovanú (prísnejšie trestanú) skutkovú podstatu. Definícia ťažkej ujmy na zdraví sa okrem toho priamo preberá aj do § 142 ods. 1 tejto hlavy, ktorý ju používa ako súhrnný kvalifikačný pojem pre účely ďalších ustanovení zákona.
 
-**Citácia z odôvodnenia NS SR (dolovaná, nekurátorská):**
+**Použitie definície pri preskúmaní priestupku.** Najvyšší súd v správnom súdnictve použil § 123 ods. 2 na vysvetlenie hranice medzi drobným ublížením na zdraví a trestným činom. Za rozhodujúci považoval najmä spôsobený následok. Pri priestupku uviedol ako príklady drobné podliatiny, odreniny a prechodné bolesti. Rozhodoval o zákonnosti postihu za priestupok proti občianskemu spolunažívaniu.
 
-- *NS SR* ECLI ECLI:SK:NSSR:2020:6416010078.1, 2020-09-22
-  > „Podľa § 123 ods. 2 Trestného zákona ublížením na zdraví sa na účely tohto zákona rozumie také poškodenie zdravia iného, ktoré si objektívne vyžiadalo lekárske vyšetrenie, ošetrenie alebo liečenie, počas ktorého bol nie iba na krátky čas sťažený obvyklý spôsob života poškodeného, pričom podľa ustálenej súdnej sa nie iba krátkym časom rozumie doba spravidla 7 dní a viac (primerane rozhodnutie najvyššieho súdu publikované v Zbierke pod číslom R 16/1986)."
-- *NS SR* ECLI ECLI:SK:NSSR:2020:2516010147.1, 2020-01-23
-  > „v rámci tohto dovolacieho dôvodu súdom vytkol, že jeho úmyslom nebolo spôsobiť poškodenej ťažkú ujmu na zdraví (§ 123 ods. 3 Trestného zákona), ale len ublížiť jej na zdraví, ktorá skutočnosť by eventuálne zakladala priaznivejšiu kvalifikáciu činu, a to podľa § 148 ods. 1 Trestného zákona."
-- *NS SR* ECLI ECLI:SK:NSSR:2017:5016200108.1, 2017-10-25
-  > „Podľa § 123 ods. 2 zákona č. 300/2005 Z.z. Trestný zákon (ďalej len Trestný zákon) sa ublížením na zdraví rozumie také poškodenie zdravia iného, ktoré si objektívne vyžiadalo lekárske vyšetrenie, ošetrenie alebo liečenie, počas ktorého bol nie iba na krátky čas sťažený obvyklý spôsob života poškodeného."
-- *NS SR* sp. zn. 10Sžo/77/2016, 2017-10-25
-  > „Podľa § 123 ods. 2 zákona č. 300/2005 Z.z. Trestný zákon (ďalej len Trestný zákon) sa ublížením na zdraví rozumie také poškodenie zdravia iného, ktoré si objektívne vyžiadalo lekárske vyšetrenie, ošetrenie alebo liečenie, počas ktorého bol nie iba na krátky čas sťažený obvyklý spôsob života poškodeného."
+*NS SR, rozsudok zo dňa 25. 10. 2017, [10Sžo/77/2016](https://www.nsud.sk/ws/opendata.php?getDecision&id=72491), ECLI:SK:NSSR:2017:5016200108.1.*
+
+**Viaceré prejavy ťažkej ujmy.** Pri hodnotení závažnosti následku súd rozlíšil stratu pracovnej spôsobilosti, ochrnutie dolných končatín, poškodenie miechy a dlhšie trvajúcu liečbu. Pri posúdení primeranosti trestu zdôraznil predovšetkým trvalosť ochrnutia.
+
+*Krajský súd v Prešove, rozsudok zo dňa 13. 9. 2018, [5To/29/2018](https://obcan.justice.sk/content/public/item/7b4bc4d8-7e2e-4da7-b969-99e16bedd749), ECLI:SK:KSPO:2018:8114011056.5.*
+
+**Odlišné znalecké odhady trvania obmedzenia.** Dva posudky podporovali trvanie liečenia a obmedzenia obvyklého života desať až štrnásť dní. Posudok zabezpečený obhajobou uvádzal päť až šesť dní. Súd kratšiu dobu považoval za neprimeranú a pri pomliaždení ruky ustálil dlhší interval.
+
+*Okresný súd Žiar nad Hronom, rozsudok zo dňa 27. 11. 2018, [2T/22/2016](https://obcan.justice.sk/content/public/item/a10a622b-907c-4f01-8989-9ea97fe7cc12), ECLI:SK:OSZH:2018:6416010078.6.*
+
+**Význam siedmich dní pri posúdení ublíženia na zdraví.** Najvyšší súd pri výklade odseku 2 označil za čas, ktorý nie je iba krátky, spravidla sedem dní a viac. V posudzovanej veci obmedzenie obvyklého spôsobu života trvalo najmenej desať dní. Súd preto prípad nepovažoval za hraničný a následok zohľadnil aj pri hodnotení závažnosti prečinu.
+
+*NS SR, uznesenie zo dňa 22. 9. 2020, [4Tdo/17/2020](https://www.nsud.sk/ws/opendata.php?getDecision&id=123546), ECLI:SK:NSSR:2020:6416010078.1.*
+
+**Trvanie obmedzenia obvyklého života.** Podľa znaleckého posudku, ktorý okresný súd hodnotil spolu s výsluchom znalca, určovala trvanie liečenia najmä tlaková zlomenina tela siedmeho krčného stavca. Znalec opísal znemožnenie obvyklého spôsobu života s rekonvalescenciou v trvaní štyroch až šiestich mesiacov. Záver tak zachytával aj praktický dosah poranenia.
+
+*Okresný súd Trebišov, rozsudok zo dňa 8. 4. 2019, [7T/111/2018](https://obcan.justice.sk/content/public/item/33dc35c3-ecf8-4a57-abc1-e40e833e1706), ECLI:SK:OSTV:2019:7918010542.4.*
+
+**Dosah poranenia na obvyklý spôsob života.** Okresný súd popri dĺžke liečenia a pracovnej neschopnosti opísal potrebu pomoci pri hygiene, chôdzu s barlou bez zaťažovania operovanej končatiny, rehabilitáciu a pretrvávajúce obmedzenie pohyblivosti. Ťažkú ujmu posudzoval podľa odseku 3 písm. i) a odseku 4.
+
+*Okresný súd Poprad, rozsudok zo dňa 12. 6. 2019, [5T/137/2014](https://obcan.justice.sk/content/public/item/32bab8e1-85b7-4c5b-8973-bfeff0cd0c53), ECLI:SK:OSPP:2019:8714010506.11.*
+
+**Následky útoku na dvoch policajtov.** Pri posúdení ublíženia na zdraví podľa § 323 ods. 2 písm. a) súd vychádzal aj z vyjadrenia znalca k vzniku zranení a obmedzeniam v bežnom živote a z lekárskych správ. Pri poranení ruky zistil narušenie obvyklého spôsobu života na štrnásť dní a pri pomliaždeninách druhej poškodenej na pätnásť dní.
+
+*Okresný súd Prievidza, rozsudok zo dňa 2. 12. 2014, [1T/111/2014](https://obcan.justice.sk/content/public/item/9ca3a619-b28f-4e0f-bda5-c96651f810bc), ECLI:SK:OSPD:2014:3814010384.2.*
+
+**Odhad priebehu zranení pri úmrtí poškodenej.** Pri skúmaní následku, ku ktorému smeroval úmysel, súd odmietol predpoklad obhajoby o liečení do tridsiatich dní bez komplikácií. Znalci považovali komplikácie za pravdepodobné. Súd pri posúdení závažnosti možných následkov uvažoval o mučivých útrapách aj o poruche zdravia trvajúcej dlhší čas. Doba liečenia bola v tejto úvahe hypotetická.
+
+*Okresný súd Piešťany, rozsudok zo dňa 9. 8. 2016, [16T/57/2016](https://obcan.justice.sk/content/public/item/57e6a3be-35e8-4299-b1aa-4a39042bd4d8), ECLI:SK:OSPN:2016:2516010147.2.*
 
 ### § 124 — Škoda
 
@@ -140,16 +301,27 @@ Rozlíšenie medzi ujmou na zdraví, ublížením na zdraví a ťažkou ujmou na
 
 Odsek 3 obsahuje osobitnú definíciu škody pre trestné činy proti životnému prostrediu — súhrn ekologickej ujmy a majetkovej škody vrátane nákladov na uvedenie životného prostredia do pôvodného stavu, a osobitné pravidlo pre neoprávnené nakladanie s odpadmi (§ 302), kde sa namiesto škody určuje tzv. rozsah činu podľa obvyklej ceny nakladania s odpadom a nákladov na jeho odstránenie. Odsek 4 rozširuje pojem škody aj na daňovú, colnú a poistnú oblasť (skrátená alebo neodvedená daň, clo, poistné, neoprávnene vrátená DPH alebo spotrebná daň) a na zneužitie verejných prostriedkov (nenávratný finančný príspevok, subvencia, dotácia zo štátneho rozpočtu, rozpočtu EÚ alebo rozpočtov nižších územných celkov) — táto časť definície je kľúčová pre skutkové podstaty daňových a dotačných trestných činov v hospodárskej hlave osobitnej časti.
 
-**Citácia z odôvodnenia NS SR (dolovaná, nekurátorská):**
+<a name="judex-rozsah-124"></a>
 
-- *NS SR* ECLI ECLI:SK:NSSR:2021:4114010930.1, 2021-01-13
-  > „V znení skutkovej vety je fixne daná výška škody a to suma vo výške 3.658,65 € (1.146,24 € + 1.432,79 € + 1.079,62 €), z ktorej dovolací súd musel vychádzať pri viazanosti skutkovým zistením urobeným súdmi nižšieho stupňa, čo zodpovedá podľa § 124 ods. 1 Trestného zákona škode väčšej, t."
-- *NS SR* ECLI ECLI:SK:NSSR:2021:9520100086.1, 2021-01-26
-  > „Škodou sa podľa § 124 ods. 1 Trestného zákona rozumie ujma na majetku alebo reálny úbytok na majetku alebo na právach poškodeného alebo jeho iná ujma, ktorá je v príčinnej súvislosti s trestným činom, bez ohľadu na to, či ide o škodu na veci alebo na právach."
-- *NS SR* ECLI ECLI:SK:NSSR:2018:3016200043.1, 2018-04-27
-  > „Pokiaľ ide o ďalší znak skutkovej podstaty do úvahy pripadajúceho trestného činu podľa § 302 Trestného zákona, a to v podobe aspoň malého rozsahu, pre jeho určenie je rozhodujúce výkladové pravidlo podľa § 124 ods. 3 Trestného zákona."
-- *NS SR* sp. zn. 10Asan/5/2017, 2018-04-27
-  > „Pokiaľ ide o ďalší znak skutkovej podstaty do úvahy pripadajúceho trestného činu podľa § 302 Trestného zákona, a to v podobe aspoň malého rozsahu, pre jeho určenie je rozhodujúce výkladové pravidlo podľa § 124 ods. 3 Trestného zákona."
+**Čo sa v konkrétnej veci oceňovalo.** Pri námietke proti odbornej spôsobilosti autora vyjadrenia ústavný súd rozlíšil dve otázky. Vyjadrenie určovalo rozsah činu podľa druhej vety odseku 3. Vypracovala ho osoba odborne spôsobilá vo veciach odpadov. Výhrada, že nemohla vyčísliť škodu na životnom prostredí, preto míňala účel vyjadrenia. Ústavný súd tento záver doplnil nad rámec dôvodov dovolacieho súdu. Akceptoval aj to, že dovolací súd pri uplatnenom dovolacom dôvode nepreskúmaval správnosť a úplnosť skutkových zistení.
+
+*ÚS SR, nález z 13. 6. 2019, [IV. ÚS 85/2018-37](https://www.ustavnysud.sk/docDownload/5108e013-cd9b-4f2d-a23c-a2b0d55d1055), ECLI:SK:USSR:2019:4.US.85.2018.1, bod 25.*
+
+**Odhad a skutočné náklady.** V samostatnej správnej veci vyčíslilo odborné vyjadrenie odstránenie skládky na 2 365 €. Sťažovateľ vynaložil 3 332,60 €. Podľa kasačného súdu mal správny orgán preveriť reálne náklady ešte pred rozhodnutím vo veci. Rozdiel bol významný pri posúdení podozrenia z trestného činu a príslušnosti orgánu. Uvedené sumy sú údajmi z konkrétneho spisu.
+
+*NS SR, rozsudok z 27. 4. 2018, [10Asan/5/2017](https://obcan.justice.sk/content/public/item/06fb0c9c-00b0-4ee0-82e1-36cca7770c34), ECLI:SK:NSSR:2018:3016200043.1, body 23 až 25 a 28.*
+
+**Námietka započítania úrokov do škody.** Obvinený tvrdil, že úroky nemali byť súčasťou skutočnej škody. Najvyšší súd vychádzal zo sumy 3 658,65 eura ustálenej v skutkovej vete a zdôraznil viazanosť skutkovými zisteniami. Samostatný všeobecný výklad započítania úrokov nepodal. Pri číselnej hranici odkazuje na § 124 ods. 1, hoci túto hranicu obsahoval vtedajší § 125 ods. 1.
+
+*NS SR, uznesenie zo dňa 13. 1. 2021, [3Tdo/83/2020](https://www.nsud.sk/ws/opendata.php?getDecision&id=123010), ECLI:SK:NSSR:2021:4114010930.1.*
+
+**Iná ujma a základ nároku na náhradu.** Pri posudzovaní následkov násilného činu najvyšší súd spojil výklad škody s procesným postavením poškodenej. Pri nemajetkovej ujme vychádzal z pravidiel ochrany osobnosti. Popri poškodení zdravia hodnotil aj zásah do súkromia a rodinného života sledovaním poškodenej.
+
+*NS SR, uznesenie zo dňa 26. 1. 2021, [4To/12/2020](https://www.nsud.sk/ws/opendata.php?getDecision&id=124776), ECLI:SK:NSSR:2021:9520100086.1.*
+
+**Rozsah škody pri postúpení faktúr.** V prvom bode obžaloby súd porovnal okruh odberateľov so znaleckým posudkom. Súhrn vyplatených záloh zahŕňal faktúry pre 29 odberateľov, kým opis skutku zahŕňal iba 15. Súd preto vyčlenil platby týkajúce sa tohto okruhu a po ďalšom odpočítaní súm rozpísaných v odôvodnení upravil výšku škody.
+
+*Špecializovaný trestný súd, rozsudok zo dňa 13. 2. 2017, [4T/34/2015](https://obcan.justice.sk/content/public/item/ce9513db-a3ea-4bdf-a83a-b674146eb5d4), ECLI:SK:SSPK:2017:9515100177.26.*
 
 ### § 125 — Hranice škody (malá, väčšia, značná škoda a škoda veľkého rozsahu)
 
@@ -165,16 +337,97 @@ Toto ustanovenie zavádza štvorstupňovú peňažnú stupnicu, ktorá určuje v
 
 Odsek 2 rieši prípad, keď základná skutková podstata vyžaduje spôsobenie škody, ale bez uvedenia konkrétnej výšky (napríklad len slovom „škoda" bez ďalšieho spresnenia) — v takom prípade platí vyvrátiteľná domnienka, že musí ísť aspoň o škodu malú (teda škodu prevyšujúcu 700 eur), inak trestnosť činu nenastáva (uplatní sa zásada subsidiarity trestnej represie a prípad sa rieši ako priestupok alebo iný delikt).
 
-**Citácia z odôvodnenia NS SR (dolovaná, nekurátorská):**
+**Rozpor v označení škody v uznesení z roku 2019.** Z priamych výdavkov 7 761,09 eura súd odpočítal pätnásťpercentný podiel štátneho rozpočtu. Pri sume 6 596,93 eura potom uviedol, že zodpovedá kritériám značnej škody. Podľa vtedajšieho § 125 ods. 1 sa väčšia škoda viazala na desaťnásobok a značná škoda na stonásobok sumy 266 eur. Uvedená suma prevyšuje 2 660 eur, ale nedosahuje 26 600 eur. Výrok o vine zostal nedotknutý podľa § 261 ods. 1 a ods. 2 písm. a), ktorý v rozhodnom znení pracoval s väčšou škodou.
 
-- *NS SR* sp. zn. 3Tdo/30/2016, 2017-08-01
-  > „ÚS 83/2009), 18 3Tdo/30/2016 dovolací súd uvádza, že ak napadnutým právoplatným rozsudkom krajského súdu bol obvinený uznaný za vinného zo spáchania prečinu sprenevery podľa § 213 ods. 1, ods. 2 písm. a/, písm. c/ Trestného zákona č. 300/2005 Z. z., vychádzajúc z dikcie ustanovenia § 125 Trestného poriadku č. 141/1961 Zb., mala by tomu zodpovedať aj kvalitatívna stránka odôvodnenia rozsudku odvolacieho súdu v spojení s odôvodnením rozsudku okresného súdu, vychádzajúca z požiadavky presvedčivosti a preskúmateľnosti rozsudku (rozhodnutia súdov oboch stupňov tvoria jednotu)."
-- *NS SR* ECLI ECLI:SK:NSSR:2021:5614010187.1, 2021-03-23
-  > „Podľa § 125 ods. 1 Trestného zákona škodou malou sa rozumie škoda prevyšujúca sumu 266 eur."
-- *NS SR* ECLI ECLI:SK:NSSR:2021:6718010651.1, 2021-03-17
-  > „Argumentoval v podstate tak, že: „skutok, zo spáchania ktorého som bol uznaný za vinného, bolo treba právne kvalifikovať ako trestný čin krádeže podľa § 212 ods. 2 písm. a) Trestného zákona", keďže malou škodou sa v zmysle § 125 ods. 1 Trestného zákona považuje škoda prevyšujúca sumu vo výške 266,00 Eur, ale neprevyšujúca sumu vo výške 2.660,00 Eur vrátane, pričom v danom prípade bola poškodenému spôsobená škoda vo výške 1.467,00 Eur, t."
-- *NS SR* ECLI ECLI:SK:NSSR:2021:1618010708.1, 2021-02-16
-  > „Takéto posúdenie činu jeho podradením pod kvalifikovanú skutkovú podstatu je v pomere špeciality ku kvalifikácii podľa § 212 ods. 2 písm. a) Trestného zákona (účinného do 31. júla 2019), ktorá sa použije len vtedy, ak páchateľ krádežou vlámaním nespôsobí ani malú škodu (§ 125 ods. 1 Trestného zákona)."
+*NS SR, uznesenie zo dňa 20. 3. 2019, [3To/10/2018](https://www.nsud.sk/ws/opendata.php?getDecision&id=131928), ECLI:SK:NSSR:2019:9515100005.1.*
+
+**Hodnota bicyklov a škoda na zámku.** Pri pokuse krádeže z februára 2018 súd vychádzal z hodnoty oboch bicyklov, 129,80 eura a 276,57 eura. Ich súčet 406,37 eura prevyšoval vtedajšiu hranicu 266 eur. Úmysel podľa súdu zahŕňal aj tento možný následok. Skutočnú škodu 9,30 eura na zámku opis skutku uvádza osobitne.
+
+*NS SR, uznesenie zo dňa 1. 7. 2020, [3Tdo/70/2019](https://www.nsud.sk/ws/opendata.php?getDecision&id=125757), ECLI:SK:NSSR:2020:1118010350.1.*
+
+**Hranica škody veľkého rozsahu pri správe cudzieho majetku.** Najvyšší súd vychádzal z vtedajšej hranice 133 000 eur, ktorá zodpovedala päťstonásobku sumy 266 eur. Škodu spoločnosti vo výške 7 818 906,57 eura spájal s neuhradením mimoriadnej splátky úveru a následným uzavretím nevýhodných zmlúv. Dosiahnutie škody veľkého rozsahu odôvodnilo použitie vyššej trestnej sadzby podľa vtedajšieho § 237 ods. 4 písm. a).
+
+*NS SR, uznesenie zo dňa 26. 7. 2017, [3To/3/2017](https://www.nsud.sk/ws/opendata.php?getDecision&id=145353), ECLI:SK:NSSR:2017:9516100169.3.*
+
+**Rozsah zásahu do drevín.** Pri skutku z rokov 2010 a 2011 súd použil vtedajšie hľadiská odseku 1 aj na určenie rozsahu činu. Z vyčíslenej spoločenskej hodnoty vyrúbaných drevín vyvodil splnenie podmienky prísnejšej kvalifikácie podľa § 305 ods. 5 písm. b). O nároku štátu na náhradu škody rozhodol osobitne odkazom na civilný proces.
+
+*Okresný súd Malacky, rozsudok zo dňa 12. 7. 2017, [1T/82/2012](https://obcan.justice.sk/content/public/item/e62fc790-d7d2-4289-81e5-f4843d65d37e), ECLI:SK:OSMA:2017:1612010223.7.*
+
+**Malá škoda ako rozlišovacie kritérium pri vlámaní.** Najvyšší súd pri krádeži náradia v hodnote 2 150 eur vychádzal zo znenia § 212 účinného do 31. júla 2019. Vtedajší odsek 2 písm. a) vyhradil vlámaniu, pri ktorom škoda z odcudzenia nedosiahla ani malú škodu. V posudzovanej veci bola táto hranica prekročená už hodnotou odcudzených vecí.
+
+*NS SR, uznesenie zo dňa 16. 2. 2021, [2Tdo/3/2021](https://www.nsud.sk/ws/opendata.php?getDecision&id=122898), ECLI:SK:NSSR:2021:1618010708.1.*
+
+**Rozdelenie vyplatenej sumy podľa zdroja.** Z vyplatených 621 220,96 eura súd priradil ku konaniu podľa § 261 sumu 555 829,27 eura z Kohézneho fondu a podľa § 225 sumu 65 391,69 eura zo štátneho rozpočtu. Podľa hraníc použitých na skutok dokončený v roku 2013 išlo v prvom prípade o škodu veľkého rozsahu a v druhom o značnú škodu. O nároku na náhradu bolo potrebné ďalej dokazovať.
+
+*NS SR, rozsudok zo dňa 13. 4. 2021, [2To/7/2019](https://www.nsud.sk/ws/opendata.php?getDecision&id=175656), ECLI:SK:NSSR:2021:9516100170.1.*
+
+**Rozsah činu a majetková škoda.** Pri skutku z roku 2009 bola pre rozsah činu podľa § 270 rozhodujúca hodnota nepravého cenného papiera 331 939,19 eura. Nižšia predajná cena tento rozsah nezmenila. Pri súbežnom podvode súd vychádzal zo škody 107 587,50 eura spojenej so započítaním.
+
+*NS SR, rozsudok zo dňa 18. 4. 2018, [3To/5/2017](https://www.nsud.sk/ws/opendata.php?getDecision&id=138053), ECLI:SK:NSSR:2018:9017200124.1.*
+
+**Rozsah škody u jednotlivých spolupáchateľov.** Sprostredkovateľovi súd pri troch skutkoch pripísal spolu 3 658,65 eura a posúdil ju ako väčšiu škodu. Pri jednotlivých žiadateľoch vychádzal len zo škody pri ich vlastnom skutku, ktorú v každom z troch prípadov označil za malú. Prípad neriešil sumu presne na hranici kategórií.
+
+*Okresný súd Nitra, rozsudok zo dňa 12. 6. 2018, [1T/85/2014](https://obcan.justice.sk/content/public/item/32b4bfb4-07e4-45f6-b384-e1acff959491), ECLI:SK:OSNR:2018:4114010930.15.*
+
+**Historická hranica väčšej škody.** Najvyšší súd vychádzal zo súčtu 1 146,24 eura, 1 432,79 eura a 1 079,62 eura. Výsledných 3 658,65 eura presahovalo desaťnásobok vtedajšej sumy 266 eur. Hoci uznesenie pri tomto porovnaní uvádza § 124 ods. 1, pravidlo o desaťnásobku bolo v § 125 ods. 1.
+
+*NS SR, uznesenie zo dňa 13. 1. 2021, [3Tdo/83/2020](https://www.nsud.sk/ws/opendata.php?getDecision&id=123010), ECLI:SK:NSSR:2021:4114010930.1.*
+
+**Zaradenie škody podľa znenia z roku 2018.** Hodnotu odcudzeného materiálu 1 467 eur súd posúdil ako malú škodu. Suma prevyšovala vtedajších 266 eur a nedosahovala desaťnásobok tejto hranice. Prísnejšiu kvalifikáciu súd založil na spôsobe spáchania krádeže.
+
+*Okresný súd Zvolen, rozsudok zo dňa 21. 6. 2019, [4T/128/2018](https://obcan.justice.sk/content/public/item/d1476615-8c57-4bcd-8e40-c7a849a3460a), ECLI:SK:OSZV:2019:6718010651.5.*
+
+**Hranica uvedená v dovolaní.** Tvrdenie, že aj 2 660 eur ešte predstavovalo malú škodu, pochádza z argumentácie obvineného. Podľa vtedajšieho odseku 1 už dosiahnutie desaťnásobku 266 eur znamenalo väčšiu škodu. Najvyšší súd dovolanie odmietol pre nedostatok oprávnenia na jeho podanie a hranicu škody vecne neposudzoval.
+
+*NS SR, uznesenie zo dňa 17. 3. 2021, [1Tdo/2/2021](https://www.nsud.sk/ws/opendata.php?getDecision&id=122734), ECLI:SK:NSSR:2021:6718010651.1.*
+
+**Rozsah škody pri zadržaní príspevku.** Pri posúdení väčšej škody podľa dobového znenia súd vychádzal z vyplatenej a nevrátenej sumy. V opise skutku odlíšil škodu na európskych prostriedkoch vo výške 8 481,65 eura od možného následku ďalšej nevyplatenej platby.
+
+*Špecializovaný trestný súd, rozsudok zo dňa 7. 12. 2018, [3T/9/2017](https://obcan.justice.sk/content/public/item/2c55a64a-e861-4ac3-900a-b50e49d55fdf), ECLI:SK:SSPK:2018:9517100060.5.*
+
+**Vplyv zníženia škody na kvalifikáciu.** Po vylúčení spornej ceny úveru zostala škoda 800 eur. Krajský súd ju v posudzovanej veci naďalej hodnotil ako malú škodu a zachoval kvalifikáciu podľa § 221 ods. 1. Ide o posúdenie skutku z marca 2014.
+
+*Krajský súd v Prešove, rozsudok zo dňa 13. 9. 2017, [6To/11/2017](https://obcan.justice.sk/content/public/item/d4202330-ca0f-412b-9411-c4f1b0693663), ECLI:SK:KSPO:2017:8316010274.2.*
+
+**Hodnota prevedeného majetku a škoda veriteľa.** Hodnota darovaných nehnuteľností prevyšovala splatnú pohľadávku. Krajský súd za škodu považoval sumu 78 974,48 eura, ktorej uspokojenie dlžníčka zmarila. Podľa vtedajšej hranice ju kvalifikoval ako značnú škodu.
+
+*Krajský súd v Bratislave, uznesenie zo dňa 25. 1. 2018, [4To/121/2017](https://obcan.justice.sk/content/public/item/70bf3dfc-dc53-4c2c-87b2-64a7a6bb19d9), ECLI:SK:KSBA:2018:1117010150.1.*
+
+**Preukázanie malej škody pri rozpätí odhadu.** Okresný súd vychádzal z minimálnej preukázanej škody podľa posudku znaleckého ústavu. Pri posudzovaní hranice malej škody podľa vtedajšej úpravy prihliadol na vysvetlenie znalca, prečo neúplné a neaktuálne vstupy skoršieho odborného vyjadrenia nepostačovali na spoľahlivý výpočet.
+
+*Okresný súd Nitra, rozsudok zo dňa 17. 4. 2019, [2T/35/2014](https://obcan.justice.sk/content/public/item/b679699a-d141-446d-91b8-06e5773ab54c), ECLI:SK:OSNR:2019:4114010373.16.*
+
+**Väčší rozsah prechovávania podľa úpravy z roku 2017.** Krajský súd vychádzal zo súčtu nominálnych hodnôt tridsiatich stoeurových falzifikátov vo vozidle. Obžalovaný poznal ich počet aj hodnotu, preto sa podľa súdu úmysel vzťahoval aj na väčší rozsah. Vznik škody na dokonanie samotného prechovávania nevyžadoval.
+
+*Krajský súd v Bratislave, uznesenie zo dňa 15. 5. 2018, [4To/47/2018](https://obcan.justice.sk/content/public/item/db091f7a-ed2a-4988-8077-86a581e61de8), ECLI:SK:KSBA:2018:1117010688.3.*
+
+**Rozsah škody pri pokuse.** Pri dobovej hranici škody veľkého rozsahu 133 000 € súd hodnotil sumu, ku ktorej smeroval úmysel. Z dvoch uznaných neexistujúcich dlhov a súvisiacich zmluvných pokút vo výroku o vine vyplýva spolu 13 173 272,50 €. K poukázaniu zadržaných platieb nedošlo. Samostatný nárok na náhradu výdavkov za právne zastupovanie súd odkázal na občianske súdne konanie.
+
+*Špecializovaný trestný súd, rozsudok zo dňa 17. 2. 2015, [2T/23/2012](https://obcan.justice.sk/content/public/item/b2bbc902-45d9-4683-9e07-3ab46d83bdda), ECLI:SK:SSPK:2015:9512100097.2.*
+
+**Značná škoda podľa úpravy použitej na skutok z novembra 2014.** Nižšie súdy ustálili škodu na 30 000 eur. Najvyšší súd bol týmto skutkovým zistením viazaný a posúdil, či suma dosiahla vtedajšiu hranicu značnej škody, teda stonásobok 266 eur. To, že súd prvého stupňa priznal poškodenému náhradu 3 528 eur a so zvyškom nároku ho odkázal na občianske súdne konanie, treba odlíšiť od sumy rozhodujúcej pre kvalifikáciu podvodu.
+
+*NS SR, uznesenie zo dňa 25. 2. 2020, [4Tdo/53/2019](https://www.nsud.sk/ws/opendata.php?getDecision&id=127147), ECLI:SK:NSSR:2020:1315010677.1.*
+
+**Historická hranica malej škody.** Pri skutku z 12. marca 2012 súdy vychádzali z priamej škody 660 eur. Suma prevyšovala vtedajšiu hranicu 266 eur podľa § 125 ods. 1. Dovolací súd akceptoval kvalifikáciu podľa § 222 ods. 1 na základe ustáleného skutku. Tento príklad treba čítať s dobovou hranicou škody. Súd tu nepodal všeobecný návod na výpočet škody pri čiastočnom splácaní úveru.
+
+*NS SR, uznesenie zo dňa 26. 4. 2017, [3Tdo/65/2016](https://www.nsud.sk/ws/opendata.php?getDecision&id=148866), ECLI:SK:NSSR:2017:6413010845.1.*
+
+**Rozsah činu pri uplatnení nadmerného odpočtu.** Z celkového nároku 182 912,20 eura skutková veta oddelila neoprávnene uplatnených 48 733,40 eura. Práve táto časť presahovala dobovú hranicu značného rozsahu 26 600 eur. Najvyšší súd akceptoval kvalifikáciu podľa § 277a ods. 2 písm. b) aj bez vyplatenia sumy. Porovnanie vychádza zo znenia § 125 ods. 1 pri skutku z 27. júla 2015.
+
+*NS SR, uznesenie zo dňa 14. 1. 2020, [4Tdo/78/2019](https://www.nsud.sk/ws/opendata.php?getDecision&id=127916), ECLI:SK:NSSR:2020:1317010541.1.*
+
+**Hodnota vydaného tovaru podľa vtedajšej úpravy.** Pri určení škody súd vychádzal zo zmenšenia majetku zamestnávateľa o hodnotu tovaru vydaného bez úhrady. Sumu 129 016,42 eura posúdil podľa vtedy použitého znenia ako značnú škodu. Príčinnú súvislosť s výdajom tovaru podľa súdu nevylučovalo ani to, že k vzniku škody prispel odberateľ nezaplatením.
+
+*Krajský súd v Bratislave, rozsudok zo dňa 11. 1. 2018, [4To/99/2017](https://obcan.justice.sk/content/public/item/209d5748-9da1-4018-9c10-a7fa37e55820), ECLI:SK:KSBA:2018:1316010886.1.*
+
+**Rozsah skrátenia dvoch daní v historickej veci.** Pri hodnotení pokračovacieho konania za roky 2008 až 2010 súd vyčíslil skrátenie dane z príjmov právnických osôb na 503 096,66 eura a DPH na 504 217,14 eura. Súčet 1 007 313,80 eura posúdil podľa vtedy použitej hranice ako veľký rozsah. Ide o výpočet v rozsudku z roku 2018.
+
+*Okresný súd Liptovský Mikuláš, rozsudok zo dňa 18. 6. 2018, [3T/35/2014](https://obcan.justice.sk/content/public/item/3ddcef9b-8099-4f93-9469-a013d11b08eb), ECLI:SK:OSLM:2018:5614010187.9.*
+
+**Dohodnutá cena a preukázaná platba.** Pri prvom útoku súd z komunikácie o kúpe 850 párov po 15 eur odvodil prospech 12 750 eur. Pri sume skutočne vyplatenej obžalovanému vychádzal zo svedeckej výpovede a v skutkovej vete uviedol najmenej 12 000 eur. Čiastky v rozhodnutí opisujú odlišné skutkové zistenia.
+
+*Okresný súd Zvolen, rozsudok zo dňa 8. 11. 2017, [4T/118/2017](https://obcan.justice.sk/content/public/item/4b46ab3d-a29d-41fa-99f5-15e0529f7d3f), ECLI:SK:OSZV:2017:6717010321.26.*
 
 ### § 126 — Určenie výšky škody
 
@@ -190,16 +443,21 @@ Odsek 2 rieši prípad, keď základná skutková podstata vyžaduje spôsobenie
 
 Ustanovenie stanovuje metodiku určovania výšky škody v troch krokoch odstupňovaných podľa subsidiarity. Základným kritériom je obvyklá (trhová) cena veci v čase a mieste činu (odsek 1, prvá veta); ak ju nemožno zistiť, nastupuje náhradné kritérium účelne vynaložených nákladov na obstaranie rovnakej či obdobnej veci alebo na uvedenie veci do pôvodného stavu (druhá veta). Odsek 2 dopĺňa osobitné kritérium pre škody na životnom prostredí, chránených druhoch a pamiatkovo chránených alebo umelecky, historicky či vedecky hodnotných veciach — tu sa vychádza aj z hodnoty určenej osobitným právnym predpisom (napr. vyhláškou stanovujúcou hodnoty chránených druhov). Odsek 3 zavádza poslednú záchrannú inštanciu — ak výšku škody, prospechu, hodnoty veci, rozsahu činu alebo ujmy nemožno zistiť žiadnym z predchádzajúcich spôsobov, alebo sú o jej správnosti vážne pochybnosti, určí sa na podklade odborného vyjadrenia alebo znaleckého posudku. Práve znalecké dokazovanie výšky škody je v praxi trestného konania pri majetkovej a hospodárskej trestnej činnosti kľúčovým a často sporným dôkazným prostriedkom.
 
-**Citácia z odôvodnenia NS SR (dolovaná, nekurátorská):**
+**Ocenenie znehodnoteného materiálu.** Poškodený poukázal na znehodnotenie odcudzeného materiálu. Pri určení sumy 1 467 eur súd vychádzal z odborného vyjadrenia o cene odcudzených vecí. Rovnakú sumu prevzal do výroku o náhrade škody.
 
-- *NS SR* ECLI ECLI:SK:NSSR:2020:9516100114.1, 2020-11-18
-  > „Na podklade odvolania obvinenej Najvyšší súd Slovenskej republiky (ďalej aj „najvyšší súd“) rozsudkom z 13. decembra 2017, sp. zn. 3 To 1/2017 podľa § 321 ods. 1 písm. e), ods. 2 Tr. por. zrušil napadnutý rozsudok vo vzťahu k obvinenej vo výroku o treste odňatia slobody a spôsobe jeho výkonu a sám rozhodol tak, že obvinenej uložil podľa § 126 ods. 4 Trestného zákona trest odňatia slobody vo výmere 5 (päť) rokov a 6 (šesť) mesiacov so zaradením na výkon trestu do I."
-- *NS SR* ECLI ECLI:SK:NSSR:2020:1315010677.1, 2020-02-25
-  > „Podľa § 126 ods. 1 Trestného zákona pri určení výšky škody sa vychádza z ceny, za ktorú sa vec, ktorá bola predmetom útoku, v čase a v mieste činu obvykle predáva."
-- *NS SR* ECLI ECLI:SK:NSSR:2017:1414010287.1, 2017-01-18
-  > „Podľa názoru obvineného pre ustálenie výšky škody bolo potrebné spravovať sa ustanovením § 126 Trestného zákona, ktoré ustanovuje, akým spôsobom sa určuje výška škody."
-- *NS SR* sp. zn. 1 Tošs 29/2008, 2008-11-20
-  > „pre trestný čin poškodzovania finančných záujmov Európskych spoločenstiev podľa § 126 ods. 1, ods. 3 písm. b/ Trestného zákona účinného do 31. decembra 2005 na tom skutkovom základe, že ako živnostník podnikajúci pod obchodným menom I."
+*Okresný súd Zvolen, rozsudok zo dňa 21. 6. 2019, [4T/128/2018](https://obcan.justice.sk/content/public/item/d1476615-8c57-4bcd-8e40-c7a849a3460a), ECLI:SK:OSZV:2019:6718010651.5.*
+
+**Cena úveru a rozsah majetkového úbytku.** Krajský súd použil kritérium obvyklej ceny primerane aj na úver. Pripustil vyššiu mieru rizika nebankového veriteľa, no dohodnutú ročnú percentuálnu mieru nákladov považoval za neprimeranú. Pri určení škody ako znaku podvodu vychádzal z reálne vyplatenej istiny 800 eur.
+
+*Krajský súd v Prešove, rozsudok zo dňa 13. 9. 2017, [6To/11/2017](https://obcan.justice.sk/content/public/item/d4202330-ca0f-412b-9411-c4f1b0693663), ECLI:SK:KSPO:2017:8316010274.2.*
+
+**Oceňovanie poškodených porastov.** Znalec na pojednávaní rozlíšil náklady na založenie a ošetrovanie porastu od ušlého zisku z predaja plodín. Pri vysvetlení rozdielov v odhadoch poukázal na dostupnosť údajov o úrode za príslušný rok, výmeru poškodenej plochy a realizačné ceny. Okresný súd sa pri vyčíslení škody oprel o posudok ústavu.
+
+*Okresný súd Nitra, rozsudok zo dňa 17. 4. 2019, [2T/35/2014](https://obcan.justice.sk/content/public/item/b679699a-d141-446d-91b8-06e5773ab54c), ECLI:SK:OSNR:2019:4114010373.16.*
+
+**DPH v obvyklej predajnej cene.** Obvinený žiadal znížiť škodu o DPH s poukazom na to, že poškodený je jej platiteľom. Najvyšší súd pri výklade odseku 1 vychádzal zo spôsobu predaja veci v čase a mieste činu. Ak sa tam vec v rozhodnom čase obvykle predáva s DPH, daň je súčasťou ceny, z ktorej sa určuje výška škody. Súd zároveň poukázal na to, že obvinený túto námietku uplatnil až v dovolaní.
+
+*NS SR, uznesenie zo dňa 25. 2. 2020, [4Tdo/53/2019](https://www.nsud.sk/ws/opendata.php?getDecision&id=127147), ECLI:SK:NSSR:2020:1315010677.1.*
 
 ### § 127 — Osoba (dieťa, blízka osoba a ďalšie osobné pojmy)
 
@@ -237,16 +495,97 @@ Odsek 4 definuje všeobecný pojem blízkej osoby (príbuzný v priamom pokolen�
 
 Odseky 6 až 10 definujú kategórie osobitne zraniteľných alebo závislých osôb — chorú osobu (fyzická či duševná choroba v intenzite zodpovedajúcej ťažkej ujme na zdraví), bezbrannú osobu (objektívna nemožnosť účinnej obrany vzhľadom na vek, zdravotný stav či okolnosti), osobu zverenú do starostlivosti alebo dozoru (na základe rozhodnutia orgánu alebo zmluvy), odkázanú osobu (závislosť na páchateľovi z hľadiska výživy, výchovy či starostlivosti) a závislú osobu (závislosť od návykových látok alebo škodlivých činností). Odsek 11 definuje podriadenú osobu prostredníctvom vzťahu nadriadenosti a podriadenosti (pracovnej, služobnej alebo inej), ktorá zakladá povinnosť plniť pokyny páchateľa — relevantné najmä pri zneužití právomoci a sexuálnych deliktoch páchaných zneužitím závislosti. Odsek 12 stanovuje jednotnú kvantitatívnu hranicu pre pojem „viaceré osoby" — najmenej tri osoby; táto hranica sa objavuje opakovane aj v ďalších ustanoveniach tejto hlavy (napríklad pri definícii skupiny osôb v § 129 alebo smrti viacerých osôb v § 143).
 
-**Citácia z odôvodnenia NS SR (dolovaná, nekurátorská):**
+**Vzťah obvineného k poškodenej spoločnosti.** Pri posudzovaní potreby súhlasu s trestným stíhaním Najvyšší súd skúmal, kto vytváral vôľu poškodenej akciovej spoločnosti. Obvinený a oznamovateľ mohli za spoločnosť konať iba spoločne. Vzhľadom na postavenie a zodpovednosť obvineného súd dospel k záveru, že ujmu spoločnosti mohol dôvodne pociťovať ako vlastnú. Vychádzal pritom z konkrétneho spôsobu konania za spoločnosť zapísaného v obchodnom registri.
 
-- *NS SR* ECLI ECLI:SK:NSSR:2019:1616010510.1, 2019-10-29
-  > „Vo vzťahu k právnej kvalifikácii v prejednávanej veci ustáleného skutku poukázal na rozhodnutie najvyššieho súdu publikované pod číslom 15 v Zbierke stanovísk najvyššieho súdu a rozhodnutí súdov Slovenskej republiky číslo 2/2015, ako aj na rozhodnutia najvyššieho súdu sp. zn. 2Tdo/26/2011 a 5Tdo/77/2012 a konštatoval, že obvinená nakladala s drogami vo vzťahu k dvanástim osobám, pričom viacerými osobami sa podľa § 127 ods. 12 Trestného zákona rozumejú najmenej tri osoby."
-- *NS SR* ECLI ECLI:SK:NSSR:2021:6716010381.1, 2021-05-12
-  > „Podľa § 127 ods. 12 Trestného zákona viacerými osobami sa na účely tohto zákona rozumejú najmenej tri osoby."
-- *NS SR* ECLI ECLI:SK:NSSR:2021:4021200018.1, 2021-05-12
-  > „z trestného činu ťažkej krádeže podľa § 127, § 128 ods. 1 č. 5 Trestného zákona Rakúskej republiky, v bode II."
-- *NS SR* ECLI ECLI:SK:NSSR:2020:6118010824.1, 2020-12-09
-  > „Jednalo sa o poškodeného - právnickú osobu, zastúpenú štatutárnym orgánom, ktorý bol vo vzťahu k osobe páchateľa osobou blízkou podľa § 127 ods. 4 Trestného zákona (syn, manžel, dobrý blízky priateľ a rodinný známy)."
+*NS SR, uznesenie zo dňa 9. 12. 2020, [3Tdo/16/2020](https://www.nsud.sk/ws/opendata.php?getDecision&id=123230), ECLI:SK:NSSR:2020:6118010824.1.*
+
+**Počet osôb a ich postavenie v konaní.** Pri aplikácii odseku 12 Najvyšší súd vychádzal z hranice najmenej troch osôb. V posudzovanej veci obvinený dodával látky na ďalšiu distribúciu najmenej štyrom osobám. Súd výslovne rozlíšil ich procesné postavenie spoluobvinených od spolupáchateľstva. V danom prípade ich za spolupáchateľov dodávateľa nepovažoval.
+
+*NS SR, uznesenie zo dňa 22. 8. 2018, [3Tdo/40/2018](https://www.nsud.sk/ws/opendata.php?getDecision&id=135565), ECLI:SK:NSSR:2018:5814010010.1.*
+
+**Počet osôb pri prevádzačstve.** Najvyšší súd použil hranicu najmenej troch osôb podľa odseku 12. Vychádzal z troch konkrétnych osôb, ktorým obvinená podľa skutkovej vety pomohla pri nedovolenom vstupe. Tým považoval za splnený počet potrebný na použitie § 138 písm. j) pri kvalifikácii podľa § 355 ods. 3 písm. d).
+
+*NS SR, uznesenie zo dňa 14. 11. 2017, [3Tdo/36/2017](https://www.nsud.sk/ws/opendata.php?getDecision&id=142065), ECLI:SK:NSSR:2017:1216010430.1.*
+
+**Bývalá družka a súhlas so stíhaním.** Odsek 5 zahŕňal pri vydieraní aj nebezpečnom prenasledovaní do okruhu blízkych osôb aj bývalého druha. Prokurátorka od tohto vymedzenia odlíšila procesné právo odoprieť výpoveď a tvrdila, že súhlas bývalej družky netreba. Najvyšší súd pri námietke chýbajúceho súhlasu skúmal aj samotné prejavy poškodenej. Z jej želania, aby sa obvinený vyhol väzeniu, nevyvodil nesúhlas so stíhaním.
+
+*NS SR, uznesenie zo dňa 7. 8. 2019, [6Tdo/60/2018](https://www.nsud.sk/ws/opendata.php?getDecision&id=129893), ECLI:SK:NSSR:2019:2218010216.1.*
+
+**Bezbrannosť pri prebúdzaní.** Pri použití odseku 7 krajský súd posudzoval schopnosť poškodeného účinne sa brániť v okamihu zásahu. Zo spánku a postupného prebúdzania vyvodil, že schopnosť obrany a vyjadrenia nesúhlasu bola vtedy mizivá alebo výrazne znížená. Následnú obrannú reakciu hodnotil v časovej súvislosti s prebudením.
+
+*Krajský súd v Prešove, rozsudok zo dňa 24. 6. 2021, [8To/3/2021](https://obcan.justice.sk/content/public/item/4ee6fad3-cd49-4ff9-90f2-84537e0de73f), ECLI:SK:KSPO:2021:8717010305.5.*
+
+**Súrodenecký vzťah a určenie poškodeného.** Najvyšší súd nespochybnil, že sestra obvineného bola blízkou osobou podľa odseku 4. Z jej spoluvlastníctva domu však nebolo možné vyvodiť, že bola oprávnená užívať aj samostatnú izbu, do ktorej obvinený vnikol. Chýbal tak skutkový podklad pre záver, že zasiahol aj do jej domovej slobody.
+
+*NS SR, rozsudok zo dňa 22. 4. 2020, [4Tdo/76/2019](https://www.nsud.sk/ws/opendata.php?getDecision&id=126774), ECLI:SK:NSSR:2020:2114012497.1.*
+
+**Viaceré osoby pri majetkovom trestnom čine.** Najvyšší súd pri preskúmaní kvalifikácie podvodu použil hranicu najmenej troch osôb podľa odseku 12. Za rozhodujúce považoval, že majetkový čin smeroval na ujmu viacerých osôb, čo umožnilo použiť znak podľa § 138 písm. j).
+
+*NS SR, uznesenie zo dňa 12. 5. 2021, [1Tdo/38/2020](https://www.nsud.sk/ws/opendata.php?getDecision&id=172060), ECLI:SK:NSSR:2021:6716010381.1.*
+
+**Počet osôb pri dvoch pokračovacích podvodoch.** Okresný súd vytvoril dve skupiny čiastkových útokov oddelené oznámením vznesenia obvinenia. Pri každej osobitne zistil, že páchateľ uviedol do omylu najmenej tri osoby. Na tomto základe použil prísnejšiu kvalifikáciu pri oboch činoch.
+
+*Okresný súd Zvolen, rozsudok zo dňa 1. 3. 2019, [1T/93/2016](https://obcan.justice.sk/content/public/item/dd72a7d5-115c-48f8-ae77-11e28e8e215c), ECLI:SK:OSZV:2019:6716010381.20.*
+
+**Bývalá družka a rodič spoločného dieťaťa.** Pri posúdení znásilnenia okresný súd považoval poškodenú za blízku osobu ako bývalú družku aj ako matku spoločného dieťaťa. V novom výroku o vine odvolacieho súdu, ako ho zachytil najvyšší súd, sa pri tejto kvalifikácii výslovne uvádza odsek 5.
+
+*Okresný súd Nitra, rozsudok zo dňa 5. 6. 2019, [33Tk/1/2019](https://obcan.justice.sk/content/public/item/22d57fcf-5709-404c-91b4-7f679751e826), ECLI:SK:OSNR:2019:4119010116.6.*
+
+**Vek poškodeného v čase útokov.** Pri vydieraní aj lúpeži okresný súd použil vymedzenie dieťaťa ako osoby mladšej ako osemnásť rokov podľa odseku 1. Rozhodné bolo postavenie poškodeného v čase jednotlivých skutkov.
+
+*Okresný súd Zvolen, rozsudok zo dňa 6. 4. 2016, [2T/40/2014](https://obcan.justice.sk/content/public/item/8aa5c9ef-9566-4d97-a0cd-224c70986b65), ECLI:SK:OSZV:2016:6714010218.3.*
+
+**Osoba vyššieho veku pri ublížení na zdraví.** Okresný súd pri kvalifikácii útoku odkázal na vtedajší odsek 3, podľa ktorého išlo o osobu staršiu ako šesťdesiat rokov. Túto vekovú kategóriu použil pri posúdení poškodenej ako chránenej osoby.
+
+*Okresný súd Žiar nad Hronom, rozsudok zo dňa 27. 11. 2018, [2T/22/2016](https://obcan.justice.sk/content/public/item/a10a622b-907c-4f01-8989-9ea97fe7cc12), ECLI:SK:OSZH:2018:6416010078.6.*
+
+**Zistenie počtu osôb pri dvoch obžalovaných.** Okresný súd zostavil pre každého osobitne prehľad osôb aj spôsobov nakladania s látkami. Pri oboch uzavrel, že čin spáchali na viacerých osobách. Hoci v jednej pasáži spomína chránenú osobu, odkazuje na odsek 12 a § 138 písm. j) a vo výroku uplatnil znak viacerých osôb.
+
+*Okresný súd Malacky, rozsudok zo dňa 23. 11. 2017, [1T/200/2016](https://obcan.justice.sk/content/public/item/e60478e6-504a-42ba-910a-52306e20f8cc), ECLI:SK:OSMA:2017:1616010510.13.*
+
+**Počet osôb a počet dávok.** Pri vtedajšom § 172 najvyšší súd odlíšil viac dávok jednej osobe od predaja najmenej trom osobám. Na započítanie osoby nevyžadoval procesné postavenie poškodeného. Zo skutkovej vety pri obvinenej vyvodil nakladanie s psychotropnou látkou vo vzťahu najmenej k desiatim osobám.
+
+*NS SR, uznesenie zo dňa 29. 10. 2019, [4Tdo/49/2019](https://www.nsud.sk/ws/opendata.php?getDecision&id=128847), ECLI:SK:NSSR:2019:1616010510.1.*
+
+**Bývalý druh v osobitnom vymedzení blízkej osoby.** Najvyšší súd pri § 199 ods. 2 poukázal na rozšírený okruh osôb podľa odseku 5. Ak obvinený a poškodená žili v družskom pomere, samotné ukončenie spolužitia nevylúčilo úvahu o kvalifikácii podľa § 139 ods. 1 písm. c). Vec sa vrátila odvolaciemu súdu.
+
+*NS SR, rozsudok zo dňa 12. 10. 2016, [6Tdo/53/2016](https://www.nsud.sk/ws/opendata.php?getDecision&id=153621), ECLI:SK:NSSR:2016:2215010520.2.*
+
+**Spoločná domácnosť.** Pri kvalifikácii podľa § 201 ods. 2 súd použil osobitné vymedzenie blízkej osoby v odseku 5. Vychádzal zo spoločnej domácnosti obžalovaného a poškodenej. Pri konaní po dovŕšení jej pätnástich rokov sa samostatne zaoberal aj dozorom a odkázanosťou.
+
+*Okresný súd Levice, rozsudok zo dňa 15. 11. 2018, [4T/54/2016](https://obcan.justice.sk/content/public/item/ec9f137e-8b61-4c00-bd9a-179d28010b5d), ECLI:SK:OSLV:2018:4316010387.9.*
+
+**Vek a jeho význam pre kvalifikáciu.** Najvyšší súd odlíšil splnenie vekovej podmienky podľa odseku 3 od súvislosti požadovanej podľa § 139 ods. 2. Ani vedomosť o vyššom veku poškodenej sama nevyjadrovala, ako vek ovplyvnil rozhodnutie páchateľa.
+
+*NS SR, rozsudok zo dňa 6. 11. 2019, [3Tdo/30/2019](https://www.nsud.sk/ws/opendata.php?getDecision&id=128719), ECLI:SK:NSSR:2019:8518010066.1.*
+
+**Vek poškodenej a ďalšia podmienka kvalifikácie.** Najvyšší súd zaradil poškodenú medzi osoby vyššieho veku podľa odseku 3. Aj pri preukázanej vedomosti obvineného o jej veku osobitne skúmal, či vek podporil jeho rozhodnutie zmocniť sa retiazky.
+
+*NS SR, uznesenie zo dňa 4. 3. 2021, [5Tdo/5/2021](https://www.nsud.sk/ws/opendata.php?getDecision&id=122837), ECLI:SK:NSSR:2021:4217010863.1.*
+
+**Vek v čase vyhrážok.** Pri rozhodovaní o vydieraní vychádzal súd z vymedzenia dieťaťa v ods. 1. Rozhodujúci bol vek poškodenej v čase, keď ju bývalý partner nútil k návratu. Súd použil § 139 ods. 1 písm. a) v spojení s § 189 ods. 2 písm. b). Presný dátum narodenia je v zverejnenom výroku anonymizovaný.
+
+*Okresný súd Nové Zámky, rozsudok zo dňa 29. 5. 2019, [4T/114/2018](https://obcan.justice.sk/content/public/item/13f4dd9a-9b9f-47b7-b0b9-bd854bf08f27), ECLI:SK:OSNZ:2019:4418010898.7.*
+
+**Manželka ako blízka osoba.** Pri kvalifikácii útoku na manželku súd vychádzal priamo z jej postavenia podľa ods. 4. Cez § 139 ods. 1 písm. c) tento vzťah premietol do posúdenia pokusu vraždy na chránenej osobe podľa § 145 ods. 2 písm. c).
+
+*Okresný súd Banská Bystrica, rozsudok zo dňa 19. 1. 2017, [1Tk/4/2016](https://obcan.justice.sk/content/public/item/bce632d7-8b09-407e-adc7-425ec8e888b4), ECLI:SK:OSBB:2017:6116011011.2.*
+
+**Bývalá manželka pri nebezpečnom vyhrážaní.** Okresný súd pri § 360 ods. 2 vychádzal z rozšíreného okruhu blízkych osôb podľa ods. 5. Manželstvo už zaniklo, no poškodená bola bývalou manželkou obžalovaného a matkou spoločných detí. Význam tohto vzťahu súd skúmal aj pri hodnotení obavy vyvolanej hrozbou.
+
+*Okresný súd Nitra, rozsudok zo dňa 21. 6. 2017, [21T/97/2014](https://obcan.justice.sk/content/public/item/fc2b50e4-b148-4473-8241-8b6c2ca9d252), ECLI:SK:OSNR:2017:4114011078.14.*
+
+**Vek pri skoršom skutku.** Pri posudzovaní výnimky podľa § 438d vodič tvrdil, že sa skoršieho skutku dopustil ako osoba blízka veku mladistvých. Najvyšší súd porovnal jeho vek v deň tohto skutku s vymedzením v odseku 2. Vtedy mal už takmer 24 rokov, a teda prekročil hranicu 21 rokov. Súd preto odmietol skutkový predpoklad tejto námietky.
+
+*NS SR, uznesenie zo dňa 19. 7. 2018, [4Tdo/29/2017](https://www.nsud.sk/ws/opendata.php?getDecision&id=136023), ECLI:SK:NSSR:2018:1415010158.1.*
+
+**Znaky blízkeho vzťahu medzi partnermi.** Pri použití ods. 4 okresný súd vychádzal z dlhodobého spolužitia, partnerského vzťahu a dôvery obžalovaného voči partnerke prejavovanej pri nakladaní s peniazmi. Za rozhodujúce nepovažoval jednotlivé konflikty spojené s vykázaním partnerky z domácnosti, keďže spolužitie sa opakovane obnovilo.
+
+*Okresný súd Piešťany, rozsudok zo dňa 9. 8. 2016, [16T/57/2016](https://obcan.justice.sk/content/public/item/57e6a3be-35e8-4299-b1aa-4a39042bd4d8), ECLI:SK:OSPN:2016:2516010147.2.*
+
+**Posúdenie vzťahu k poškodenej.** Krajský súd sa pri preskúmaní námietky prokurátora stotožnil s okresným súdom. Ani z výpovedí obžalovaného, poškodenej a svedka podľa neho nevyplýval vzťah vyžadovaný vtedajším odsekom 5 na posúdenie poškodenej ako blízkej osoby.
+
+*Krajský súd v Trenčíne, rozsudok zo dňa 14. 1. 2016, [2To/169/2015](https://obcan.justice.sk/content/public/item/397adc9f-93fb-450c-ae74-c3490e9823ea), ECLI:SK:KSTN:2016:3115011166.2.*
 
 ### § 128 — Verejný činiteľ, vojak a ďalšie osobné pojmy
 
@@ -296,16 +635,57 @@ Odsek 2 samostatne definuje zahraničného verejného činiteľa (funkcionári c
 
 Odseky 5 až 7 definujú procesné statusy relevantné pre recidívu a jej dôsledky — postihnutého za obdobný čin (sankcia za priestupok alebo iný delikt), odsúdeného (právoplatné odsúdenie, ktoré nebolo zahladené) a potrestaného (odsúdený, ktorý trest celkom alebo sčasti vykonal, opäť s výhradou zahladenia). Odsek 8 upravuje dôležitú konštrukciu tzv. konkrétneho (špeciálneho) subjektu trestného činu — ak zákon vyžaduje osobitnú vlastnosť, spôsobilosť alebo postavenie páchateľa, môže byť páchateľom alebo spolupáchateľom len osoba s touto vlastnosťou (účastníkom môže byť aj osoba bez nej), pričom postačuje, ak požadovanú vlastnosť má právnická osoba, v mene ktorej páchateľ koná (tzv. konanie za iného). Odsek 9 stanovuje, že páchateľom alebo spolupáchateľom vojenského trestného činu (jedenásta hlava osobitnej časti) môže byť výlučne vojak v zmysle odseku 3 — ide o typický príklad trestného činu s konkrétnym subjektom.
 
-**Citácia z odôvodnenia NS SR (dolovaná, nekurátorská):**
+**Súvislosť so zverenou právomocou (§ 128 ods. 1).** Obvinený namietal, že samotná príslušnosť k Policajnému zboru nestačí. Najvyšší súd skúmal, aké úlohy mala hliadka a akými oprávneniami pri ich plnení disponovala. Z rozkazov a písomnej inštruktáže vyplynulo, že hliadka mala odhaľovať protiprávne konanie a v prípade jeho zistenia zasiahnuť. Policajt telefonicky upozornil na akciu osobu zo zoznamu, ktorý dostala aj jeho hliadka. Súd preto videl súvislosť medzi činom a konkrétnou právomocou a zodpovednosťou policajta.
 
-- *NS SR* ECLI ECLI:SK:NSSR:2021:8619010029.1, 2021-03-24
-  > „Vzhľadom na predchádzajúce odsúdenia a čiastočne vykonané nepodmienečné tresty odňatia slobody za zločiny lúpeže bolo správne pri kvalifikovaní konania obžalovaného použité aj ustanovenie § 47 ods. 2 Trestného zákona, Najvyšší súd dospel k nasledovnému záveru: Podľa § 128 ods. 7 Trestného poriadku: Potrestaným sa rozumie ten odsúdený, ktorý celkom alebo sčasti vykonal súdom uložený trest."
-- *NS SR* ECLI ECLI:SK:NSSR:2021:4021200018.1, 2021-05-12
-  > „z trestného činu ťažkej krádeže podľa § 127, § 128 ods. 1 č. 5 Trestného zákona Rakúskej republiky, v bode II."
-- *NS SR* ECLI ECLI:SK:NSSR:2021:4419010433.1, 2021-01-26
-  > „bol rozsudkom Okresného súdu Nové Zámky zo 4. mája 2011, sp. zn. 1T/34/2011 uložený podmienečný trest odňatia slobody, 13. novembra 2012 mu bol nariadený výkon tohto trestu, ktorý napokon vykonal v ústave na výkon trestu s maximálnym stupňom stráženia, pričom rozhodujúcim pre posúdenie naplnenia podmienok pre uloženie trestu podľa § 47 ods. 2 Trestného zákona nie je podľa názoru prokurátora, povaha odsúdenia, ale povaha potrestania, pričom podľa § 128 ods. 7 Trestného zákona, sa potrestaným rozumie ten odsúdený, ktorý celkom alebo sčasti vykonal súdom uložený trest."
-- *NS SR* ECLI ECLI:SK:NSSR:2020:7217010646.1, 2020-03-31
-  > „Verejným činiteľom, ktorý jediný môže byť páchateľom trestného činu zneužívania právomoci verejného činiteľa podľa § 326 Trestného zákona, sa v zmysle zákonnej definície vymedzenej v § 128 ods. 1 Trestného zákona rozumie okrem iných aj osoba v služobnom pomere, ak sa podieľa na plnení úloh spoločnosti a štátu a používa pritom právomoc, ktorá jej bola v rámci zodpovednosti za plnenie týchto úloh zverená, pričom pre trestnú zodpovednosť verejného činiteľa sa podľa jednotlivých ustanovení Trestného zákona vyžaduje, aby trestný čin bol spáchaný v súvislosti s jeho právomocou a zodpovednosťou."
+*NS SR, uznesenie zo dňa 5. 2. 2014, [3Tdo/4/2014](https://www.nsud.sk/ws/opendata.php?getDecision&id=169321), ECLI:SK:NSSR:2014:2510010497.1.*
+
+**Osobitné postavenie dlžníka pri konaní za spoločnosť.** Dlžníkom bola obchodná spoločnosť. Podľa Najvyššieho súdu mohla byť páchateľkou poškodzovania vlastného veriteľa fyzická osoba, ktorá v mene spoločnosti disponovala jej majetkom. Pri rozlíšení páchateľa a účastníka súd upozornil, že pri účastníctve sa osobitná vlastnosť dlžníka nevyžaduje.
+
+*NS SR, rozsudok zo dňa 17. 7. 2019, [6Tdo/26/2019](https://www.nsud.sk/ws/opendata.php?getDecision&id=130198), ECLI:SK:NSSR:2019:4112010481.1.*
+
+**Osobitné postavenie páchateľa a totožnosť dlžníka.** Najvyšší súd pri odkaze na odsek 8 odlíšil dve otázky. Za konanie v mene spoločnosti mohla jej štatutárna zástupkyňa niesť trestnú zodpovednosť za neodvedenie a nezaplatenie poistného. Z toho však nevyplývalo, že sa sama stala dlžníčkou Sociálnej poisťovne namiesto spoločnosti.
+
+*NS SR, rozsudok zo dňa 28. 3. 2018, [3Tdo/9/2017](https://www.nsud.sk/ws/opendata.php?getDecision&id=138948), ECLI:SK:NSSR:2018:4214010220.1.*
+
+**Postavenie inšpektora práce pri kontrole.** Odvolací súd akceptoval záver o konaní inšpektora ako verejného činiteľa. Poukázal na zistenia prvostupňového súdu o jeho právomociach pri nariaďovaní nápravy a sankcionovaní kontrolovaného subjektu. Keďže odvolanie túto časť rozsudku nenapadlo, odkázal na príslušné pasáže jeho odôvodnenia.
+
+*NS SR, uznesenie zo dňa 21. 1. 2015, [3To/5/2014](https://www.nsud.sk/ws/opendata.php?getDecision&id=165171), ECLI:SK:NSSR:2015:9513100045.1.*
+
+**Rozhodovanie o zásahu do práv odsúdeného.** Pri posúdení postavenia verejného činiteľa podľa odseku 1 skúmal najvyšší súd popri služobnom zaradení aj to, akú právomoc príslušník zboru pri skutku použil. Príslušník rozhoduje o použití donucovacích prostriedkov a môže splnenie pokynu vynútiť. Keď počas služby použil voči odsúdenému fyzické násilie bez zákonného podkladu, sám tým rozhodol o zásahu do jeho práv. Práve táto súvislosť s výkonom právomoci odlišovala vec od porušenia služobných povinností spočívajúceho v poskytovaní informácií o policajných akciách.
+
+*NS SR, uznesenie zo dňa 31. 3. 2020, [2Tdo/51/2019](https://www.nsud.sk/ws/opendata.php?getDecision&id=126997), ECLI:SK:NSSR:2020:7217010646.1.*
+
+**Riaditeľ štátneho podniku a znak verejného činiteľa.** Riaditeľ pri predlžovaní nájmu a kontrole jeho podmienok obstarával vec všeobecného záujmu. Súd samostatne posúdil jeho postavenie a uzavrel, že v tejto veci nebol verejným činiteľom. Použil preto § 329 ods. 1 a vylúčil odsek 2.
+
+*NS SR, rozsudok zo dňa 19. 1. 2016, [2To/13/2014](https://www.nsud.sk/ws/opendata.php?getDecision&id=160542), ECLI:SK:NSSR:2016:9513100142.1.*
+
+**Ochrana policajtov pri výkone kontroly.** Krajský súd spojil ochranu príslušníkov hliadky podľa odseku 1 s tým, že pri plnení úloh spoločnosti a štátu používali zverenú právomoc. Za záujem chránený v tejto veci podľa § 323 označil nerušený výkon ich právomoci.
+
+*Krajský súd v Nitre, rozsudok zo dňa 23. 5. 2019, [4To/25/2019](https://obcan.justice.sk/content/public/item/82e1e101-1eb4-415d-b470-713f982ada9f), ECLI:SK:KSNR:2019:4316010004.5.*
+
+**Súvislosť útoku s výkonom právomoci.** Pri použití § 323 súd vychádzal z toho, že napadnutí príslušníci Policajného zboru vykonávali službu, jeden pri predvádzaní osoby a druhá pri zisťovaní totožnosti. Rovnošaty a poučenie podporili záver, že obžalovaná vedela, kto voči nej zakročuje.
+
+*Okresný súd Prievidza, rozsudok zo dňa 2. 12. 2014, [1T/111/2014](https://obcan.justice.sk/content/public/item/9ca3a619-b28f-4e0f-bda5-c96651f810bc), ECLI:SK:OSPD:2014:3814010384.2.*
+
+**Ochrana viazaná na činnosť verejného činiteľa.** V uznesení o zrušení oslobodzujúceho rozsudku krajský súd vysvetlil, že samotná osoba poškodeného ochranu nezakladá. Pri novom prejednaní mal okresný súd posúdiť, či násilie smerovalo k ovplyvneniu výkonu právomoci alebo bolo reakciou na jej výkon. O vine krajský súd týmto uznesením nerozhodol.
+
+*Krajský súd v Banskej Bystrici, uznesenie zo dňa 29. 6. 2016, [3To/56/2016](https://obcan.justice.sk/content/public/item/3c7cdea5-b1bf-451e-8393-df1e98235879), ECLI:SK:KSBB:2016:6413010192.1.*
+
+**Kto vykonával právomoc pri vybavovaní žiadosti.** Špecializovaný trestný súd odlíšil širšie obstarávanie veci všeobecného záujmu od výkonu právomoci. U odbornej radkyne zistil aj druhý znak. Sama vypracovala rozhodnutie vo veci samej, ktoré nadriadení iba podpísali. Tento záver obstál aj v odvolacom konaní vedenom pod sp. zn. 5To/12/2020.
+
+*Špecializovaný trestný súd, rozsudok zo dňa 4. 8. 2020, [3T/40/2019](https://obcan.justice.sk/content/public/item/0a53f8f1-317f-4141-9e67-f10e03125eec), ECLI:SK:SSPK:2020:9519100296.5.*
+
+**Podpis nadriadeného a obsah rozhodnutia.** Odvolací súd skúmal, kto mal v konkrétnom konaní oprávnenie vypracovať rozhodnutie. Pracovníčka okresného úradu sama vypracovala aj rozhodnutie z 18. mája 2017. Súd preto odmietol námietku založenú na chýbajúcom podpise pracovníčky. Samotné zhromažďovanie podkladov by nevystihovalo jej úlohu.
+
+*NS SR, rozhodnutie zo dňa 10. 6. 2021, [5To/12/2020](https://www.nsud.sk/ws/opendata.php?getDecision&id=172452), ECLI:SK:NSSR:2021:9519100296.1.*
+
+**Konanie za dlžníka.** Dlžníkom bola spoločnosť s ručením obmedzeným. Pri posudzovaní osobitného postavenia páchateľa podľa § 240 vychádzal najvyšší súd z poslednej vety vtedajšieho odseku 8. Postavenie dlžníka mala spoločnosť, v ktorej mene konal jej jediný konateľ. Na účely posúdenia totožnosti nárokov však súd spoločnosť a konateľa rozlíšil.
+
+*NS SR, uznesenie zo dňa 10. 12. 2015, [2Tdo/72/2015](https://www.nsud.sk/ws/opendata.php?getDecision&id=161179), ECLI:SK:NSSR:2015:6312010492.1.*
+
+**V akom postavení rečník vystupoval.** Pri použití § 423 ods. 2 písm. c) v znení účinnom do konca roka 2016 Špecializovaný trestný súd zisťoval aj súvis prejavu s právomocou a zodpovednosťou poslanca. Vychádzal z listín preukazujúcich, že v živej rozhlasovej debate vystúpil ako poslanec a člen parlamentného výboru pre ľudské práva, národnostné menšiny a rodovú rovnosť.
+
+*Špecializovaný trestný súd, rozsudok zo dňa 16. 4. 2018, [4T/36/2017](https://obcan.justice.sk/content/public/item/7f9963eb-6a2b-4439-a9c6-d7cfa21b6eaa), ECLI:SK:SSPK:2018:9517100238.4.*
 
 ### § 129 — Skupina osôb a organizácia
 
@@ -341,16 +721,29 @@ Zločinecká skupina (odsek 4) predstavuje kvalitatívne vyšší stupeň organi
 
 Odseky 6 a 7 samostatne definujú dve formy trestnej súčinnosti so zločineckou alebo teroristickou skupinou, ktoré tvoria samostatné skutkové podstaty v osobitnej časti: činnosť pre takú skupinu (úmyselná účasť v skupine alebo iné úmyselné konanie smerujúce k zachovaniu jej existencie alebo k spáchaniu jej trestných činov) a podpora takej skupiny (úmyselné poskytnutie finančných či iných prostriedkov, služieb, súčinnosti alebo vytváranie iných podmienok na jej založenie, zachovanie alebo na spáchanie jej trestných činov). Rozlíšenie medzi činnosťou a podporou spočíva v tom, že činnosť predpokladá určitú mieru vlastnej účasti v skupine, zatiaľ čo podpora môže prichádzať aj zvonka (napr. financovanie osobou, ktorá sama nie je členom skupiny).
 
-**Citácia z odôvodnenia NS SR (dolovaná, nekurátorská):**
+**Od spolupáchateľstva k organizovanej skupine (§ 129 ods. 2).** Pri príprave lúpeže Najvyšší súd skúmal, čo spájalo tri osoby okrem spoločného zámeru. Jedna mala zabezpečiť vybavenie, ďalšia napadnúť pracovníka bezpečnostnej služby a tretia previezť hotovosť. Súd prihliadol aj na plán úniku. Vopred rozdelené úlohy, plánovitosť a koordinácia podľa súdu zvyšovali pravdepodobnosť úspechu. Práve súčasné naplnenie týchto znakov odlišovalo organizovanú skupinu od menej závažnej súčinnosti.
 
-- *NS SR* ECLI ECLI:SK:NSSR:2018:9514100138.10, 2018-12-10
-  > „Najvyšší súd dodáva, že vzhľadom k účelu založenia zločineckej skupiny, ktorým bolo získavanie (prostredníctvom trestnej činnosti) finančnej výhody, s čím Trestný zákon definične (§ 129 ods. 4 Tr. zák.) výslovne (aj keď nie výlučne) počíta, je touto legislatívnou konštrukciou v popísanej situácii predznamenaný vzťah špeciality kvalifikácie podľa § 296 Tr. zák. V rozhodnutí súdu prvého stupňa je teda náležite zistená podoba skutku zodpovedajúcemu bodu 1 obžaloby a táto je aj správne právne kvalifikovaná."
-- *NS SR* ECLI ECLI:SK:NSSR:2019:6114010390.1, 2019-05-15
-  > „Podľa § 129 ods. 2 Trestného zákona organizovanou skupinou sa na účely tohto zákona rozumie spolčenie najmenej troch osôb na účel spáchania trestného činu, s určitou deľbou určených úloh medzi jednotlivými členmi skupiny, ktorej činnosť sa v dôsledku toho vyznačuje plánovitosťou a koordinovanosťou, čo zvyšuje pravdepodobnosť úspešného spáchania trestného činu."
-- *NS SR* sp. zn. 3Tdo/8/2018, 2019-05-15
-  > „Podľa § 129 ods. 2 Trestného zákona organizovanou skupinou sa na účely tohto zákona rozumie spolčenie najmenej troch osôb na účel spáchania trestného činu, s určitou deľbou určených úloh medzi jednotlivými členmi skupiny, ktorej činnosť sa v dôsledku toho vyznačuje plánovitosťou a koordinovanosťou, čo zvyšuje pravdepodobnosť úspešného spáchania trestného činu."
-- *NS SR* ECLI ECLI:SK:NSSR:2018:9515100127.1, 2018-11-26
-  > „pre nesprávne právne posúdenie skutkových zistení porušením Trestného zákona podľa § 129 ods. 2 Tr. zák. Podané odvolanie odôvodnil prokurátor podaním zo 17. októbra 2017, doručeným Špecializovanému trestnému súdu 19. októbra 2017, v ktorom vo vzťahu k oslobodzujúcej časti rozsudku týkajúceho sa obžalovaného Ing."
+*NS SR, uznesenie zo dňa 22. 1. 2020, [3Tdo/33/2019](https://www.nsud.sk/ws/opendata.php?getDecision&id=127747), ECLI:SK:NSSR:2020:4113011413.1.*
+
+**Čo musí preukázať obžaloba pri organizovanej skupine.** Najvyšší súd skúmal, či sa najmenej tri osoby spolčili na spáchanie trestného činu a či deľba úloh viedla k plánovitému a koordinovanému postupu zvyšujúcemu pravdepodobnosť úspechu. Výpovede neobjasnili, kto činnosť riadil, aké úlohy mali jednotliví obvinení ani kto a ako skutok naplánoval. Prepojenie spoločností umožňovalo podľa súdu nanajvýš hypotézu o takejto organizácii. Dôkazné bremeno pripísal prokurátorovi.
+
+*NS SR, rozsudok zo dňa 15. 5. 2019, [3Tdo/8/2018](https://www.nsud.sk/ws/opendata.php?getDecision&id=131139), ECLI:SK:NSSR:2019:6114010390.1.*
+
+**Dôkazy o štruktúre skupiny.** Súd vychádzal zo svedeckých výpovedí o prevzatí vedenia regionálnej podskupiny a o vzťahoch medzi jej členmi. Hierarchiu dokladal aj spôsob rozdeľovania výnosov. Členovia na nižšej úrovni odvádzali vedúcemu podskupiny pätinu zisku a ten peniaze odovzdával vyššie postaveným členom.
+
+*NS SR, uznesenie zo dňa 27. 3. 2014, [5To/11/2013](https://www.nsud.sk/ws/opendata.php?getDecision&id=170657), ECLI:SK:NSSR:2014:9513100009.1.*
+
+**Rozdelenie úloh pri útokoch na bankomaty.** Okresný súd identifikoval osoby zabezpečujúce výber objektov, náradie, rezanie bankomatov aj stráženie s vysielačkami. Zohľadnil plánovanie, koordináciu a rozdelenie zisku. Pri vlámaní do čerpacej stanice posúdil organizovanosť osobitne a rovnaký stupeň koordinácie nezistil.
+
+*Okresný súd Banská Bystrica, rozsudok zo dňa 26. 10. 2015, [4T/66/2012](https://obcan.justice.sk/content/public/item/c4432daa-5ec7-4a3e-83d5-5c0517b696bf), ECLI:SK:OSBB:2015:6112010674.3.*
+
+**Skutkový podklad záveru o organizovanej skupine.** Ústavný súd v bodoch 80 až 84 akceptoval aj stručné odôvodnenie odkazujúce na opis skutku. Príprava nástrojov, rozdelenie úloh medzi osoby, ktoré strážili, a ostatných páchateľov i nadväznosť úkonov svedčili o plánovaní a koordinácii. Z opisu bolo zrejmé, v čom spolupráca presahovala spontánne konanie viacerých osôb.
+
+*Ústavný súd SR, nález zo dňa 2. 4. 2020, [I. ÚS 519/2019](https://www.ustavnysud.sk/docDownload/cb73cb54-acc7-48ed-ae9a-4bbdf997c713).*
+
+**Miera organizovanosti pri manipulácii zákazky.** Špecializovaný trestný súd v tejto veci nepovažoval počet osôb, plánovanie a rozdelenie úloh za dostatočný podklad na záver o organizovanej skupine. Pri hodnotení spolupráce zohľadnil, že išlo o príležitostné spojenie pri jednorazovej machinácii. Chýbala mu preukázaná špecializácia pri pravidelnej dlhšej činnosti. Skutok posúdil ako spolupáchateľstvo.
+
+*Špecializovaný trestný súd, rozsudok zo dňa 16. 5. 2019, [4T/27/2015](https://obcan.justice.sk/content/public/item/b63e3ace-c910-4f05-8ef2-a7c2f90aef0c), ECLI:SK:SSPK:2019:9515100127.16.*
 
 ### § 130 — Vec
 
@@ -412,16 +805,41 @@ Odsek 3 definuje zverenú vec (vec vo vlastníctve inej osoby, ktorú má pácha
 
 Odseky 7 a 8 definujú extrémistický materiál — písomné, grafické, obrazové, zvukové alebo obrazovo-zvukové vyhotovenie textov, symbolov, programov a ideológií hnutí potláčajúcich ľudské práva a slobody, materiálov podnecujúcich nenávisť a diskrimináciu z dôvodu rasy, národnosti či náboženstva, a materiálov ospravedlňujúcich genocídium a vojnové zločiny (s podmienkou existencie právoplatného odsúdenia zodpovedajúceho medzinárodného alebo slovenského súdu). Odsek 8 obsahuje dôležitú výnimku pre vzdelávacie, zberateľské a výskumné účely, ktorá chráni akademickú a historickú prácu s takýmto materiálom pred kriminalizáciou. Odsek 9 napokon definuje výnos z trestnej činnosti — nielen priamo získanú vec, ale aj odmenu za trestný čin, vec nadobudnutú (hoci len sčasti) za takú vec, vec, na ktorú bola taká vec premenená, a plody a úžitky z nej — táto široká reťazová definícia je základom pre postih legalizácie výnosu z trestnej činnosti (tzv. „prania špinavých peňazí").
 
-**Citácia z odôvodnenia NS SR (dolovaná, nekurátorská):**
+**Kvalita zaistenej látky a počet dávok.** Pri posudzovaní sušenej konopy Najvyšší súd vysvetlil význam koncentrácie THC pre ods. 5. Bez dostatočného množstva účinnej látky by materiál nebol spôsobilý nepriaznivo ovplyvniť psychiku človeka. Od tejto otázky odlíšil určenie počtu obvykle jednorazových dávok podľa vtedajšieho § 135. Odhad počtu dávok v znaleckom posudku označil za zovšeobecnenie štatistických údajov.
 
-- *NS SR* ECLI ECLI:SK:NSSR:2021:8117010989.1, 2021-05-18
-  > „Podľa § 130 ods. 3 Trestného zákona zverenou vecou sa na účely tohto zákona rozumie vec vo vlastníctve inej osoby, ktorú má páchateľ na základe zmluvy v oprávnenom užívaní alebo z dôvodov plnenia určitých úloh podľa dispozície jej vlastníka v držbe so záväzkom použiť ju len na dohodnutý účel alebo za dohodnutých podmienok ju vlastníkovi vrátiť."
-- *NS SR* ECLI ECLI:SK:NSSR:2019:2315010074.1, 2019-06-26
-  > „V tejto súvislosti dovolací súd konštatuje, že zistenie samotnej koncentrácie THC v zaistenom materiáli má nanajvýš význam z hľadiska § 130 ods. 5 Trestného zákona, nakoľko ak zaistená droga nemá požadovanú kvalitu (množstvo účinnej látky) nepôjde o látku schopnú nepriaznivo ovplyvniť psychiku človeka a nepôjde tak o návykovú látku v zmysle tohto ustanovenia."
-- *NS SR* sp. zn. 4Tdo/26/2019, 2019-06-26
-  > „V tejto súvislosti dovolací súd konštatuje, že zistenie samotnej koncentrácie THC v zaistenom materiáli má nanajvýš význam z hľadiska § 130 ods. 5 Trestného zákona, nakoľko ak zaistená droga nemá požadovanú kvalitu (množstvo účinnej látky) nepôjde o látku schopnú nepriaznivo ovplyvniť psychiku človeka a nepôjde tak o návykovú látku v zmysle tohto ustanovenia."
-- *NS SR* ECLI ECLI:SK:NSSR:2019:4315010228.1, 2019-04-24
-  > „Podľa § 130 ods. 3 Trestného zákona zverenou vecou sa na účely tohto zákona rozumie vec vo vlastníctve inej osoby, ktorú má páchateľ na základe zmluvy v oprávnenom užívaní alebo z dôvodov plnenia určitých úloh podľa dispozície jej vlastníka v držbe so záväzkom použiť ju len na dohodnutý účel alebo za dohodnutých podmienok ju vlastníkovi vrátiť."
+*NS SR, uznesenie zo dňa 26. 6. 2019, [4Tdo/26/2019](https://www.nsud.sk/ws/opendata.php?getDecision&id=130380), ECLI:SK:NSSR:2019:2315010074.1.*
+
+**Peniaze pripísané na účet v roku 2008.** Podľa Najvyššieho súdu definícia veci účinná pri chybnom bankovom prevode 24. novembra 2008 nezahŕňala peňažné prostriedky na účte. Súd ju porovnal so znením účinným od 1. januára 2016, ktoré ich výslovne uvádzalo v odseku 1 písm. d). Rozdiel mal priamy význam pre posúdenie zatajenia veci, pri ktorom musel byť preukázaný aj zákonom vyžadovaný predmet útoku.
+
+*NS SR, uznesenie zo dňa 24. 1. 2018, [3Tdo/37/2017](https://www.nsud.sk/ws/opendata.php?getDecision&id=140364), ECLI:SK:NSSR:2018:2214010127.1.*
+
+**Účel zverenia a následné prisvojenie.** Spoločnosť zverila vodičovi hotovosť a platobnú kartu na úhradu prevádzkových nákladov vozidla. Pri posúdení prisvojenia podľa odseku 4 súd vychádzal z toho, že vodič si ponechal tak zverenú hotovosť, ako aj peniaze vybrané z účtu spoločnosti. Použil ich na vlastnú potrebu, riadne ich nevyúčtoval ani nevrátil.
+
+*NS SR, uznesenie zo dňa 24. 4. 2019, [4Tdo/38/2018](https://www.nsud.sk/ws/opendata.php?getDecision&id=131495), ECLI:SK:NSSR:2019:4315010228.1.*
+
+**Prisvojenie veci a rozsah nakladania s ňou.** Pri výklade odseku 4 súd odlíšil zámer vozidlo iba užívať od úmyslu nakladať s ním ako s vlastným. Tento rozdiel ilustroval na práve vec držať, užívať a disponovať ňou. Keď obvinený po výpovedi leasingovej zmluvy prenechal vozidlo ďalšej spoločnosti, podľa súdu vykonal aj oprávnenie rozhodovať o dispozícii s ním.
+
+*NS SR, uznesenie zo dňa 23. 5. 2019, [2Tdo/12/2019](https://www.nsud.sk/ws/opendata.php?getDecision&id=131151), ECLI:SK:NSSR:2019:1216010139.1.*
+
+**Účel zverenia založeného vozidla.** Najvyšší súd vychádzal z toho, že automobil bol spoločnosti zverený na zabezpečenie pôžičky. Pri posúdení konania jej konateľa porovnal tento účel s tým, ako konateľ použil splnomocnenie ešte pred splatnosťou pohľadávky. Zmenu evidencie držiteľa v rozpore s podmienkami zverenia v okolnostiach prípadu vyhodnotil ako prisvojenie cudzej veci.
+
+*NS SR, uznesenie zo dňa 18. 5. 2021, [4Tdo/2/2021](https://www.nsud.sk/ws/opendata.php?getDecision&id=172039), ECLI:SK:NSSR:2021:8117010989.1.*
+
+**Hotovosť pri rozlišovaní veci a majetku.** V úvahe o rozsahu majetku najvyšší súd zaradil hotovosť medzi veci tvoriace súhrn aktív páchateľa. Tento záver nenahrádzal dokazovanie, či konkrétne zaistené peniaze patrili obžalovanému.
+
+*NS SR, rozsudok zo dňa 22. 1. 2020, [3To/5/2019](https://www.nsud.sk/ws/opendata.php?getDecision&id=127696), ECLI:SK:NSSR:2020:9519100047.2.*
+
+**Hotovosť ako predmet zhabania.** Pri sume 3 500 eur súd vyšiel z vymedzenia veci podľa odsekov 1 a 2. Ďalej skúmal konkrétne použitie peňazí na čin podľa § 60 ods. 1 písm. a) a to, či už bol uložený trest prepadnutia veci. Vlastníctvo hotovosti posudzoval samostatne.
+
+*Špecializovaný trestný súd, uznesenie zo dňa 10. 12. 2015, [2Nt/3/2015](https://obcan.justice.sk/content/public/item/8c38a230-e8f0-4ed2-9dbf-f0775a4fadec), ECLI:SK:SSPK:2015:9515100213.2.*
+
+**Plodiny na prenajatej pôde.** Okresný súd posudzoval vysadené plodiny ako vec a skúmal vzťah poškodeného k samotným porastom. Z nájomných zmlúv a svedeckých výpovedí zistil, že poškodený polia užíval, plodiny vysadil a obhospodaroval. Vlastníci pozemkov si na porasty neuplatnili nárok.
+
+*Okresný súd Nitra, rozsudok zo dňa 17. 4. 2019, [2T/35/2014](https://obcan.justice.sk/content/public/item/b679699a-d141-446d-91b8-06e5773ab54c), ECLI:SK:OSNR:2019:4114010373.16.*
+
+**Spôsobilosť ovplyvniť psychiku.** V rozhodnutí z roku 2019 najvyšší súd vysvetlil význam koncentrácie účinnej látky pre posúdenie vlastností zaisteného materiálu podľa odseku 5. Nedostatočný obsah účinnej látky mohol vylúčiť schopnosť materiálu nepriaznivo ovplyvniť psychiku. Výpočet počtu dávok podľa vtedajšieho § 135 riešil súd samostatne.
+
+*NS SR, uznesenie zo dňa 20. 3. 2019, [3Tdo/83/2018](https://www.nsud.sk/ws/opendata.php?getDecision&id=131931), ECLI:SK:NSSR:2019:1517010244.1.*
 
 ### § 131 — Vec všeobecného záujmu, úplatok a súvisiace pojmy
 
@@ -447,16 +865,57 @@ Odseky 3 a 4 sú kľúčové pre celú skupinu korupčných trestných činov. �
 
 Odsek 5 definuje verejnú listinu (písomnosť vydaná orgánom verejnej moci, ktorá zakladá, mení či ruší práva a povinnosti alebo osvedčuje ich vznik, zmenu či zánik, totožnosť, stav, vlastnosti alebo spôsobilosť osoby či veci) — kľúčový pojem pre trestné činy falšovania verejných listín. Odsek 6 definuje platobný prostriedok mimoriadne technologicky neutrálne (nehmotné aj hmotné chránené zariadenie, predmet, záznam alebo ich kombinácia vrátane platobnej karty), ktorý umožňuje prevod peňazí, elektronických peňazí alebo kryptoaktív — táto definícia výslovne zahŕňa aj kryptoaktíva, čo reflektuje potrebu postihu modernej platobnej a kybernetickej kriminality.
 
-**Citácia z odôvodnenia NS SR (dolovaná, nekurátorská):**
+**Presah záujmov zmluvných strán.** Pri hodnotení všeobecného záujmu súdy skúmali, na čo prenajaté pozemky slúžili a čo mohol štátny podnik kontrolovať. Podmienky nájmu premietali požiadavky na bezpečnú likvidáciu banských diel. Kontrola týchto podmienok a predlžovanie nájmu mali preto význam aj pre ochranu osôb mimo zmluvného vzťahu. Ďalším hľadiskom bolo nakladanie s majetkom štátu.
 
-- *NS SR* ECLI ECLI:SK:NSSR:2021:9519100161.3, 2021-03-03
-  > „Podľa § 131 ods. 1 Trestného zákona, vecou všeobecného záujmu sa na účely tohto zákona rozumie záujem presahujúci rámec individuálnych práv a záujmov jednotlivca, ktorý je dôležitý z hľadiska záujmov spoločnosti."
-- *NS SR* ECLI ECLI:SK:NSSR:2020:9514100084.4, 2020-07-22
-  > „Dovolací súd preto vo výrokovej časti svojho rozhodnutia okrem iného konštatoval porušenie ustanovenia § 131 ods. 1 Tr. zák. (definujúceho vec všeobecného záujmu pre účely Trestného zákona) v prospech obvineného."
-- *NS SR* ECLI ECLI:SK:NSSR:2020:9519100005.1, 2020-05-20
-  > „Podľa § 131 ods. 3 Trestného zákona sa úplatkom na účely tohto zákona rozumie vec, alebo iné plnenie majetkovej alebo nemajetkovej povahy, na ktoré nie je právny nárok."
-- *NS SR* ECLI ECLI:SK:NSSR:2020:9519100043.1, 2020-01-22
-  > „H., čo podčiarkuje vyššie uvedenú argumentáciu prokurátora vo vzťahu k naplneniu pojmu podľa § 131 ods. 1 Trestného zákona, nakoľko práve poľnohospodárska pôda slúži napríklad k produkcii potravín, krmív a i."
+*NS SR, uznesenie zo dňa 14. 5. 2018, [1TdoV/6/2017](https://www.nsud.sk/ws/opendata.php?getDecision&id=137626), ECLI:SK:NSSR:2018:9513100142.1.*
+
+**Inšpekcia práce ako obstarávanie veci všeobecného záujmu.** Žiadosť o peniaze a ich prevzatie súd spojil s výkonom kontroly dodržiavania predpisov v doprave. Pri posúdení znaku obstarávania veci všeobecného záujmu podľa odseku 1 Najvyšší súd výslovne odkázal na stranu 14 prvostupňového rozsudku. Vlastný rozbor v odvolacom rozhodnutí sústredil na tvrdenie o pôžičke.
+
+*NS SR, uznesenie zo dňa 21. 1. 2015, [3To/5/2014](https://www.nsud.sk/ws/opendata.php?getDecision&id=165171), ECLI:SK:NSSR:2015:9513100045.1.*
+
+**Čo bolo preukázané o odovzdanom predmete.** Kamera nezachytila predmet vkladaný do chladničky a zvuk skla mohol pochádzať aj z už uložených fliaš. Prvostupňový súd preto vypustil z opisu skutku tvrdenie obžaloby o fľaši alkoholu. Z komunikácie s inštruktormi a okolností vydania povolenia však vyvodil, že išlo o odmenu za obídenie výcviku. Tento záver o úplatku obstál aj v odvolacom konaní 6To/11/2019.
+
+*Špecializovaný trestný súd, rozsudok zo dňa 25. 9. 2019, [4T/20/2019](https://obcan.justice.sk/content/public/item/194ba205-298c-4762-b3f6-dc682cefa20d), ECLI:SK:SSPK:2019:9519100161.3.*
+
+**Účel odovzdanej veci a všeobecný záujem.** Podľa najvyššieho súdu na posúdenie veci ako úplatku podľa odseku 3 v tomto prípade postačovalo zistenie, že bola poskytnutá ako odmena za vydanie potvrdenia bez riadneho výcviku, hoci sa ju nepodarilo presne identifikovať. Všeobecný záujem na riadnom výcviku vodičov služobných vozidiel vyplýval aj z toho, že vozidlá často využívajú právo prednostnej jazdy.
+
+*NS SR, rozsudok zo dňa 3. 3. 2021, [6To/11/2019](https://www.nsud.sk/ws/opendata.php?getDecision&id=122825), ECLI:SK:NSSR:2021:9519100161.3.*
+
+**Užšie posúdenie na prvom stupni.** Súd uznal spoločenský význam bezpečného odstránenia následkov banskej činnosti. Keďže práce vykonávala súkromná spoločnosť na vlastnú zodpovednosť a odborné pochybenia sa nezistili, spojil úplatky iba s obchodným vzťahom. Odvolací súd tento záver odmietol a rozsudok voči príjemcovi zrušil v konaní 2To/13/2014.
+
+*Špecializovaný trestný súd, rozsudok zo dňa 31. 7. 2014, [1T/23/2013](https://obcan.justice.sk/content/public/item/4ed55d9b-5bf2-4baa-b97e-f9dfe60f4040), ECLI:SK:SSPK:2014:9513100142.3.*
+
+**Kontrola aj bez zisteného porušenia technických pravidiel.** Odvolací súd prijal argument prokurátora, že zmluva umožňovala kontrolovať aj zabezpečenie ústí štôlní pred vstupom nepovolaných osôb. Zápisnice z kontrolných dní dokladali výkon tejto kontroly. Význam nájmu pre bezpečnosť osôb tak vyplýval zo samotného obsahu a plnenia zmluvy.
+
+*NS SR, rozsudok zo dňa 19. 1. 2016, [2To/13/2014](https://www.nsud.sk/ws/opendata.php?getDecision&id=160542), ECLI:SK:NSSR:2016:9513100142.1.*
+
+**Výcvik vodičov ako vec všeobecného záujmu.** Špecializovaný trestný súd poukázal na bezpečnostný význam pravidelného výcviku a preverovania vodičov služobných vozidiel s právom prednostnej jazdy. Pri posúdení úplatku zdôraznil, že pracovník výcvikového zariadenia nemal právny nárok na vec odovzdanú v súvislosti s vydaním povolenia.
+
+*Špecializovaný trestný súd, rozsudok zo dňa 18. 9. 2019, [3T/20/2019](https://obcan.justice.sk/content/public/item/36a75271-221b-471c-a5a0-c1d1ae7c647f), ECLI:SK:SSPK:2019:9519100165.5.*
+
+**Služobná informácia ako vec všeobecného záujmu.** Policajt za prisľúbenú odmenu získal od kolegu z iného obvodu údaje o zadržaní a oznámil ich nepovolanej osobe. Pri vedomí možnosti ich zneužitia išlo podľa právneho názoru, ktorým bol odvolací súd viazaný, o zásah do záujmov presahujúcich individuálny záujem jednotlivca.
+
+*NS SR, rozsudok zo dňa 22. 7. 2020, [6To/10/2016](https://www.nsud.sk/ws/opendata.php?getDecision&id=124122), ECLI:SK:NSSR:2020:9514100084.4.*
+
+**Výhoda pre inú osobu.** Advokátka podmieňovala vybavenie zastavenia trestného stíhania tým, že klientka predá pozemky v prospech iných osôb. Pri posúdení neoprávnenej výhody najvyšší súd prihliadol na záujem kupujúcich aj na snahu advokátky upevniť si vzťahy. Záver o úplatku neviazal na konkrétny finančný príjem advokátky.
+
+*NS SR, uznesenie zo dňa 20. 5. 2020, [3To/7/2019](https://www.nsud.sk/ws/opendata.php?getDecision&id=126296), ECLI:SK:NSSR:2020:9519100005.1.*
+
+**Plnenie bez právneho nároku a jeho súvislosť s činnosťou príjemcu.** Súd po vrátení veci rozlíšil dve otázky. Inšpektori nemali právny nárok na kávu, ale nepreukázalo sa, že ju obžalovaný poskytol za vydanie povolenia bez školenia a testu. V tejto veci tak samotné odovzdanie veci bez právneho nároku nepostačovalo na záver o naplnení § 333 ods. 1.
+
+*Špecializovaný trestný súd, rozsudok zo dňa 28. 7. 2020, [4T/27/2019](https://obcan.justice.sk/content/public/item/5b4148c4-c502-4f29-b459-9c05e11c055d), ECLI:SK:SSPK:2020:9519100212.3.*
+
+**Predmet všeobecného záujmu pri školení vodičov.** Najvyšší súd ho videl v riadnom absolvovaní školenia a overení vedomostí podľa predpisov. Samotné dohodnutie iného termínu odlíšil od obídenia požiadaviek na získanie povolenia. V odôvodnení je pri definícii veci všeobecného záujmu uvedený § 139 ods. 1. V znení zákona ku dňu skutku bola definícia v § 131 ods. 1.
+
+*NS SR, uznesenie zo dňa 27. 1. 2021, [3To/12/2020](https://www.nsud.sk/ws/opendata.php?getDecision&id=172831), ECLI:SK:NSSR:2021:9519100212.1.*
+
+**Zemina vrátane dopravy ako nepeňažné plnenie.** Súd zahrnul do výhody aj dovoz k domu. Odhad 297,06 eura sa vzťahoval na celé plnenie. Pri posúdení úplatku rozlíšil absenciu právneho nároku od hodnoty a času poskytnutia. Hodnote pripísal význam aj pri voľbe sankcie. Odvolací súd v konaní 5To/12/2020 zmenil trest, vina obstála.
+
+*Špecializovaný trestný súd, rozsudok zo dňa 4. 8. 2020, [3T/40/2019](https://obcan.justice.sk/content/public/item/0a53f8f1-317f-4141-9e67-f10e03125eec), ECLI:SK:SSPK:2020:9519100296.5.*
+
+**Záujem presahujúci žiadateľa.** Súd vychádzal z pracovnej náplne radkyne. Na riadnom a zákonnom rozhodovaní okresného úradu o nakladaní s odpadom mala záujem celá spoločnosť, hoci sa o súhlas uchádzala konkrétna firma.
+
+*NS SR, rozhodnutie zo dňa 10. 6. 2021, [5To/12/2020](https://www.nsud.sk/ws/opendata.php?getDecision&id=172452), ECLI:SK:NSSR:2021:9519100296.1.*
 
 ### § 132 — Prostitúcia, pornografia a detské pornografické predstavenie
 
@@ -636,6 +1095,14 @@ Odsek 3 rieši osobitný, prakticky častý prípad súbežného prechovávania 
 
 Ide o všeobecné pravidlo počítania lehôt určených na dni, ktoré sa uplatní vždy, keď zákon spája s uplynutím takej lehoty právny účinok (napríklad lehoty pre zánik trestnosti, premlčacie doby počítané na dni, lehoty podľa § 123 ods. 4 pri poruche zdravia trvajúcej dlhší čas). Deň, v ktorom nastala rozhodná právna skutočnosť určujúca začiatok lehoty, sa do jej plynutia nezapočítava — lehota teda začína plynúť až nasledujúcim dňom. Ide o štandardné pravidlo zhodné s bežnou právnou metodikou počítania lehôt.
 
+**Začiatok výpočtu v konkrétnej veci.** Pri skutku z 2. februára 2001 Najvyšší súd v doplňujúcej úvahe s odkazom na § 87 a § 136 počítal nepretržitý priebeh premlčacej doby od 3. februára 2001. Ani pri takom výpočte by do skončenia trestného stíhania neuplynulo dvadsať rokov. Samotné znenie § 136 hovorí o lehotách počítaných na dni. Uznesenie osobitne nevysvetľuje jeho použitie pri dobe určenej v rokoch.
+
+*NS SR, uznesenie zo dňa 7. 4. 2020, [3Tdo/23/2019](https://www.nsud.sk/ws/opendata.php?getDecision&id=126921), ECLI:SK:NSSR:2020:7113010503.2.*
+
+**Začiatok premlčania pri súbehu.** Plénum v časti III.A s odkazom na § 136 počítalo začiatok premlčacej doby od dňa nasledujúceho po spáchaní činu. Pri súbehu plynie doba pre každý čin samostatne. Pri určení rozhodnej udalosti súd rozlíšil posledný útok pokračovacieho trestného činu a odstránenie protiprávneho stavu pri trvácom trestnom čine.
+
+*Ústavný súd SR, nález zo dňa 10. 9. 2014, [PL. ÚS 9/2013](https://www.ustavnysud.sk/docDownload/5d61667e-1700-40e6-a146-3515c41c322c).*
+
 ### § 137 — Svojvoľné vzdialenie
 
 > **§ 137**
@@ -657,13 +1124,6 @@ Ide o všeobecné pravidlo počítania lehôt určených na dni, ktoré sa uplat
 **Výklad:**
 
 Ustanovenie definuje pojem svojvoľného vzdialenia relevantný pre vojenské trestné činy (jedenásta hlava osobitnej časti). Odsek 1 vymenúva štyri skutkové varianty svojvoľného vzdialenia — neoprávnené opustenie útvaru, neprihlásenie sa po návrate či uplynutí odôvodnenej neprítomnosti, nepripojenie sa k útvaru po odlúčení počas bojových akcií a neprihlásenie sa po návrate z nepriateľského zajatia. Odsek 2 zavádza kvalifikovanú formu — sústavné svojvoľné vzďaľovanie sa (najmenej tri krátkodobé, aj menej ako 48-hodinové vzdialenia v období nepresahujúcom tri mesiace medzi prvým a tretím z nich), ktorá sa posudzuje prísnejšie než jednotlivé izolované vzdialenie. Odsek 3 obmedzuje pôsobnosť celého ustanovenia len na osoby vykonávajúce povinnú vojenskú službu — nevzťahuje sa teda na profesionálnych vojakov v bežnom výkone služby, u ktorých sa prípadná neprítomnosť posudzuje podľa iných ustanovení.
-
-**Citácia z odôvodnenia NS SR (dolovaná, nekurátorská):**
-
-- *NS SR* ECLI ECLI:SK:NSSR:2017:1014201930.1, 2017-04-19
-  > „Týmto svojím konaním bol žalobca dôvodne podozrivý zo spáchania prečinu ohrozenia pod vplyvom návykovej látky podľa § 289 ods. 2 Trestného zákona a z porušenia ustanovenia § 3 ods. 2 písm. b) s poukazom na § 137 ods. 2 písm. g) zákona č. 8/2009 o cestnej premávke a o zmene a doplnení niektorých zákonov (ďalej len „zákon č. 8/2009 Z.z.“)."
-- *NS SR* sp. zn. 10Sžo/25/2016, 2017-04-19
-  > „Týmto svojím konaním bol ţalobca dôvodne podozrivý zo spáchania prečinu ohrozenia pod vplyvom návykovej látky podľa § 289 ods. 2 Trestného zákona a z porušenia ustanovenia § 3 ods. 2 písm. b) s poukazom na § 137 ods. 2 písm. g) zákona č. 8/2009 o cestnej premávke a o zmene a doplnení niektorých zákonov (ďalej len „zákon č. 8/2009 Z.z.“)."
 
 ### § 137a — Finančné záujmy Európskej únie
 
@@ -747,16 +1207,225 @@ Odsek 3 obsahuje mimoriadne podrobný, no demonštratívny (nie taxatívny, ako 
 
 Ustanovenie definuje súhrnný kvalifikačný pojem „závažnejší spôsob konania", ktorý sa ako znak kvalifikovaných skutkových podstát opakovane vyskytuje naprieč celou osobitnou časťou zákona. Desať vymenovaných okolností (písm. a až j) čerpá čiastočne z pojmov už definovaných v § 122 (zbraň, vlámanie, ľsť, násilie), čiastočne zavádza nové kvalifikačné kritériá — páchanie po dlhší čas, surový alebo trýznivý spôsob, hrozba bezprostredného násilia alebo inej ťažkej ujmy, využitie tiesne, neskúsenosti, odkázanosti alebo podriadenosti obete, porušenie dôležitej pracovnej či zákonnej povinnosti, páchanie organizovanou skupinou (definovanou v § 129 ods. 2) a páchanie na viacerých osobách (najmenej troch podľa § 127 ods. 12). Písmeno a) obsahuje dôležitú výnimku — pri najzávažnejších trestných činoch proti životu a zdraviu (úkladná vražda, vražda, zabitie, usmrtenie a vybrané formy ublíženia na zdraví) sa spáchanie so zbraňou nepovažuje za závažnejší spôsob konania v zmysle tohto ustanovenia, pretože použitie zbrane je pri týchto deliktoch už zohľadnené inak (napríklad priamo v základnej alebo inej kvalifikovanej skutkovej podstate). Súhrnný pojem „závažnejší spôsob konania" tak zjednodušuje legislatívnu techniku osobitnej časti — namiesto opakovaného vymenúvania desiatich okolností pri každej jednotlivej skutkovej podstate stačí jediný odkaz na tento pojem.
 
-**Citácia z odôvodnenia NS SR (dolovaná, nekurátorská):**
+**Príprava lúpeže organizovanou skupinou (§ 138 písm. i)).** Pri preskúmaní právnej kvalifikácie vychádzal Najvyšší súd zo skutkovej vety rozsudku. Tá zachytávala rozdelenie úloh troch osôb od zabezpečenia vybavenia cez plánované napadnutie až po prevoz hotovosti. Spolu s naplánovanou únikovou cestou tieto okolnosti preukazovali mieru koordinácie potrebnú na použitie kvalifikačného znaku. Súd námietke obvineného nevyhovel a dovolanie odmietol.
 
-- *NS SR* ECLI ECLI:SK:NSSR:2020:4113011413.1, 2020-01-22
-  > „Pokiaľ ide o súdmi nižšieho stupňa použitú právnu kvalifikáciu na nimi ustálený skutkový stav (tento je pre dovolací súd záväzný), tak tu nemožno vytknúť žiadny nedostatok, ktorého sa konajúce súdy mali dopustiť podľa názoru dovolateľa s odôvodnením, že nebol naplnený kvalifikačný pojem závažnejšieho spôsobu konania - páchanie trestného činu organizovanou skupinou podľa § 138 písm. i) Trestného zákona."
-- *NS SR* ECLI ECLI:SK:NSSR:2021:6716010381.1, 2021-05-12
-  > „Pokiaľ ide o osobitný kvalifikačný pojem podľa § 138 písm. j) Trestného zákona, týmto sa bude najvyšší súd zaoberať pod dovolacím dôvodom podľa § 371 ods. 1 písm. i) Trestného poriadku v časti správnej kvalifikácie trestných činov kladených obvinenému za vinu."
-- *NS SR* ECLI ECLI:SK:NSSR:2021:7715010417.1, 2021-04-28
-  > „Z uvedeného je zrejmé, že vymedzenie času skutku v skutkovej vete výrokovej časti rozsudku súdu prvého stupňa zodpovedá kvalifikačnému znaku „po dlhší čas,“ a preto musel dovolací súd konštatovať, že konanie dovolateľa bolo s poukazom na § 138 písm. b) Trestného zákona správne právne posúdené podľa § 208 ods. 1 písm. a), ods. 2 písm. d) Trestného zákona."
-- *NS SR* ECLI ECLI:SK:NSSR:2021:1218010214.1, 2021-03-23
-  > „uznaný za vinného z obzvlášť závažného zločinu nedovolenej výroby omamných a psychotropných látok, jedov alebo prekurzorov, ich držania a obchodovania s nimi podľa § 172 ods. 1 písm. c), ods. 2 písm. c) Trestného zákona, s poukazom na § 138 písm. j) Trestného zákona, na tom skutkovom základe, že si od presne nezisteného času roku 2013 až do dňa 7. marca 2016 v rôznych časových intervaloch od doposiaľ neustálenej osoby neoprávnene zadovažoval omamné látky, heroín, pričom zadovážený heroín v mieste jeho trvalého bydliska na Ž."
+*NS SR, uznesenie zo dňa 22. 1. 2020, [3Tdo/33/2019](https://www.nsud.sk/ws/opendata.php?getDecision&id=127747), ECLI:SK:NSSR:2020:4113011413.1.*
+
+**Význam trvania a intenzity útokov (§ 138 písm. b)).** Pri posudzovaní znaku „po dlhší čas“ Najvyšší súd vychádzal zo závažnosti trestného činu a intenzity konania. Obdobie od septembra 2009 do júla 2012 hodnotil spolu s údajom o sústavnosti útokov a opisom ich priebehu. Takmer tri roky v spojení s týmito okolnosťami v posudzovanej veci postačovali.
+
+*NS SR, uznesenie zo dňa 28. 4. 2021, [2Tdo/26/2020](https://www.nsud.sk/ws/opendata.php?getDecision&id=124237), ECLI:SK:NSSR:2021:7715010417.1.*
+
+**Použitie zbrane pri dvoch odlišných skutkoch.** Pri prvom skutku súd posudzoval vyhrážanie sa zastrelením s puškou v ruke. Pri druhom išlo o fyzický útok idúcim vozidlom. Najvyšší súd v oboch prípadoch vyhodnotil spôsob vykonania ako závažnejší podľa § 138 písm. a). Pri hodnotení závažnosti nenašiel ďalšiu okolnosť, ktorá by ju v týchto prípadoch znížila na nepatrnú.
+
+*NS SR, rozsudok zo dňa 13. 5. 2020, [3Tdo/43/2019](https://www.nsud.sk/ws/opendata.php?getDecision&id=126451), ECLI:SK:NSSR:2020:7612010532.1.*
+
+**Viaceré osoby ako samostatný dôvod prísnejšej kvalifikácie.** Krajský súd pri nezmenenom skutkovom základe vypustil odkaz na písmeno b) a ponechal písmeno j). Najvyšší súd pri preskúmaní tohto záveru zohľadnil, že najmenej štyria odberatelia boli spoluobvinení, ale neboli spolupáchateľmi dodávateľa. Opis skutku preto považoval za dostatočný na použitie znaku spáchania činu na viacerých osobách.
+
+*NS SR, uznesenie zo dňa 22. 8. 2018, [3Tdo/40/2018](https://www.nsud.sk/ws/opendata.php?getDecision&id=135565), ECLI:SK:NSSR:2018:5814010010.1.*
+
+**Vlámanie pri pokuse krádeže podľa úpravy z roku 2018.** Keďže úmysel smeroval k odcudzeniu vecí v hodnote prevyšujúcej vtedajšiu hranicu malej škody, súd zohľadnil vlámanie ako závažnejší spôsob konania podľa § 138 písm. e) v spojení s vtedajším § 212 ods. 4 písm. b).
+
+*NS SR, uznesenie zo dňa 1. 7. 2020, [3Tdo/70/2019](https://www.nsud.sk/ws/opendata.php?getDecision&id=125757), ECLI:SK:NSSR:2020:1118010350.1.*
+
+**Vlámanie ako závažnejší spôsob porušenia domovej slobody.** Najvyšší súd pri vysvetlení hranice medzi písmenami a) a b) v § 194 ods. 2 uviedol, že spôsob vstupu napĺňajúci znaky vlámania podľa § 122 ods. 4 by sa cez § 138 písm. e) posúdil podľa písmena a). V prejednávanej veci súd potvrdil kvalifikáciu podľa písmena b).
+
+*NS SR, uznesenie zo dňa 27. 9. 2017, [3Tdo/17/2017](https://www.nsud.sk/ws/opendata.php?getDecision&id=144151), ECLI:SK:NSSR:2017:4615010278.1.*
+
+**Organizovaná skupina podľa písm. i).** Obžaloba pri daňovom trestnom čine vychádzala zo závažnejšieho spôsobu konania. Podľa Najvyššieho súdu samotná zmienka o spolčení v obžalobe ani tvrdenie o plánovanom zapojení spoločností nevysvetľovali konkrétne rozdelenie úloh medzi obvinenými. Súd preto neprijal kvalifikáciu založenú na organizovanej skupine, hoci vo vzťahu k trom osobám zrušil oslobodzujúci výrok.
+
+*NS SR, rozsudok zo dňa 15. 5. 2019, [3Tdo/8/2018](https://www.nsud.sk/ws/opendata.php?getDecision&id=131139), ECLI:SK:NSSR:2019:6114010390.1.*
+
+**Konanie na viacerých osobách podľa písm. j).** Obvinená namietala aj použitie prísnejšej kvalifikácie prevádzačstva. Najvyšší súd spojil znak závažnejšieho spôsobu konania s počtom osôb, ktorým pomáhala prekročiť hranicu. Keďže skutková veta identifikovala tri takéto osoby, dosiahla sa hranica podľa § 127 ods. 12.
+
+*NS SR, uznesenie zo dňa 14. 11. 2017, [3Tdo/36/2017](https://www.nsud.sk/ws/opendata.php?getDecision&id=142065), ECLI:SK:NSSR:2017:1216010430.1.*
+
+**Vlámanie ako závažnejší spôsob krádeže.** Pri odcudzení vozidla v hodnote zodpovedajúcej škode 325 eur súdy použili vtedajší § 212 ods. 1 a ods. 4 písm. b) v spojení s písmenom e). Vlámanie spočívalo v prekonaní zabezpečenia pozemku, z ktorého obvinený vozidlo odviezol. Odkaz na odsek 4 zodpovedá štruktúre § 212 v čase rozhodovania nižších súdov v roku 2018.
+
+*NS SR, uznesenie zo dňa 17. 9. 2019, [4Tdo/35/2019](https://www.nsud.sk/ws/opendata.php?getDecision&id=129214), ECLI:SK:NSSR:2019:2517010267.1.*
+
+**Rozdelenie úloh pri organizovanom útoku.** Skutkové zistenia opisovali sprostredkovanie objednávky, odovzdávanie peňazí, sledovanie poškodeného aj samotný útok. Pri odsúdení za ublíženie na zdraví súdy použili písmeno i). V dovolaní mal postup viacerých osôb význam najmä pri hodnotení, či dvaja obvinení svojím konaním odstránili nebezpečenstvo pokračovania útoku.
+
+*NS SR, uznesenie zo dňa 18. 10. 2017, [3Tdo/44/2017](https://www.nsud.sk/ws/opendata.php?getDecision&id=142811), ECLI:SK:NSSR:2017:8112010654.1.*
+
+**Závažnejší spôsob konania v dohode o vine a treste.** Pri kvalifikácii podľa § 200 ods. 2 písm. a) okresný súd odkázal na písmená b) a g) vtedajšieho § 138. Prvé sa týkalo páchania činu po dlhší čas, druhé využitia niektorej z okolností vymenovaných v písmene g). Dovolací súd skutkové podklady dohody opätovne neskúmal, a preto v tomto uznesení nevymedzil všeobecnú časovú hranicu.
+
+*NS SR, uznesenie zo dňa 2. 12. 2015, [3Tdo/65/2015](https://www.nsud.sk/ws/opendata.php?getDecision&id=161006), ECLI:SK:NSSR:2015:8714010120.1.*
+
+**Osud pôvodnej kvalifikácie podľa písmena b).** Prvostupňový súd pri pokračovacom prijímaní úplatku odkázal na páchanie činu po dlhší čas. Odvolací súd však použil § 329 ods. 1 pre súvislosť s obstarávaním veci všeobecného záujmu. Pôvodný odkaz na § 138 písm. b) opisuje zmenené prvostupňové posúdenie. Z uznesenia preto nemožno vyvodiť časovú hranicu pre použitie tohto písmena.
+
+*NS SR, uznesenie zo dňa 14. 5. 2018, [1TdoV/6/2017](https://www.nsud.sk/ws/opendata.php?getDecision&id=137626), ECLI:SK:NSSR:2018:9513100142.1.*
+
+**Použitie zbrane pri vydieračskom únose.** Skutková veta zachytávala údery kovovou tyčou aj použitie pištole pri vynucovaní peňazí od poškodeného. Najvyšší súd akceptoval právne posúdenie vydieračského únosu závažnejším spôsobom konania podľa § 186 ods. 2 písm. b) s odkazom na § 138 písm. a).
+
+*NS SR, uznesenie zo dňa 25. 10. 2017, [2TdoV/5/2016](https://www.nsud.sk/ws/opendata.php?getDecision&id=143001), ECLI:SK:NSSR:2017:9512100043.1.*
+
+**Násilie ako spôsob obmedzenia osobnej slobody.** Krajský súd spojil použitie násilia s tým, že obžalovaný proti vôli poškodenej bránil jej odchodu z bytu. Vychádzal zo správ zasahujúcich zložiek o uzamknutom byte aj z lekárskych správ o zraneniach. V novom výroku použil písm. d) pri obmedzovaní osobnej slobody podľa § 183 ods. 2 písm. a). Pri kupliarstve použil len základnú skutkovú podstatu.
+
+*Krajský súd v Prešove, rozsudok zo dňa 12. 3. 2015, [4To/48/2014](https://obcan.justice.sk/content/public/item/30d02e55-e6a7-4652-9799-7b8ef28af5b8), ECLI:SK:KSPO:2015:8713010598.1.*
+
+**Rozdielny význam násilia a použitia zbrane pri dvoch činoch.** Pri porušovaní domovej slobody krajský súd spojil násilie podľa písm. d) s rozbitím výplne vchodových dverí tehlou. Pri vydieraní posudzoval priloženie hlavne vzduchovky k hlave poškodeného ako neverbálnu hrozbu násilia. Použitie zbrane pritom odôvodnilo prísnejšiu kvalifikáciu vydierania v spojení s písm. a).
+
+*Krajský súd v Nitre, rozsudok zo dňa 12. 12. 2016, [2To/77/2016](https://obcan.justice.sk/content/public/item/e725bd0b-5813-4c98-b4ac-26dda0cf0e46), ECLI:SK:KSNR:2016:4616010207.3.*
+
+**Vlámanie ako závažnejší spôsob konania.** Pri skutku z augusta 2018 napĺňalo prisvojenie vecí so spôsobením malej škody vtedajší § 212 ods. 1. Vlámanie preto najvyšší súd posúdil ako ďalší znak podľa § 138 písm. e), ktorý viedol ku kvalifikácii podľa vtedajšieho § 212 ods. 4 písm. b). Výklad sa vzťahuje na znenie § 212 účinné do 31. júla 2019.
+
+*NS SR, uznesenie zo dňa 16. 2. 2021, [2Tdo/3/2021](https://www.nsud.sk/ws/opendata.php?getDecision&id=122898), ECLI:SK:NSSR:2021:1618010708.1.*
+
+**Vlámanie ako spôsob prekonania dverí.** Nad rámec dôvodu zrušenia najvyšší súd posúdil vylomenie otvoru vo dverách silou ako vlámanie podľa § 122 ods. 4. Pri tomto spôsobe vstupu vychádzal z písm. e) a § 194 ods. 2 písm. a). Súčasné použitie § 194 ods. 2 písm. b) odmietol. Obvinený túto konkrétnu chybu v dovolaní nevytkol.
+
+*NS SR, rozsudok zo dňa 22. 4. 2020, [4Tdo/76/2019](https://www.nsud.sk/ws/opendata.php?getDecision&id=126774), ECLI:SK:NSSR:2020:2114012497.1.*
+
+**Podvod na ujmu viacerých osôb.** Najvyšší súd posudzoval výhradu proti použitiu písm. j) ako otázku právnej kvalifikácie skutku. S odkazom na stanovisko trestnoprávneho kolégia č. 13/2015 potvrdil, že tento spôsob spáchania činu sa uplatní aj pri zásahu do majetku viacerých poškodených vrátane podvodu.
+
+*NS SR, uznesenie zo dňa 12. 5. 2021, [1Tdo/38/2020](https://www.nsud.sk/ws/opendata.php?getDecision&id=172060), ECLI:SK:NSSR:2021:6716010381.1.*
+
+**Účinok zmeny skutkovej podstaty na sadzbu.** Pri pôvodnom posúdení podľa § 328 ods. 2 bolo páchanie po dlhší čas dôvodom použitia vyššej sadzby. Pri novom posúdení podľa § 329 ods. 1 už tento účinok nemalo. Odvolací súd tým vysvetlil, prečo zákonná sadzba napriek zmene kvalifikácie zostala rovnaká.
+
+*NS SR, rozsudok zo dňa 19. 1. 2016, [2To/13/2014](https://www.nsud.sk/ws/opendata.php?getDecision&id=160542), ECLI:SK:NSSR:2016:9513100142.1.*
+
+**Trvanie a počet zverejnení.** Pri rozširovaní extrémistického materiálu súd vo výroku o vine použil písmeno b). Pri úvahách o treste zároveň prihliadol na odstupy medzi piatimi zverejneniami počas troch rokov. Úvaha o ich nízkej frekvencii sa týkala trestu, ktorého výrok bol následne v konaní 2To/10/2020 zrušený.
+
+*Špecializovaný trestný súd, rozsudok zo dňa 20. 8. 2020, [4T/17/2020](https://obcan.justice.sk/content/public/item/5e7bc2b5-bf52-4089-b1ed-ecf2994a4eeb), ECLI:SK:SSPK:2020:9520100123.3.*
+
+**Použitie vozidla ako závažnejší spôsob konania.** Súd pri písmene a) skúmal, či použitie vozidla zvýšilo dôraz útoku proti telu policajta. Kladný záver viedol ku kvalifikácii podľa § 323 ods. 2 písm. c). Na takéto posúdenie sa v danom prípade nevyžadovalo, aby policajt skutočne utrpel ujmu na zdraví.
+
+*NS SR, rozsudok zo dňa 20. 2. 2019, [3Tdo/46/2017](https://www.nsud.sk/ws/opendata.php?getDecision&id=132127), ECLI:SK:NSSR:2019:4316010004.1.*
+
+**Vlámanie a organizovaná skupina pri dvoch útokoch.** Pri alternatívnom posúdení podľa vtedajšej úpravy Najvyšší súd pri útoku na bankomat uviedol vlámanie aj organizovanú skupinu podľa písmen e) a i). Pri čerpacej stanici vychádzal len z vlámania. Upozornil na nesúlad medzi právnou vetou a použitou kvalifikáciou.
+
+*NS SR, uznesenie zo dňa 18. 8. 2020, [2Tdo/33/2020](https://www.nsud.sk/ws/opendata.php?getDecision&id=123826), ECLI:SK:NSSR:2020:6112010674.1.*
+
+**Rozdelenie úloh pri distribúcii tabaku.** V skutku, ku ktorému súd prijal vyhlásenia o vine, sa na distribúcii prostredníctvom viacerých spoločností podieľali traja obžalovaní. Súd konanie ako členov organizovanej skupiny kvalifikoval podľa písmena i). Pri rozhodovaní o treste ďalej rozlišoval riadenie činnosti a vykonávanie pokynov.
+
+*Špecializovaný trestný súd, rozsudok zo dňa 22. 5. 2019, [3T/5/2019](https://obcan.justice.sk/content/public/item/c14457ac-f1db-4ac9-9616-4fe7b3639a37), ECLI:SK:SSPK:2019:9519100047.3.*
+
+**Použitie predmetu ako zbrane.** Pri kvalifikácii znásilnenia okresný súd spojil závažnejší spôsob konania s použitím kovového krytu fľaše na útok. Pri ostatných trestných činoch v pôvodnom súbehu tú istú okolnosť znovu nezohľadnil v neprospech obžalovaného. Nový výrok o znásilnení podľa reprodukcie najvyššieho súdu tiež odkazuje na písmeno a).
+
+*Okresný súd Nitra, rozsudok zo dňa 5. 6. 2019, [33Tk/1/2019](https://obcan.justice.sk/content/public/item/22d57fcf-5709-404c-91b4-7f679751e826), ECLI:SK:OSNR:2019:4119010116.6.*
+
+**Vlámanie bez poškodenia zámku.** Závažnejší spôsob konania podľa písmena e) súd spojil s prekonaním oplotenia pri vniknutí do obydlia. Hoci skutková veta opisuje preskočenie plota bez použitia násilia, v právnom rozbore súd preskočenie zaradil medzi prípady prekonania inej zabezpečovacej prekážky silou.
+
+*Okresný súd Trnava, rozsudok zo dňa 13. 3. 2018, [0T/244/2017](https://obcan.justice.sk/content/public/item/e379668d-3011-4d49-b0a1-5df17c6eff7e), ECLI:SK:OSTT:2018:2117000424.2.*
+
+**Vlámanie pri vstupe do bytu manželky.** Pri aplikácii písmena e) najvyšší súd zdôraznil, že obžalovaný si kľúče na utajený vstup zaobstaral bez súhlasu vlastníčky. Práve spôsob vniknutia odôvodnil prísnejšiu kvalifikáciu porušovania domovej slobody.
+
+*NS SR, uznesenie zo dňa 26. 1. 2021, [4To/12/2020](https://www.nsud.sk/ws/opendata.php?getDecision&id=124776), ECLI:SK:NSSR:2021:9520100086.1.*
+
+**Vlámanie pri vstupe existujúcim otvorom.** Skutková veta opisuje prekonanie betónového múru a následný vstup do skladu otvorom vzniknutým pôsobením počasia. Súd konanie posúdil ako vlámanie podľa písmena e). Samostatný rozbor významu každej prekážky nepodal.
+
+*Okresný súd Zvolen, rozsudok zo dňa 21. 6. 2019, [4T/128/2018](https://obcan.justice.sk/content/public/item/d1476615-8c57-4bcd-8e40-c7a849a3460a), ECLI:SK:OSZV:2019:6718010651.5.*
+
+**Doba predaja podľa výpovedí.** Súd zoradil údaje o začiatku a pravidelnosti obchodovania osobitne pre každého obžalovaného. Pri hodnotení dlhšieho času odmietol chápať jeden rok ako pevnú minimálnu lehotu. Rozlíšil obchodovanie s inými osobami od výroby a prechovávania na vlastnú potrebu.
+
+*Okresný súd Malacky, rozsudok zo dňa 23. 11. 2017, [1T/200/2016](https://obcan.justice.sk/content/public/item/e60478e6-504a-42ba-910a-52306e20f8cc), ECLI:SK:OSMA:2017:1616010510.13.*
+
+**Dva dôvody prísnejšieho posúdenia.** Pri písmene b) krajský súd zdôraznil význam závažnosti a intenzity činnosti popri jej trvaní. Pri písmene j) samostatne preskúmal záver o viacerých osobách a stotožnil sa s vyhodnotením prvostupňového súdu.
+
+*Krajský súd v Bratislave, rozsudok zo dňa 27. 3. 2018, [3To/4/2018](https://obcan.justice.sk/content/public/item/eb6a8c1b-1a9c-4e9c-9328-ff527ae6b3f1), ECLI:SK:KSBA:2018:1616010510.2.*
+
+**Význam vlastného užívania pri predaji iným.** Najvyšší súd odmietol mechanické prenesenie časového kritéria z prípadu výroby a prechovávania pre vlastnú potrebu na predaj rôznym osobám. Ani súčasné užívanie predávajúcou tento rozdiel neodstránilo. Zistená pravidelná činnosť v rokoch 2013 až 2015 navyše presiahla jeden rok.
+
+*NS SR, uznesenie zo dňa 29. 10. 2019, [4Tdo/49/2019](https://www.nsud.sk/ws/opendata.php?getDecision&id=128847), ECLI:SK:NSSR:2019:1616010510.1.*
+
+**Viaceré osoby v skutkovej vete.** Pri použití písmena j) okresný súd opísal predaj heroínu štyrom jednotlivo označeným osobám aj ďalším konzumentom. Najvyšší súd tento opis prevzal pri rekapitulácii rozsudku. Námietky proti hodnoteniu výpovedí a telekomunikačných záznamov považoval za skutkové. Z uznesenia preto nemožno vyvodzovať samostatný záver dovolacieho súdu o minimálnom počte osôb.
+
+*NS SR, uznesenie zo dňa 23. 3. 2021, [2Tdo/12/2021](https://www.nsud.sk/ws/opendata.php?getDecision&id=124394), ECLI:SK:NSSR:2021:1218010214.1.*
+
+**Trýznivý spôsob útoku.** Okresný súd pri posúdení podľa písmena c) vychádzal z použitia horľavej látky a priameho pôsobenia ohňa na poškodenú. Poukázal na intenzitu bolesti aj na možné psychické následky. Hoci bol rozsudok zrušený, odvolací výrok podľa rekapitulácie dovolacieho súdu odkaz na písmeno c) zachoval.
+
+*Okresný súd Nitra, rozsudok zo dňa 25. 4. 2014, [5T/19/2014](https://obcan.justice.sk/content/public/item/c0820cc9-2424-42c1-bd85-c33646b029f8), ECLI:SK:OSNR:2014:4114010204.2.*
+
+**Hranica kvalifikácie pri porušení povinnosti.** Okresný súd pri písmene h) skúmal závažnosť porušenia a jeho väzbu na následok. Pri spolupôsobení viacerých príčin nepovažoval za preukázanú väzbu potrebnú pre tento kvalifikačný znak. Za preukázané však považoval nedbanlivostné spôsobenie ťažkej ujmy podľa § 157 ods. 1.
+
+*Okresný súd Poprad, rozsudok zo dňa 12. 6. 2019, [5T/137/2014](https://obcan.justice.sk/content/public/item/32bab8e1-85b7-4c5b-8973-bfeff0cd0c53), ECLI:SK:OSPP:2019:8714010506.11.*
+
+**Spôsob použitia zbrane.** Pri odkaze na písm. a) v spojení s § 188 ods. 2 písm. c) je podstatný konkrétny dej prevzatý do nového rozsudku o treste. Páchateľ namieril plynovú zbraň na hrudník poškodeného a žiadal všetky peniaze. Poškodený mu zo strachu vydal 100 eur. Výrok o vine zostal nezmenený.
+
+*Okresný súd Trenčín, rozsudok zo dňa 17. 7. 2026, [NM-1T/53/2019](https://obcan.justice.sk/content/public/item/73f4a5ff-326e-4a57-9b0e-6c34f96713b4), ECLI:SK:OSTN:2026:3519010279.28.*
+
+**Zbraň pri vynucovaní platby.** V skutkovom opise jeden z obžalovaných namieril zbraň na vozidlo používané poškodeným a hrozil jeho rozstrieľaním. Pri použití písm. a) súd vychádzal z výpovede poškodeného aj z výpovede druhého obžalovaného z prípravného konania.
+
+*Okresný súd Nové Zámky, rozsudok zo dňa 15. 1. 2014, [3T/144/2012](https://obcan.justice.sk/content/public/item/75665317-a67b-4e0a-afca-9ef80fc1e8e7), ECLI:SK:OSNZ:2014:4412010455.9.*
+
+**Zmena výpovede o zbrani.** Krajský súd pri potvrdení kvalifikácie podľa § 190 ods. 3 písm. d) v spojení s písm. a) porovnal skoršiu výpoveď obžalovaného o držaní zbrane s jej popretím na hlavnom pojednávaní. Poukázal na chýbajúce logické vysvetlenie rozporu aj na ďalšie dôkazy podporujúce poškodeného.
+
+*Krajský súd v Nitre, rozsudok zo dňa 29. 7. 2014, [1To/25/2014](https://obcan.justice.sk/content/public/item/25f6f2a4-f188-45cf-9076-86405eb0a13c), ECLI:SK:KSNR:2014:4412010455.1.*
+
+**Použitie zbrane v prvostupňovom posúdení.** Okresný súd spojil § 199 ods. 2 písm. a) s písm. a) tohto ustanovenia. V skutkovej vete konkretizoval aj použitie noža proti poškodenej. Rozsudok bol v odvolaní zrušený a po následnom zrušení odvolacieho rozsudku vo veci 6Tdo/53/2016 sa vec vrátila na nové prejednanie.
+
+*Okresný súd Dunajská Streda, rozsudok zo dňa 11. 11. 2015, [2T/135/2015](https://obcan.justice.sk/content/public/item/b6f5b8a7-cca8-43d4-8574-5c891c684bf6), ECLI:SK:OSDS:2015:2215010520.2.*
+
+**Dva rôzne dôvody prísnejšej kvalifikácie.** Najvyšší súd pri zistenom skutku uviedol spáchanie činu so zbraňou v spojení s § 199 ods. 2 písm. a). Samostatne otvoril otázku, či vzhľadom na predchádzajúci vzťah prichádza do úvahy aj kvalifikácia činu na chránenej osobe. Odvolací rozsudok zrušil.
+
+*NS SR, rozsudok zo dňa 12. 10. 2016, [6Tdo/53/2016](https://www.nsud.sk/ws/opendata.php?getDecision&id=153621), ECLI:SK:NSSR:2016:2215010520.2.*
+
+**Trvanie konania.** Pri § 201 ods. 2 písm. a) okresný súd spojil závažnejší spôsob konania s páchaním činu po dlhší čas podľa písm. b). Osobitne posúdil postavenie poškodenej ako blízkej osoby. Z rozsudku nevyplýva všeobecná minimálna dĺžka takého obdobia.
+
+*Okresný súd Levice, rozsudok zo dňa 15. 11. 2018, [4T/54/2016](https://obcan.justice.sk/content/public/item/ec9f137e-8b61-4c00-bd9a-179d28010b5d), ECLI:SK:OSLV:2018:4316010387.9.*
+
+**Pozornosť vodiča pri hromadnej preprave.** Pri hodnotení dôležitosti porušenej povinnosti podľa písm. h) súd prihliadol na rozmery a hmotnosť autobusu aj na počet prepravovaných osôb. Práve povaha prepravy zvyšovala nebezpečenstvo vážnej nehody s následkami na živote a zdraví. Opis nedostatočnej pozornosti v skutkovej vete spolu s odkazom na § 4 ods. 1 písm. c) zákona o cestnej premávke dostatočne vyjadroval porušenie povinnosti.
+
+*NS SR, uznesenie zo dňa 25. 9. 2019, [3Tdo/20/2019](https://www.nsud.sk/ws/opendata.php?getDecision&id=129395), ECLI:SK:NSSR:2019:2115010617.1.*
+
+**Trvanie násilia v domácnosti.** Pri znaku podľa písm. b) okresný súd vychádzal z opakovaného fyzického a psychického ubližovania manželke od nezisteného dňa v roku 2011 do 30. októbra 2016. Podrobne opísaný posledný útok uzatváral toto obdobie. Po prijatí vyhlásenia o vine súd použil znak konania po dlhší čas pri kvalifikácii týrania podľa § 208.
+
+*Okresný súd Zvolen, rozsudok zo dňa 7. 2. 2020, [3T/26/2017](https://obcan.justice.sk/content/public/item/caf11099-19b7-4c54-bae6-168276385ec6), ECLI:SK:OSZV:2020:6717010145.11.*
+
+**Podplácanie viacerých svedkov.** Páchateľ chcel ovplyvniť výsledok rekognície v inej trestnej veci. Peniaze sľuboval a poskytoval viacerým osobám, od ktorých žiadal, aby určitú osobu neopoznali. Práve konanie voči viacerým osobám súd u páchateľa podradil pod písm. j) v spojení s § 332 ods. 2.
+
+*Špecializovaný trestný súd, rozsudok zo dňa 16. 7. 2020, [4T/31/2019](https://obcan.justice.sk/content/public/item/edeb0416-4aae-41fa-8b5b-4e902837506c), ECLI:SK:SSPK:2020:9519100240.7.*
+
+**Odkaz na písm. d) pri výklade znaku marenia spravodlivosti.** Súd sa o toto ustanovenie spolu s § 122 ods. 8 oprel pri vysvetlení hrozby inej ťažkej ujmy. Nevyžadoval bezprostrednú realizáciu hrozby. Vo výroku použil základnú skutkovú podstatu podľa § 344 ods. 1 písm. d), bez ďalšieho zvýšenia sadzby pre závažnejší spôsob konania.
+
+*Okresný súd Banská Bystrica, rozsudok zo dňa 10. 9. 2015, [1T/19/2015](https://obcan.justice.sk/content/public/item/f571955d-9fce-4bbc-8166-f39acd76878f), ECLI:SK:OSBB:2015:6115010232.3.*
+
+**Násilie pri vstupe do obydlia.** Poškodená a jej dcéra sa pokúsili zatvoriť dvere. Podľa výpovede dcéry obžalovaný vložil nohu do dverí, odstrčil poškodenú a vošiel. Použitie sily proti poškodenej súd kvalifikoval podľa písm. d). Vo výroku ho spojil s § 194 ods. 2 písm. a), hoci v odôvodnení uvádza aj odlišné označenie.
+
+*Okresný súd Nitra, rozsudok zo dňa 21. 6. 2017, [21T/97/2014](https://obcan.justice.sk/content/public/item/fc2b50e4-b148-4473-8241-8b6c2ca9d252), ECLI:SK:OSNR:2017:4114011078.14.*
+
+**Rozdelenie úloh pri opakovaných prevozoch.** Výrok schválenej dohody rozlišoval zabezpečenie nákupu cigariet, prevoz cez hranicu, súčinnosť pri colnej kontrole a následnú distribúciu. Súd pri oboch trestných činoch použil písmená b) a i). Z rozsudku nemožno odvodiť všeobecnú minimálnu dĺžku konania, keďže samostatný časový test neobsahuje.
+
+*Okresný súd Košice I, rozsudok zo dňa 20. 1. 2015, [5T/2/2015](https://obcan.justice.sk/content/public/item/bea97346-0dee-4391-89bd-ff9639d6fac9), ECLI:SK:OSKE1:2015:7115010035.2.*
+
+**Surový spôsob útoku.** Pod písmeno c) okresný súd pri schválení dohody podradil spoločný útok, pri ktorom obaja páchatelia po úderoch päsťami sotili poškodeného na zem a ďalej ho opakovane kopali aj do hlavy. Túto okolnosť spojil s kvalifikáciou zabitia podľa § 147 ods. 3 písm. a). Rozsudok neustanovuje všeobecnú hranicu počtu úderov.
+
+*Okresný súd Košice I, rozsudok zo dňa 14. 9. 2016, [10T/52/2016](https://obcan.justice.sk/content/public/item/e0327114-5787-4178-9d0e-a57683531f92), ECLI:SK:OSKE1:2016:7116011368.2.*
+
+**Hranice záveru o použití zbrane.** Obvinený spochybňoval, či sa použitie zbrane iným páchateľom malo premietnuť aj do právnej kvalifikácie jeho účasti. Najvyšší súd zaradil výhradu k námietkam proti výroku o vine po prijatom vyhlásení. Otázku, za akých podmienok možno použitie zbrane pričítať účastníkovi, týmto uznesením nevyriešil.
+
+*NS SR, uznesenie zo dňa 23. 7. 2019, [4Tdo/13/2019](https://www.nsud.sk/ws/opendata.php?getDecision&id=130137), ECLI:SK:NSSR:2019:3517010220.1.*
+
+**Zbraň ako prostriedok vydierania.** Najvyšší súd spojil použitie zbrane so zámerom obvineného zabrániť svojmu zadržaniu. Namierením zbrane zvýraznil slovnú hrozbu a nútil poškodeného upustiť od ďalšieho konania. Práve táto funkcia zbrane bola významná pre záver o závažnejšom spôsobe konania podľa § 138 písm. a) v spojení s § 189 ods. 2 písm. a).
+
+*NS SR, rozsudok zo dňa 27. 5. 2020, [4Tdo/58/2019](https://www.nsud.sk/ws/opendata.php?getDecision&id=126062), ECLI:SK:NSSR:2020:1418010393.1.*
+
+**Konanie po dlhší čas.** Opis odsúdenia spája § 138 písm. b) s pokynmi starostu na zvýšenie vlastného platu nad sumu schválenú zastupiteľstvom v jednotlivých rokoch od júna 2011 do konca roka 2014. Uznesenie neurčuje minimálnu dĺžku konania. Pri väzbe na § 326 ods. 2 treba rozlišovať písmeno a) v opise odsúdenia a odlišný odkaz na písmeno b) v závere odôvodnenia.
+
+*NS SR, uznesenie zo dňa 18. 3. 2020, [3Tdo/79/2019](https://www.nsud.sk/ws/opendata.php?getDecision&id=127098), ECLI:SK:NSSR:2020:5917010028.1.*
+
+**Použitie zbrane pri dvoch odlišných útokoch.** V opise odsúdenia sa písmeno a) uplatnilo pri pokračovacom vydieraní aj pri násilí proti skupine obyvateľov. V treťom bode obvinený namieril plynovú zbraň na poškodeného pri požiadavke na peniaze. V štvrtom bode ňou mieril na ďalšie osoby a hrozil im zabitím. Uznesenie zachytáva použitie zbrane pri konkrétnych útokoch a nerieši všeobecne vlastnosti všetkých plynových zbraní.
+
+*NS SR, uznesenie zo dňa 22. 1. 2020, [3Tdo/52/2019](https://www.nsud.sk/ws/opendata.php?getDecision&id=127743), ECLI:SK:NSSR:2020:4417010582.1.*
+
+**Koho povinnosť sa posudzuje.** V konaní o podplácaní súd odlíšil povinnosti zamestnanca, ktorého chcel obžalovaný ovplyvniť, od dôležitej povinnosti páchateľa podľa písmena h). Pri druhej z nich zdôraznil potrebu presného vymedzenia, keďže zvyšuje závažnosť konania. Išlo o vysvetlenie rozdielu oproti znaku základnej skutkovej podstaty podľa § 332 ods. 1.
+
+*NS SR, uznesenie zo dňa 25. 6. 2020, [5To/6/2020](https://www.nsud.sk/ws/opendata.php?getDecision&id=125805), ECLI:SK:NSSR:2020:9519100140.1.*
+
+**Trvanie marenia konkurzu.** Skutková veta vymedzila obdobie od 21. júna 2010 do 9. novembra 2012. Zahŕňala opakované neúspešné výzvy aj pretrvávajúce neodovzdanie podkladov. NS pri § 242 prijal znak páchania po dlhší čas bez určenia všeobecnej časovej hranice.
+
+*NS SR, uznesenie zo dňa 26. 2. 2020, [6Tdo/10/2019](https://www.nsud.sk/ws/opendata.php?getDecision&id=127142), ECLI:SK:NSSR:2020:2713010233.1.*
+
+**Členstvo v skupine a organizovanie činu.** Podľa bodu 21 dovolací súd v opise skutku nenašiel podklad pre záver, že odsúdený krádež zorganizoval. Závažnejší spôsob konania však vyplýval z členstva v organizovanej skupine aj z vlámania. Ústavný súd zdôraznil, že proti znaku vlámania sa odsúdený mohol brániť už pred súdmi oboch stupňov.
+
+*Ústavný súd SR, uznesenie zo dňa 2. 3. 2023, [III. ÚS 99/2023](https://www.ustavnysud.sk/docDownload/b4b40af1-78d3-430f-b5ae-c082f66e2095).*
+
+**Spôsob útoku a jeho následok.** Použitie tyče ako zbrane súd podriadil pod písmeno a) a spojil s § 188 ods. 2 písm. c). Ťažkú ujmu na zdraví preukázanú znaleckým dokazovaním hodnotil osobitne podľa § 188 ods. 3 písm. a).
+
+*Okresný súd Košice - okolie, rozsudok zo dňa 26. 1. 2016, [2T/93/2015](https://obcan.justice.sk/content/public/item/d4501c24-7c8f-4240-bdd2-a42840a0f7fd), ECLI:SK:OSKE3:2016:7515010432.6.*
+
+**Konanie po dlhší čas.** Pri obchodovaní s ľuďmi súd výslovne spojil posúdenie dĺžky obdobia podľa písmena b) s intenzitou trestného činu. V tomto prípade vychádzal z opakovaných ciest spojených s núteným žobraním.
+
+*Okresný súd Rimavská Sobota, rozsudok zo dňa 30. 1. 2019, [3T/92/2018](https://obcan.justice.sk/content/public/item/29581ac2-1fd1-4783-a20b-4623278b1a06), ECLI:SK:OSRS:2019:6918010376.3.*
 
 ### § 139 — Chránená osoba
 
@@ -792,16 +1461,125 @@ Podobne ako § 138 zavádza súhrnný pojem pre kvalifikačné okolnosti na stra
 
 Odsek 2 obsahuje dôležitý materiálny korektív — postavenie chránenej osoby sa ako kvalifikačná okolnosť uplatní len vtedy, ak trestný čin skutočne súvisel s postavením, stavom alebo vekom takej osoby (teda páchateľ o tomto postavení vedel a bolo relevantné pre spáchanie činu alebo jeho okolnosti), nie automaticky pri akomkoľvek útoku na osobu, ktorá formálne do niektorej z kategórií spadá.
 
-**Citácia z odôvodnenia NS SR (dolovaná, nekurátorská):**
+**Súčasný odkaz na dve kategórie chránenej osoby.** V prípade vydierania matky obvineného Najvyšší súd pri posúdení skutkovej vety uviedol popri sebe § 139 ods. 1 písm. c) aj písm. e). Obvinený v dovolaní nekonkretizoval, v čom mala spočívať nesprávna právna kvalifikácia. Súd v tejto časti potvrdil naplnenie znakov vydierania bez samostatného rozboru jednotlivých kategórií chránenej osoby.
 
-- *NS SR* ECLI ECLI:SK:NSSR:2021:4620010086.1, 2021-04-28
-  > „Najvyšší súd však dodáva, že konaním obvineného, popísaným v skutkovej vete, boli naplnené všetky zákonom vyžadované znaky skutkovej podstaty zločinu vydierania podľa § 189 ods. 1, ods. 2 písm. b) Trestného zákona s použitím § 139 ods. 1 písm. c), písm. e) Trestného zákona."
-- *NS SR* ECLI ECLI:SK:NSSR:2020:8717010305.1, 2020-09-02
-  > „Oboznámením sa s obsahom predloženého spisu dovolací súd zistil nasledovné skutočnosti: V poradí druhým (ostatným) rozhodnutím bol odvolacím súdom zrušený prvostupňový odsudzujúci rozsudok vo výroku o vine v bode 2/, vo výroku o treste a vo výroku o ochrannom opatrení, v rámci ktorého bol obvinený uznaný vinným zo zločinu sexuálneho násilia podľa § 200 ods. 1, ods. 2 písm. b) Trestného zákona s poukazom na § 139 ods. 1 Trestného zákon."
-- *NS SR* ECLI ECLI:SK:NSSR:2020:8315010289.1, 2020-08-25
-  > „Preto je potrebné skonštatovať, že najvyšší súd už raz právoplatne rozhodol, že aj skutok uvedený pod bodom 1) rozsudku súdu prvého stupňa je správne právne kvalifikovaný ako zločin lúpeže podľa § 188 ods. 1, ods. 2 písm. d) Trestného zákona spáchaný na chránenej osobe, a to osobe vyššieho veku [§ 139 ods. 1 písm. e) Trestného zákona], preto nie je možné, aby v tomto neskoršom konaní, na podklade neskôr podaného dovolania, z už vyššie uvedených dôvodov, dospel vo vzťahu k tejto námietke k odlišným záverom."
-- *NS SR* ECLI ECLI:SK:NSSR:2019:8213010339.1, 2019-12-03
-  > „Najvyšší súd v prvom rade považuje za potrebné zdôrazniť, že odvolací súd skutok 1), na rozdiel od právnej kvalifikácie vyslovenej v prvostupňovom rozsudku zmenil tak, že čin posúdený ako znásilnenie podľa § 199 ods. 1 Trestného zákona, nebol spáchaný na chránenej osobe v zmysle § 139 ods. 1 písm. f) Trestného zákona."
+*NS SR, uznesenie zo dňa 28. 4. 2021, [5Tdo/28/2021](https://www.nsud.sk/ws/opendata.php?getDecision&id=172132), ECLI:SK:NSSR:2021:4620010086.1.*
+
+**Súvislosť lúpeže s vekom poškodenej (§ 139 ods. 2).** Najvyšší súd v doplňujúcej úvahe rozlíšil vedomosť páchateľa o vyššom veku a význam veku pre jeho rozhodnutie konať. Ako príklad uviedol očakávanie menšieho odporu. V opise skutku takú súvislosť nenašiel. Zároveň vysvetlil, že v tej istej veci už o právnej kvalifikácii právoplatne rozhodol a pri opakovanom dovolaní nemohol tú istú námietku posúdiť odlišne.
+
+*NS SR, uznesenie zo dňa 25. 8. 2020, [4Tdo/79/2019](https://www.nsud.sk/ws/opendata.php?getDecision&id=125512), ECLI:SK:NSSR:2020:8315010289.1.*
+
+**Chránená osoba pri prenasledovaní.** Pri kvalifikácii prenasledovania podľa § 360a ods. 2 písm. a) súdy odkázali na odsek 1 písm. c). Poškodenou bola bývalá družka, ktorú obvinený po skončení vzťahu sledoval a opakovane kontaktoval. Najvyšší súd kvalifikáciu pri ustálenom skutku akceptoval. Podmienke súvislosti podľa odseku 2 sa samostatne nevenoval.
+
+*NS SR, uznesenie zo dňa 7. 8. 2019, [6Tdo/60/2018](https://www.nsud.sk/ws/opendata.php?getDecision&id=129893), ECLI:SK:NSSR:2019:2218010216.1.*
+
+**Postavenie chránenej osoby v schválenej kvalifikácii.** Pri použití § 200 ods. 2 písm. b) okresný súd odkázal na blízku osobu a odkázanú osobu podľa odseku 1 písm. c) a d). Najvyšší súd tieto odkazy uviedol pri opise schválenej dohody. Pri rozhodovaní o dovolaní preveroval zachovanie práv obhajoby a skutkové okolnosti vzťahu znovu nehodnotil.
+
+*NS SR, uznesenie zo dňa 2. 12. 2015, [3Tdo/65/2015](https://www.nsud.sk/ws/opendata.php?getDecision&id=161006), ECLI:SK:NSSR:2015:8714010120.1.*
+
+**Subjektívna súvislosť s postavením blízkej osoby.** Najvyšší súd odlíšil vedomosť páchateľa, že poškodený je jeho synom, od vplyvu tohto vzťahu na rozhodnutie konať. V posudzovanom prípade vyvodil aj presvedčenie páchateľa, že čin vďaka tomuto vzťahu spácha jednoduchšie. Preto nesúhlasil s vypustením kvalifikačného znaku podľa odseku 1 písm. c) a zrušil odvolací rozsudok.
+
+*NS SR, rozsudok zo dňa 2. 9. 2020, [3Tdo/21/2020](https://www.nsud.sk/ws/opendata.php?getDecision&id=123728), ECLI:SK:NSSR:2020:8717010305.1.*
+
+**Konkretizácia vzťahu po vrátení veci.** Pri opätovnom posúdení druhého skutku krajský súd poukázal na dlhodobé spolužitie, každodenný kontakt a znalosť psychického i fyzického stavu syna. Dospel k záveru, že ani po požití alkoholu nebola spochybnená vedomosť obžalovaného o tom, voči komu koná. Zachoval kvalifikáciu činu na blízkej osobe.
+
+*Krajský súd v Prešove, rozsudok zo dňa 24. 6. 2021, [8To/3/2021](https://obcan.justice.sk/content/public/item/4ee6fad3-cd49-4ff9-90f2-84537e0de73f), ECLI:SK:KSPO:2021:8717010305.5.*
+
+**Komu patrila dotknutá domová sloboda.** Pri použití odseku 1 písm. c) nestačilo, že spoluvlastníčkou domu bola sestra obvineného. Skutková veta viazala užívanie samostatnej izby len na iného poškodeného. Bez zistenia oprávnenia sestry užívať izbu nebolo možné jej postavením blízkej osoby odôvodniť vyššiu sadzbu.
+
+*NS SR, rozsudok zo dňa 22. 4. 2020, [4Tdo/76/2019](https://www.nsud.sk/ws/opendata.php?getDecision&id=126774), ECLI:SK:NSSR:2020:2114012497.1.*
+
+**Stav poškodenej a súvislosť so spáchaním činu.** Podľa odôvodnenia najvyššieho súdu odvolací súd akceptoval, že poškodená bola chorou osobou podľa odseku 1 písm. f). Na použitie vyššej trestnej sadzby však v skutkovej vete chýbalo vyjadrenie súvislosti podľa odseku 2. Samotný údaj o pozbavení spôsobilosti na právne úkony na tento účel nepostačoval. Najvyšší súd pritom pri posúdení základnej skutkovej podstaty zohľadnil, ako mentálne postihnutie konkrétne obmedzovalo schopnosť poškodenej pochopiť situáciu a vyhodnotiť možnosti obrany.
+
+*NS SR, uznesenie zo dňa 3. 12. 2019, [4Tdo/16/2019](https://www.nsud.sk/ws/opendata.php?getDecision&id=128178), ECLI:SK:NSSR:2019:8213010339.1.*
+
+**Matka ako chránená osoba pri vydieraní.** Pri pokračovacom konaní proti dvom poškodeným súd viazal znak chránenej osoby na tú časť skutku, ktorá smerovala voči matke obžalovaného. Právne posúdenie podľa § 189 ods. 2 písm. b) spojil s jej postavením blízkej osoby.
+
+*Okresný súd Komárno, rozsudok zo dňa 11. 4. 2019, [2T/113/2018](https://obcan.justice.sk/content/public/item/48d296a6-d4b3-4537-bb91-600f77f6b9af), ECLI:SK:OSKN:2019:4218010645.4.*
+
+**Chránená osoba pri jednej udalosti s viacerými právnymi následkami.** Okresný súd použil postavenie poškodenej ako blízkej osoby pri kvalifikácii znásilnenia. V pôvodnom rozhodnutí výslovne odmietol tú istú okolnosť opätovne použiť na prísnejšie posúdenie ublíženia na zdraví a nebezpečného vyhrážania. Odvolací súd následne zmenil rozsah súbehu.
+
+*Okresný súd Nitra, rozsudok zo dňa 5. 6. 2019, [33Tk/1/2019](https://obcan.justice.sk/content/public/item/22d57fcf-5709-404c-91b4-7f679751e826), ECLI:SK:OSNR:2019:4119010116.6.*
+
+**Dieťa ako chránená osoba pri dvoch trestných činoch.** Pri skorších hrozbách smerujúcich k vydaniu peňazí aj pri neskoršom násilnom odňatí veci okresný súd vychádzal z toho, že poškodený bol dieťaťom. Pri vydieraní aj lúpeži preto vo výroku odkázal na odsek 1 písm. a).
+
+*Okresný súd Zvolen, rozsudok zo dňa 6. 4. 2016, [2T/40/2014](https://obcan.justice.sk/content/public/item/8aa5c9ef-9566-4d97-a0cd-224c70986b65), ECLI:SK:OSZV:2016:6714010218.3.*
+
+**Vyjadrenie znaku chránenej osoby v rozhodnutí.** Najvyšší súd požadoval skutkový podklad vo výroku, odkaz v právnej vete aj vysvetlenie v odôvodnení. Opis skutkov v tejto veci považoval za dostatočný. Výhrady k subjektívnej súvislosti medzi postavením poškodeného a činom vyhodnotil v predloženej podobe ako polemiku s hodnotením dôkazov.
+
+*NS SR, uznesenie zo dňa 22. 5. 2019, [3Tdo/4/2019](https://www.nsud.sk/ws/opendata.php?getDecision&id=131192), ECLI:SK:NSSR:2019:6714010218.1.*
+
+**Postavenie poškodenej pri kvalifikácii útoku.** Okresný súd spojil ublíženie na zdraví podľa § 156 ods. 2 písm. a) s vyšším vekom poškodenej podľa odseku 1 písm. e). Pri určení vekovej kategórie vychádzal z § 127 ods. 3.
+
+*Okresný súd Žiar nad Hronom, rozsudok zo dňa 27. 11. 2018, [2T/22/2016](https://obcan.justice.sk/content/public/item/a10a622b-907c-4f01-8989-9ea97fe7cc12), ECLI:SK:OSZH:2018:6416010078.6.*
+
+**Odlišný význam veku účastníkov konfliktu.** Krajský súd potvrdil kvalifikáciu činu spáchaného na chránenej osobe vyššieho veku. Vyšší vek obžalovaného zohľadnil samostatne pri posúdení primeranosti trestu.
+
+*Krajský súd v Banskej Bystrici, rozsudok zo dňa 16. 4. 2019, [5To/26/2019](https://obcan.justice.sk/content/public/item/82e66827-c360-4b77-a70e-de047619816e), ECLI:SK:KSBB:2019:6416010078.1.*
+
+**Vzťah k napadnutej osobe.** Najvyšší súd pri kvalifikácii pokusu úkladnej vraždy posúdil manželku ako blízku osobu aj po odchode zo spoločnej domácnosti. Útok priamo súvisel s rozchodom, za ktorý sa jej obžalovaný chcel pomstiť.
+
+*NS SR, uznesenie zo dňa 26. 1. 2021, [4To/12/2020](https://www.nsud.sk/ws/opendata.php?getDecision&id=124776), ECLI:SK:NSSR:2021:9520100086.1.*
+
+**Brat ako chránená osoba v konkrétnom výroku.** Skutková veta opisuje útok počas hádky medzi bratmi. Okresný súd pri kvalifikácii vraždy odkázal na odsek 1 písm. c). Po prijatí vyhlásenia o vine súvislosť činu so vzťahom medzi bratmi osobitne nerozobral.
+
+*Okresný súd Nitra, rozsudok zo dňa 17. 7. 2018, [3Tk/1/2018](https://obcan.justice.sk/content/public/item/970727a2-03ba-4e83-a8da-08d4acb39b6f), ECLI:SK:OSNR:2018:4118010705.2.*
+
+**Skončenie družského pomeru.** Odvolací súd vypustil označenie poškodenej ako družky a nepoužil odsek 1 písm. c). Najvyšší súd upozornil na § 127 ods. 5 a na možnosť tejto kvalifikácie aj po rozchode. Vytkol tiež zmenu skutkovej vety bez doplnenia dokazovania. O konečnej kvalifikácii po vrátení veci tento rozsudok nerozhoduje.
+
+*NS SR, rozsudok zo dňa 12. 10. 2016, [6Tdo/53/2016](https://www.nsud.sk/ws/opendata.php?getDecision&id=153621), ECLI:SK:NSSR:2016:2215010520.2.*
+
+**Rozdiel medzi obžalobou a výrokom.** Pri reprodukcii obžaloby sa pri § 201 objavuje odkaz na odsek 1 písm. d). Vo výroku o vine súd použil písmeno c) v spojení s § 127 ods. 5. Postavenie blízkej osoby odôvodnil spoločnou domácnosťou.
+
+*Okresný súd Levice, rozsudok zo dňa 15. 11. 2018, [4T/54/2016](https://obcan.justice.sk/content/public/item/ec9f137e-8b61-4c00-bd9a-179d28010b5d), ECLI:SK:OSLV:2018:4316010387.9.*
+
+**Dieťa ako chránená osoba.** V odôvodnení kvalifikácie podľa § 199 ods. 2 písm. b) okresný súd výslovne označil za chránenú osobu dieťa. Vek zohľadnil aj pri konkrétnom posúdení schopnosti poškodených chápať význam odporu.
+
+*Okresný súd Nové Zámky, rozsudok zo dňa 31. 10. 2013, [3T/41/2013](https://obcan.justice.sk/content/public/item/68d3b5d8-8979-469f-bffd-2b179e49969b), ECLI:SK:OSNZ:2013:4413010100.7.*
+
+**Zrušené odvolacie uznesenie.** Pri prvom prieskume krajský súd odvodzoval súvislosť s vyšším vekom aj z výzoru poškodenej a z okolností výberu domu. Najvyšší súd v rozsudku 3Tdo/30/2019 uznesenie zrušil. Úvahy o dôkazoch nenahradili chýbajúcu súvislosť v skutkovej vete.
+
+*Krajský súd v Prešove, uznesenie zo dňa 31. 10. 2018, [2To/31/2018](https://obcan.justice.sk/content/public/item/fa0a2442-770b-4d51-b805-a7f46d7d266f), ECLI:SK:KSPO:2018:8518010066.1.*
+
+**Súvislosť veku s rozhodnutím páchateľa.** Z opisu skutku malo byť zrejmé, ako vek poškodenej ovplyvnil rozhodnutie spáchať čin. Najvyšší súd odmietol chýbajúci skutkový podklad dopĺňať vlastným hodnotením svedeckých výpovedí. Rozhodujúce bolo znenie výroku o vine.
+
+*NS SR, rozsudok zo dňa 6. 11. 2019, [3Tdo/30/2019](https://www.nsud.sk/ws/opendata.php?getDecision&id=128719), ECLI:SK:NSSR:2019:8518010066.1.*
+
+**Ako vek ovplyvnil rozhodnutie páchateľa.** Najvyšší súd vyžadoval, aby vek poškodenej založil alebo podporil rozhodnutie spáchať čin. Obvinený poznal sedemdesiatdeväťročnú susedku dlhé roky a retiazku jej strhol priamo z krku. Z tejto kombinácie okolností súd vyvodil, že musel očakávať zníženú schopnosť účinného odporu.
+
+*NS SR, uznesenie zo dňa 4. 3. 2021, [5Tdo/5/2021](https://www.nsud.sk/ws/opendata.php?getDecision&id=122837), ECLI:SK:NSSR:2021:4217010863.1.*
+
+**Medze odôvodnenia pri veku poškodenej.** Súd zaradil poškodenú medzi chránené osoby podľa ods. 1 písm. a) a použil prísnejšiu kvalifikáciu vydierania. Pri tejto subsumpcii uviedol jej vek pod osemnásť rokov. Samostatne nerozobral súvislosť činu s vekom podľa ods. 2. Z rozhodnutia preto nemožno vyvodiť všeobecné pravidlo, že vek vždy postačí.
+
+*Okresný súd Nové Zámky, rozsudok zo dňa 29. 5. 2019, [4T/114/2018](https://obcan.justice.sk/content/public/item/13f4dd9a-9b9f-47b7-b0b9-bd854bf08f27), ECLI:SK:OSNZ:2019:4418010898.7.*
+
+**Rozsah odôvodnenia pri útoku na manželku.** Súd podradil manželku pod blízke osoby podľa § 127 ods. 4 a tým odôvodnil použitie ods. 1 písm. c). Hoci v znaleckej časti zachytil dlhodobé manželské konflikty, v právnej kvalifikácii samostatne nerozobral požiadavku súvislosti podľa ods. 2.
+
+*Okresný súd Banská Bystrica, rozsudok zo dňa 19. 1. 2017, [1Tk/4/2016](https://obcan.justice.sk/content/public/item/bce632d7-8b09-407e-adc7-425ec8e888b4), ECLI:SK:OSBB:2017:6116011011.2.*
+
+**Súvislosť vyhrážania s rodinným vzťahom.** Súd zaradil bývalú manželku medzi chránené osoby podľa ods. 1 písm. c) v spojení s § 127 ods. 5. Opísal spor o kontakt so spoločnými deťmi ako podnet konfliktu a vyhodnotil aj predchádzajúce spolužitie. Samostatnú úvahu o podmienke podľa ods. 2 však nerozvinul.
+
+*Okresný súd Nitra, rozsudok zo dňa 21. 6. 2017, [21T/97/2014](https://obcan.justice.sk/content/public/item/fc2b50e4-b148-4473-8241-8b6c2ca9d252), ECLI:SK:OSNR:2017:4114011078.14.*
+
+**Chránená osoba pri vydieraní.** Prvostupňový súd pri matke obvineného odkázal na blízku osobu aj osobu vyššieho veku. Najvyšší súd prijal právnu kvalifikáciu podľa § 189 ods. 2 písm. b). Súvislosť činu s postavením alebo vekom poškodenej podľa § 139 ods. 2 osobitne nerozobral. Z rozhodnutia preto nemožno vyvodiť, že príbuzenský vzťah sám vždy postačuje.
+
+*NS SR, uznesenie zo dňa 17. 10. 2018, [3Tdo/7/2018](https://www.nsud.sk/ws/opendata.php?getDecision&id=134356), ECLI:SK:NSSR:2018:4111010676.1.*
+
+**Postavenie dieťaťa pri kvalifikácii podľa § 200 ods. 2 písm. b).** Okresný súd Bratislava V v rozsudku 2T/32/2016 z 15. decembra 2016 pri hodnotení veku poškodeného poukázal aj na jeho zjavne nedospelý vzhľad. Krajský súd v Bratislave odvolanie zamietol. Najvyšší súd pri skutku ustálenom nižšími súdmi potvrdil správnosť použitia odseku 1 písm. a). Samostatný všeobecný výklad podmienky podľa odseku 2 v tomto uznesení nepodal.
+
+*NS SR, uznesenie zo dňa 16. 10. 2018, [2Tdo/15/2018](https://www.nsud.sk/ws/opendata.php?getDecision&id=134512), ECLI:SK:NSSR:2018:1516010173.1.*
+
+**Postavenie družky pri kvalifikácii zabitia.** Krajský súd pri preskúmaní výroku o vine vychádzal zo zisteného vzťahu družky a druha. Potvrdil použitie ods. 1 písm. c) v spojení s § 147 ods. 2 písm. a). Výslovne zaznamenal, že obžalovaný túto časť právnej kvalifikácie nespochybňoval.
+
+*Krajský súd Trnava, uznesenie zo dňa 13. 10. 2016, [5To/82/2016](https://obcan.justice.sk/content/public/item/ec72db20-85c3-40a8-b36b-0a8ce18a0c8d), ECLI:SK:KSTT:2016:2516010147.2.*
+
+**Postavenie obete pri kvalifikácii vraždy.** Okresný súd označil otca obžalovaného za blízku osobu podľa ods. 1 písm. c). Túto okolnosť zohľadnil pri právnej kvalifikácii podľa § 145 ods. 2 písm. c).
+
+*Okresný súd Žilina, rozsudok zo dňa 21. 3. 2016, [3Tk/1/2014](https://obcan.justice.sk/content/public/item/ceca3ec3-defd-422b-acbc-bf477978184c), ECLI:SK:OSZA:2016:5114011335.16.*
+
+**Blízka osoba po rozchode.** Pri kvalifikácii nebezpečného prenasledovania súd zohľadnil dlhšie spolužitie v spoločnej domácnosti i opakované rozchody. Práve tieto okolnosti ho viedli k záveru, že aj po poslednom rozchode bolo možné aktérov stále vnímať ako blízke osoby.
+
+*Okresný súd Dunajská Streda, rozsudok zo dňa 14. 3. 2018, [18T/2/2018](https://obcan.justice.sk/content/public/item/4c778627-188b-4967-a78a-88490faa601d), ECLI:SK:OSDS:2018:2218010216.1.*
 
 ### § 140 — Osobitný motív
 
@@ -825,16 +1603,57 @@ Odsek 2 obsahuje dôležitý materiálny korektív — postavenie chránenej oso
 
 Ustanovenie zjednocuje šesť motívov spáchania trestného činu, ktoré sa v osobitnej časti opakovane objavujú ako kvalifikačné (priťažujúce) znaky. Popri klasických motívoch (objednávka, pomsta, zakrytie alebo uľahčenie iného trestného činu, sexuálny motív) obsahuje ustanovenie aj dva motívy so zvláštnym významom pre ďalšie ustanovenia tejto hlavy — úmysel spáchať trestný čin terorizmu (písm. d), ktorý sa priamo prepája s § 140b (trestné činy terorizmu), a nenávistný motív (písm. e), ktorý sa priamo prepája s § 140a (trestné činy extrémizmu). Nenávistný motív podľa písm. e) je vymedzený širokým okruhom chránených znakov (rasa, národ, národnosť, etnická skupina, pôvod, farba pleti, pohlavie, sexuálna orientácia, politické presvedčenie, náboženské vyznanie) a postačuje aj domnelá (nie nevyhnutne skutočná) príslušnosť obete k niektorému z týchto znakov — trestnosť teda nezávisí od toho, či sa páchateľ v skutočnosti mýlil.
 
-**Citácia z odôvodnenia NS SR (dolovaná, nekurátorská):**
+**Preukázanie pomsty ako osobitného motívu.** Najvyšší súd vychádzal z výpovede poškodeného o predchádzajúcom konflikte a najmä z opakovaných vyjadrení obžalovaného pred policajtmi, v ktorých spojil svoj zámer s udalosťou spred dvoch rokov. V spojení s jeho správaním voči poškodenému to podľa súdu preukazovalo pomstu podľa písm. b).
 
-- *NS SR* ECLI ECLI:SK:NSSR:2021:1116896200.1, 2021-05-18
-  > „(ďalej tiež „obvinený" alebo „dovolateľ") uznaný za vinného z obzvlášť závažného zločinu vraždy podľa § 145 ods. 1, ods. 2 písm. d) Trestného zákona v spojení s § 140 písm. b) Trestného zákona, ktorého sa dopustil na tom skutkovom základe, že: - dňa 15.11.2014 v čase okolo 23:45 hod."
-- *NS SR* ECLI ECLI:SK:NSSR:2021:7918010542.1, 2021-03-03
-  > „(ďalej tiež „obvinený" alebo „dovolateľ") uznaný vinným zo zločinu ublíženia na zdraví podľa § 155 ods. 1, ods. 2 písm. c) Trestného zákona s poukazom na § 140 písm. b) Trestného zákona na tom skutkovom základe, že: - dňa 23.05.2018 v čase okolo 20.15 hod."
-- *NS SR* ECLI ECLI:SK:NSSR:2020:9519100067.2, 2020-02-26
-  > „Pokiaľ konanie páchateľa (konajúceho na objednávku) dospeje aspoň do štádia pokusu na trestnom čine, konanie objednávateľa je postihnuteľné ako účastníctvo podľa § 21 ods. 1 písm. c) Trestného zákona, pričom na jeho trestnú zodpovednosť sa použijú ustanovenia o trestnej zodpovednosti páchateľa, samozrejme s výnimkou okolnosti podmieňujúcej použitie prísnejšej trestnej sadzby v podobe osobitného motívu podľa § 140 písm. a) Trestného zákona, ktorý ako už bolo naznačené možno aplikovať len v prípade tej osoby, ktorá koná na základe objednávky."
-- *NS SR* ECLI ECLI:SK:NSSR:2018:9017200206.1, 2018-06-05
-  > „Q., uznaný za vinného z pokusu obzvlášť závažného zločinu vraždy podľa § 21 ods. 1 českého Trestného zákona, § 140 ods. 1 českého Trestného zákona, za čo mu bol okrem iného uložený nepodmienečný trest odňatia slobody vo výmere 8 (osem) rokov, na výkon ktorého bol zaradený do väznice so zvýšenou ochranou, sa na území Slovenskej republiky vo vzťahu k osobe odsúdeného X."
+*NS SR, rozsudok zo dňa 2. 12. 2015, [3To/11/2015](https://www.nsud.sk/ws/opendata.php?getDecision&id=160982), ECLI:SK:NSSR:2015:9515100124.3.*
+
+**Dva účely toho istého trestného oznámenia.** Nad rámec posúdenia dovolacích námietok Najvyšší súd vysvetlil, prečo tlak na poškodenú nevylučoval súčasný úmysel zakryť vydieranie podľa písmena c). Voči poškodenej malo oznámenie slúžiť na vynútenie platby. Voči vyšetrovateľom malo podporiť obhajobu, že išlo o vrátenie pôžičky. Súd prihliadol aj na to, že poškodená oznamovateľa pri rekognícii spoznala už pred podaním oznámenia.
+
+*NS SR, uznesenie zo dňa 11. 6. 2018, [4Tdo/26/2018](https://www.nsud.sk/ws/opendata.php?getDecision&id=137043), ECLI:SK:NSSR:2018:2116010721.1.*
+
+**Útok na objednávku.** V skutkovej vete súdy opísali objednanie fyzického útoku na pracovníka daňového úradu aj postupné sprostredkovanie odmeny. Pri kvalifikácii podľa § 155 ods. 2 odkázali na písmeno a). Dovolací súd sa sústredil na tvrdenie o zrušení objednávky. Z výpovede a prepisu hovoru vyvodil len odloženie zámeru.
+
+*NS SR, uznesenie zo dňa 18. 10. 2017, [3Tdo/44/2017](https://www.nsud.sk/ws/opendata.php?getDecision&id=142811), ECLI:SK:NSSR:2017:8112010654.1.*
+
+**Konanie na objednávku a postavenie objednávateľa.** Pri vysvetlení hranice medzi prípravou a účastníctvom najvyšší súd výslovne odlíšil osobu konajúcu na objednávku od osoby, ktorá čin objednala. Osobitný motív podľa písm. a) v tejto súvislosti priradil vykonávateľovi objednávky. Pri posúdení objednávateľa ho vylúčil tak pri príprave na zločin, ako aj pri účastníctve po dosiahnutí štádia pokusu hlavným páchateľom.
+
+*NS SR, rozsudok zo dňa 26. 2. 2020, [3To/12/2019](https://www.nsud.sk/ws/opendata.php?getDecision&id=127468), ECLI:SK:NSSR:2020:9519100067.2.*
+
+**Pomsta za rozchod.** Súd vychádzal z toho, že obžalovaný pripisoval rozchod poškodenej a útokom sa jej zaň chcel odplatiť. Tento záver odôvodnil použitie písmena b) popri samostatnom zistení, že išlo o blízku osobu.
+
+*Špecializovaný trestný súd, rozsudok zo dňa 7. 9. 2020, [4T/13/2020](https://obcan.justice.sk/content/public/item/89c7ef2e-e632-427f-b0b3-de3ff353de30), ECLI:SK:SSPK:2020:9520100086.4.*
+
+**Pomsta ako sporný motív.** Okresný súd kvalifikoval usmrtenie po slovnom konflikte aj s použitím písmena b). Obvinený v dovolaní namietal, že dôkazy pomstu nepreukazujú. Najvyšší súd pre nevyužitie odvolania proti výroku o vine vecne nepreskúmal, či bol tento motív dokázaný. Z opisu časového odstupu medzi konfliktom a útokom preto nemožno vyvodzovať kritérium pomsty prijaté dovolacím súdom.
+
+*NS SR, uznesenie zo dňa 18. 5. 2021, [4Tdo/31/2020](https://www.nsud.sk/ws/opendata.php?getDecision&id=172432), ECLI:SK:NSSR:2021:1116896200.1.*
+
+**Dôkazy o pohnútke útoku.** Okresný súd spojil predchádzajúce kontakty a vyhrážky poškodenému s tým, že obžalovaný využil jeho obavu o partnerku, aby ho priviedol na miesto útoku. Odmietol obhajobu o dohodnutom súboji a vyhodnotil konanie ako pomstu súvisiacu s partnerským vzťahom.
+
+*Okresný súd Trebišov, rozsudok zo dňa 8. 4. 2019, [7T/111/2018](https://obcan.justice.sk/content/public/item/33dc35c3-ecf8-4a57-abc1-e40e833e1706), ECLI:SK:OSTV:2019:7918010542.4.*
+
+**Ako sa pomsta prejavila v opise skutku.** Najvyšší súd vyhodnotil spoločne privolanie nového partnera bývalej priateľky, výzvu na súboj, vyjadrenie útočníka, že sa po zbití poškodeného bude cítiť lepšie, a ukončenie útoku až po vyhlásení ženy, že nebude chodiť ani s jedným. Práve táto postupnosť podľa súdu dostatočne vyjadrovala pomstu aj bez doslovného pomenovania motívu.
+
+*NS SR, uznesenie zo dňa 3. 3. 2021, [4Tdo/21/2020](https://www.nsud.sk/ws/opendata.php?getDecision&id=122849), ECLI:SK:NSSR:2021:7918010542.1.*
+
+**Objednávka pri novom posudzovaní viny.** Najvyšší súd po zrušení odsúdenia v časti týkajúcej sa dovolateľa upozornil pre prípad opätovného uznania viny na vzťah písmena a) k § 144 ods. 1 a ods. 2 písm. e). Odkaz na stanovisko trestnoprávneho kolégia výslovne označil za obiter dictum. Dôvodom zrušenia bolo porušenie práva na obhajobu.
+
+*NS SR, rozsudok zo dňa 22. 8. 2018, [1TdoV/4/2018](https://www.nsud.sk/ws/opendata.php?getDecision&id=135506), ECLI:SK:NSSR:2018:9512100044.1.*
+
+**Odplata za odmietnutie obnovenia vzťahu.** Okresný súd pri úvahe o pomste spojil vyjadrenia obžalovaného s ďalšími okolnosťami prípadu a posudkom psychologičky. Kým znalkyňa uviedla žiarlivosť a snahu o pomstu ako možnú motiváciu, záver o pomste vyslovil súd. Tento rozsudok bol zrušený.
+
+*Okresný súd Nitra, rozsudok zo dňa 25. 4. 2014, [5T/19/2014](https://obcan.justice.sk/content/public/item/c0820cc9-2424-42c1-bd85-c33646b029f8), ECLI:SK:OSNR:2014:4114010204.2.*
+
+**Pomsta za oznámenie polícii.** Krajský súd spojil motív založenia požiaru s predchádzajúcim oznámením útoku na člena rodiny poškodenej. Vychádzal aj z výpovedí o následných vyhrážkach podpálením a potvrdil posúdenie všeobecného ohrozenia s poukazom na písmeno b).
+
+*Krajský súd v Košiciach, rozsudok zo dňa 27. 3. 2013, [4To/20/2013](https://obcan.justice.sk/content/public/item/219d75c3-3f4a-4342-adf8-7521e328d75d), ECLI:SK:KSKE:2013:7611010972.1.*
+
+**Súvislosť útokov.** Pri zrušení rozsudku Najvyšší súd zdôraznil časovú aj vecnú súvislosť bodnutia pred bistrom s predchádzajúcimi nenávistnými výrokmi proti moslimom vnútri. Otázku, k akému následku smeroval úmysel pri bodnutí, uložil ďalej objasniť.
+
+*NS SR, uznesenie zo dňa 7. 4. 2020, [4To/8/2019](https://www.nsud.sk/ws/opendata.php?getDecision&id=126909), ECLI:SK:NSSR:2020:9519100167.1.*
+
+**Útok bez slovného sprievodu.** Po vrátení veci súd vychádzal z obsahu predošlých vyhrážok a krátkeho odstupu medzi nimi a bodnutím. Hoci pri samotnom útoku nezaznel ďalší výrok, súd použil písm. e) pre nenávisť založenú na domnelej príslušnosti k náboženskej skupine. Úmysel usmrtiť nepovažoval za dokázaný.
+
+*Špecializovaný trestný súd, rozsudok zo dňa 17. 7. 2020, [5T/7/2019](https://obcan.justice.sk/content/public/item/74b85c58-fd76-463b-8265-10263375a574), ECLI:SK:SSPK:2020:9519100167.3.*
 
 ### § 140a — Trestné činy extrémizmu
 
@@ -870,16 +1689,9 @@ Analogicky k § 140a vymenúva toto ustanovenie taxatívny okruh trestných čin
 
 Ide o krátky, no dôležitý súhrnný pojem, ktorý zjednocuje dve najzávažnejšie formy organizovanej trestnej činnosti definované v § 129 ods. 4 a 5 — zločineckú skupinu a teroristickú skupinu — pod jediný spoločný pojem nebezpečného zoskupenia. Tento pojem sa používa v ďalších ustanoveniach zákona, ktoré viažu osobitné právne dôsledky (napríklad prísnejšie ukladanie trestov alebo osobitné procesné inštitúty) práve na páchateľov konajúcich v rámci ktoréhokoľvek z týchto dvoch typov zoskupení, bez potreby ich v každom jednotlivom ustanovení znovu oddelene vymenúvať.
 
-**Citácia z odôvodnenia NS SR (dolovaná, nekurátorská):**
+**Členstvo v zločineckej skupine pri kvalifikácii jednotlivých činov.** Pri posúdení konania ako činu člena nebezpečného zoskupenia súd skúmal aj konkrétne postavenie každého obžalovaného. Pri jednom zistil vedenie podskupiny, pri druhom neskoršie začlenenie doložené výpoveďami členov a aktívnu úlohu pri jednotlivých útokoch.
 
-- *NS SR* ECLI ECLI:SK:NSSR:2019:9518100008.4, 2019-11-12
-  > „z obzvlášť závažného zločinu úkladnej vraždy podľa § 144 ods. 1, ods. 3 písm. b) Trestného zákona s poukazom na § 141 písm. a) Trestného zákona, na tom skutkovom základe, že členovia zločineckej skupiny K."
-- *NS SR* ECLI ECLI:SK:NSSR:2019:9518100008.5, 2019-10-08
-  > „z obzvlášť závažného zločinu úkladnej vraždy podľa § 144 ods. 1, ods. 3 písm. b) Trestného zákona s poukazom na § 141 písm. a) Trestného zákona, na tom skutkovom základe, že C."
-- *NS SR* ECLI ECLI:SK:NSSR:2018:9516100121.2, 2018-09-05
-  > „z obzvlášť závažného zločinu krádeže podľa § 212 ods. 1, ods. 5 písm. a), písm. b) Trestného zákona s poukazom na § 141 písm. a) Trestného zákona obžalovaný C."
-- *NS SR* ECLI ECLI:SK:NSSR:2017:9515100093.1, 2017-05-31
-  > „E., a v bode 15) z obzvlášť závažného zločinu podielnictva podľa § 231 ods. 1 písm. a/, ods. 4 písm. b/ Trestného zákona s poukazom na § 141 písm. a/ Trestného zákona, na tom skutkovom základe, že obžalovaný P."
+*NS SR, uznesenie zo dňa 27. 3. 2014, [5To/11/2013](https://www.nsud.sk/ws/opendata.php?getDecision&id=170657), ECLI:SK:NSSR:2014:9513100009.1.*
 
 ### § 142 — Ťažká ujma na zdraví alebo smrť
 
@@ -893,17 +1705,6 @@ Ide o krátky, no dôležitý súhrnný pojem, ktorý zjednocuje dve najzávažn
 
 Odsek 1 nadväzuje na definíciu ťažkej ujmy na zdraví z § 123 ods. 3 a explicitne ju preberá aj pre účely tohto ustanovenia — ide o legislatívno-technické prepojenie, ktoré zabezpečuje jednotný výklad tohto pojmu naprieč celým zákonom vrátane kvalifikovaných skutkových podstát, kde sa spôsobenie ťažkej ujmy na zdraví objavuje ako priťažujúca okolnosť. Odsek 2 definuje smrť ako biologickú smrť mozgu (cerebrálnu smrť) — táto definícia je v súlade so súčasným medicínskym chápaním okamihu smrti človeka a je rozhodujúca pre určenie, od ktorého momentu možno hovoriť o dokonanom trestnom čine usmrtenia (na rozdiel napríklad od zastavenia srdcovej činnosti, ktoré samo osebe nemusí znamenať cerebrálnu smrť).
 
-**Citácia z odôvodnenia NS SR (dolovaná, nekurátorská):**
-
-- *NS SR* ECLI ECLI:SK:NSSR:2021:4021200018.1, 2021-05-12
-  > „pre zločin lúpeže podľa § 142 ods. 1 Trestného zákona Rakúskej republiky, v bode IV."
-- *NS SR* ECLI ECLI:SK:NSSR:2018:6017897516.1, 2018-08-01
-  > „Pri právnej kvalifikácii podľa uznaného rozhodnutia (trestný čin lúpeže podľa § 142 ods. 1 rakúskeho Trestného zákona) ide o úmyselný trestný čin s hornou hranicou trestnej sadzby prevyšujúcou päť rokov (trestná sadzba 1 až 10 rokov)."
-- *NS SR* sp. zn. 2 Tost 23/2013, 2013-07-16
-  > „P., F., na ktorého prokuratúra vo Viedni (Rakúska republika) vydala dňa 28. mája 2013, pod č. 37 St 82/13s európsky zatýkací rozkaz za účelom jeho vydania do Rakúskej republiky na trestné stíhanie pre trestný čin ťaţkej lúpeţe podľa § 142 ods. 1, § 143 druhá veta Trestného zákona Rakúskej republiky."
-- *NS SR* sp. zn. 3 Tost 22/2012, 2012-06-20
-  > „apríla 2012 pod číslom konania 55 ST 264/09G, za účelom trestného stíhania pre trestný čin ozbrojenej lúpeže, formou spolupáchateľstva podľa § 142, § 143 rakúskeho Trestného zákona s tým, že väzba jej začala plynúť dňom 2. júna 2012 o 1.00 hod."
-
 ### § 143 — Smrť viacerých osôb
 
 > **§ 143**
@@ -913,15 +1714,3 @@ Odsek 1 nadväzuje na definíciu ťažkej ujmy na zdraví z § 123 ods. 3 a expl
 **Výklad:**
 
 Záverečné ustanovenie hlavy stanovuje číselnú hranicu pre kvalifikačný pojem smrti viacerých osôb — najmenej tri osoby, čo je konzistentné s definíciou „viacerých osôb" v § 127 ods. 12. Tento pojem sa uplatňuje ako najprísnejšia kvalifikačná okolnosť pri trestných činoch proti životu (napríklad pri vražde alebo všeobecnom ohrození), kde spôsobenie smrti trom a viacerým osobám zakladá najvyššiu trestnú sadzbu v rámci danej skutkovej podstaty, typicky až doživotné odňatie slobody.
-
-**Citácia z odôvodnenia NS SR (dolovaná, nekurátorská):**
-
-- *NS SR* sp. zn. 2 Tost 23/2013, 2013-07-16
-  > „P., F., na ktorého prokuratúra vo Viedni (Rakúska republika) vydala dňa 28. mája 2013, pod č. 37 St 82/13s európsky zatýkací rozkaz za účelom jeho vydania do Rakúskej republiky na trestné stíhanie pre trestný čin ťaţkej lúpeţe podľa § 142 ods. 1, § 143 druhá veta Trestného zákona Rakúskej republiky."
-- *NS SR* sp. zn. 3 Tost 22/2012, 2012-06-20
-  > „apríla 2012 pod číslom konania 55 ST 264/09G, za účelom trestného stíhania pre trestný čin ozbrojenej lúpeže, formou spolupáchateľstva podľa § 142, § 143 rakúskeho Trestného zákona s tým, že väzba jej začala plynúť dňom 2. júna 2012 o 1.00 hod."
-- *NS SR* sp. zn. 1 Tost 2/2009, 2009-02-11
-  > „so zbraňou prepadol filiálku spoločnosti B., pričom sa zmocnil približne 157 800 eur, 1 Tost 2/2009 2 a pre ďalší trestný čin ozbrojenej lúpeže ozbrojenej lúpeže podľa § 142 ods. 1, § 143 Trestného zákona Rakúskej republiky, ktorého sa dopustil tak, že dňa 15. júla 2008 vo V."
-- *NS SR* ECLI ECLI:SK:NSSR:2018:6016897574.1, 2018-01-30
-  > „č. vo výkone trestu odňatia slobody v Rakúsku, uznaný vinným zo zločinu ťažkej lúpeže v štádiu pokusu podľa § 15, § 142 ods. 1, § 143 ods. 2, 1. prípad rakúskeho Trestného zákona, ktorého sa dopustil na tom skutkovom základe, že F."
-

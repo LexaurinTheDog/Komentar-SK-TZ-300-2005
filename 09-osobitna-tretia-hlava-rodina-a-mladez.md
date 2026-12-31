@@ -36,17 +36,6 @@ Základná skutková podstata postihuje páchateľa, ktorý má povinnosť stara
 
 Kvalifikovaná skutková podstata v odseku 2 sprísňuje trest, ak páchateľ spácha čin závažnejším spôsobom konania alebo ak sa obeťou stane dieťa mladšie ako tri roky — teda dieťa, ktoré je vzhľadom na svoj vek osobitne zraniteľné a odkázané na starostlivosť iných.
 
-**Citácia z odôvodnenia NS SR (dolovaná, nekurátorská):**
-
-- *NS SR* sp. zn. 4Tost/20/2018, 2018-06-19
-  > „Z. európsky zatýkací rozkaz, sp. zn. 5 T 210/2013, za účelom jeho dodania do výkonu trestu odňatia slobody v trvaní osem mesiacov, ktorý mu bol uložený právoplatným rozsudkom Mestského súdu v Brne z 30. septembra 2013, sp. zn. 5 T 210/2013, pre trestný čin krádeže podľa § 205 ods. 1 písm. a/ a trestný čin sprenevery podľa § 206 ods. 1 Trestného zákona Českej republiky, na skutkovom základe v ňom uvedenom."
-- *NS SR* ECLI ECLI:SK:NSSR:2015:9015898956.1, 2015-04-09
-  > „O., občanovi Slovenskej republiky za prečin krádeže podľa § 205 ods. 1 písm. a/, b/, ods. 2 Trestného zákona Českej republiky v trvaní 1 (jedného) roka nepodmienečne so zaradením na jeho výkon do väznice s dozorom, pričom súčasne rozhodol, že tento rozsudok sa vykoná a podľa § 48 ods. 2 písm. a/ Tr. zák. odsúdeného I."
-- *NS SR* sp. zn. 5 Tost 11/2017, 2017-04-04
-  > „na účel výkonu trestu odňatia slobody v Českej republike, ktorý mu bol uložený rozsudkom z 13. marca 2015, sp. zn. 4 T 20/2015 vo výmere 13 mesiacov za trestný čin krádeže a nedovoleného nadobudnutia, falšovania a pozmeňovania platobného prostriedku podľa § 205 ods. 1 písm. a/ a § 234 ods. 1 českého Trestného zákona spáchaného v spolupáchateľstve podľa § 23 českého Trestného zákona."
-- *NS SR* ECLI ECLI:SK:NSSR:2015:9015898825.1, 2015-09-08
-  > „XX (okres W.), t.č. vo výkone trestu odňatia slobody v Českej republike uznaný vinným z prečinu podvodu podľa § 209 ods. l, 2, 3 českého Trestného zákona, prečinu krádeže podľa § 205 ods. l, 2, 3 českého Trestného zákona, prečinu neoprávneného zaobstarania, falšovania a pozmenenia platobného prostriedku podľa § 234 ods.1 českého Trestného zákona, prečinu marenia výkonu úradného rozhodnutia a vykázania podľa § 337 ods.1 písm. b) českého Trestného zákona, ktorých sa dopustil na tom skutkovom základe, že: 1. v období od 10.0l.2014 do 19.02.2014 v Brne, na ul."
-
 ### § 206 — Opustenie dieťaťa
 
 > **§ 206**
@@ -71,17 +60,6 @@ Základná skutková podstata je prísnejšou obdobou § 205 — postihuje pách
 
 Odsek 2 zvyšuje trestnú sadzbu pri spáchaní závažnejším spôsobom konania alebo na dieťati mladšom ako šesť rokov. Odsek 3 predstavuje najprísnejšiu kvalifikovanú skutkovú podstatu — postihuje prípady, keď páchateľ svojím konaním skutočne spôsobí ťažkú ujmu na zdraví alebo smrť dieťaťa (teda dôjde k reálnemu poruchovému následku, nielen k ohrozeniu), alebo keď sa čin spácha za krízovej situácie, čo reflektuje osobitnú zraniteľnosť opustených detí v mimoriadnych spoločenských pomeroch.
 
-**Citácia z odôvodnenia NS SR (dolovaná, nekurátorská):**
-
-- *NS SR* ECLI ECLI:SK:NSSR:2018:1015201838.1, 2018-11-05
-  > „6.9 Z administratívneho spisu vyplýva súhlas s prepustením žalobkyne zo služobného pomeru Základnej organizácie OZP č. 8/71 OR Pezinok a Senec, ktorý bol daný dňa 24.03.2015. 6.10 Dňa 10.03.2015 obdržalo Okresné riaditeľstvo PZ v Senci a Krajské riaditeľstvo PZ v Bratislave uznesenie o vznesení obvinenia - hlásenie, z ktorého vyplýva, že voči žalobkyni bolo vznesené obvinenie podľa § 206 ods. 1 Trestného poriadku za prečin podvodu podľa § 221 ods. 1 Trestného zákona."
-- *NS SR* sp. zn. 4Tost/20/2018, 2018-06-19
-  > „Z. európsky zatýkací rozkaz, sp. zn. 5 T 210/2013, za účelom jeho dodania do výkonu trestu odňatia slobody v trvaní osem mesiacov, ktorý mu bol uložený právoplatným rozsudkom Mestského súdu v Brne z 30. septembra 2013, sp. zn. 5 T 210/2013, pre trestný čin krádeže podľa § 205 ods. 1 písm. a/ a trestný čin sprenevery podľa § 206 ods. 1 Trestného zákona Českej republiky, na skutkovom základe v ňom uvedenom."
-- *NS SR* ECLI ECLI:SK:NSSR:2015:2511010892.1, 2015-09-09
-  > „pre obzvlášť závažný zločin nedovolenej výroby omamných a psychotropných látok, jedov alebo prekurzorov, ich držanie a obchodovanie s nimi podľa § 172 ods. 1 písm. b/, písm. c/, písm. d/, ods. 2 písm. e/ Trestného zákona obsahuje všetky náležitosti vyžadované ustanovením § 206 ods. 3 Trestného poriadku."
-- *NS SR* sp. zn. 6 Tost 18/2015, 2015-06-16
-  > „bol vydaný európsky zatýkací rozkaz z 15. apríla 2015, Obvodným súdom pre Prahu 8, sp. zn. 2T 5/2014, pre trestný čin sprenevery podľa § 206 ods. 1, ods. 3 Trestného zákona Českej republiky, za účelom jeho dodania na výkon trestu odňatia slobody vo výmere 1 rok."
-
 ### § 207 — Zanedbanie povinnej výživy
 
 > **§ 207**
@@ -104,16 +82,25 @@ Ustanovenie chráni plnenie zákonnej vyživovacej alebo zaopatrovacej povinnost
 
 Kvalifikovaná skutková podstata v odseku 3 sprísňuje trest, ak páchateľ svojím konaním vydá oprávnenú osobu do nebezpečenstva núdze (teda skutočne ju pripraví o prostriedky nevyhnutné na uspokojenie základných životných potrieb), ak čin spácha závažnejším spôsobom konania, alebo ak ide o recidívu — páchateľ bol v predchádzajúcich dvadsiatich štyroch mesiacoch za taký čin odsúdený, alebo bol prepustený z výkonu trestu odňatia slobody uloženého za taký čin.
 
-**Citácia z odôvodnenia NS SR (dolovaná, nekurátorská):**
+**Dokonanie činu pri posúdení súbehu.** Prokurátor vychádzal z toho, že konanie sa skončilo až odchodom odvolacieho súdu na záverečnú poradu. Najvyšší súd pri posúdení podmienok súhrnného trestu odlíšil dokonanie činu od dokončenia konania. Za rozhodujúce považoval naplnenie zákonných znakov. Pri úmyselnom vyhýbaní sa vyživovacej povinnosti podľa vtedajšieho odseku 2 išlo o obdobie najmenej troch mesiacov v priebehu dvoch rokov. Neskoršie rozhodovanie o odvolaní vo veci výživného tak nevylúčilo súhrnný trest za súbežný útok na verejného činiteľa.
 
-- *NS SR* ECLI ECLI:SK:NSSR:2021:2316010502.1, 2021-02-17
-  > „Obvinený navrhol, aby Najvyšší súd Slovenskej republiky rozhodol tak, že: ,,Uznesením Krajského súdu v Trnave, sp. zn. 5To/70/2017, z 21. septembra 2017 a konaní, ktoré mu predchádzalo, bol z dôvodu podľa § 371 ods. 1 písm. i) Trestného poriadku porušený zákon v ust. § 207 ods. 1, ods. 3 písm. c) Trestného zákona v neprospech obvineného" a rovnako tak, že: ,,Napadnuté Uznesenie Krajského súdu v Trnave, sp. zn. 5To/70/2017, z 21. septembra 2017 a jemu predchádzajúce konanie vrátane rozsudku Okresného súdu Galanta, sp. zn. 1T/113/2016, z 19. apríla 2017 sa zrušujú"."
-- *NS SR* ECLI ECLI:SK:NSSR:2017:1408010403.1, 2017-11-29
-  > „Súd: Najvyšší súd SR Spisová značka: 3Tdo/14/2017 Identifikačné číslo spisu: 1408010403 Dátum vydania rozhodnutia: 29.11.2017 Meno a priezvisko: JUDr. Jana Kostolanská Funkcia: sudca ECLI: ECLI:SK:NSSR:2017:1408010403.1 Uznesenie Najvyšší súd Slovenskej republiky v senáte zloženom z predsedníčky JUDr. Jany Serbovej a sudcov JUDr. Gabriely Šimonovej a JUDr. Martina Bargela na neverejnom zasadnutí konanom 29. novembra 2017 v Bratislave v trestnej veci obvineného R. Q., pre prečin zanedbania povinnej výživy podľa § 207 ods. 1, ods. 3 písm. b/ Trestného zákona, o dovolaní obvineného R. Q."
-- *NS SR* ECLI ECLI:SK:NSSR:2017:3812010707.1, 2017-07-26
-  > „Najvyšší súd Slovenskej republiky poukazuje na rozhodnutie č. 6 Zbierky stanovísk Najvyššieho súdu a rozhodnutí súdov Slovenskej republiky č. 1/2013, podľa ktorého trestný čin zanedbania povinnej výživy podľa § 207 ods. 1, ods. 2 Trestného zákona je dokonaný už naplnením jeho zákonných znakov, t."
-- *NS SR* sp. zn. 3Tdo/1/2017, 2017-07-26
-  > „Najvyšší súd Slovenskej republiky poukazuje na rozhodnutie č. 6 Zbierky stanovísk Najvyššieho súdu a rozhodnutí súdov Slovenskej republiky č. 1/2013, podľa ktorého trestný čin zanedbania povinnej výživy podľa § 207 ods. 1, ods. 2 Trestného zákona je dokonaný už naplnením jeho zákonných znakov, t."
+*NS SR, rozsudok zo dňa 26. 7. 2017, [3Tdo/1/2017](https://www.nsud.sk/ws/opendata.php?getDecision&id=145340), ECLI:SK:NSSR:2017:3812010707.1.*
+
+**Úhrada nedoplatku v odvolacom konaní.** Pri výklade účinnej ľútosti Najvyšší súd kládol dôraz na uspokojenie potrieb vyživovanej osoby vrátane budúcej výživy. Pri posúdení zániku trestnosti podľa § 86 ods. 1 písm. a) preto zohľadnil aj úplnú úhradu, ktorú obvinený z vlastnej iniciatívy zabezpečil až v deň verejného zasadnutia odvolacieho súdu. Zrušil uznesenie o zamietnutí odvolania a vec vrátil krajskému súdu.
+
+*NS SR, rozsudok zo dňa 20. 3. 2019, [3Tdo/2/2019](https://www.nsud.sk/ws/opendata.php?getDecision&id=131904), ECLI:SK:NSSR:2019:1217010239.1.*
+
+**Čiastočné platby pri skúmaní obojstrannej trestnosti.** Skutok v cudzom rozhodnutí zahŕňal pätnásť platieb výživného v období od júla 2012 do decembra 2014. Krajský súd napriek týmto platbám vyhodnotil opísané neplnenie zákonnej povinnosti ako trestné aj podľa § 207 ods. 1. Najvyšší súd tento záver prevzal. V čase uznania v apríli 2019 vyžadovalo ustanovenie neplnenie najmenej tri mesiace v období dvoch rokov. Súdy samostatne nerozobrali započítanie jednotlivých platieb.
+
+*NS SR, uznesenie zo dňa 17. 4. 2019, [3Urto/5/2019](https://www.nsud.sk/ws/opendata.php?getDecision&id=131679), ECLI:SK:NSSR:2019:8018200719.1.*
+
+**Rozsah rozhodnutia o dovolaní.** Odsúdenie za zanedbanie povinnej výživy podľa ods. 1 a ods. 3 písm. b) vyplýva z opisu rozsudku okresného súdu z 9. júna 2009. Najvyšší súd dovolanie odmietol pre chýbajúce zastúpenie obhajcom. Vecne nepreskúmal obdobia neplnenia ani výpočet dlhu na výživnom.
+
+*NS SR, uznesenie zo dňa 29. 11. 2017, [3Tdo/14/2017](https://www.nsud.sk/ws/opendata.php?getDecision&id=141543), ECLI:SK:NSSR:2017:1408010403.1.*
+
+**Trvanie neplnenia vyživovacej povinnosti.** Najvyšší súd vychádzal z udržiavania protiprávneho stavu. Oznámením vznesenia obvinenia sa neplatenie nerozdelilo na dva skutky. Pri určení rozsahu dlhu bolo potrebné prihliadnuť aj na splatnosť ďalších splátok.
+
+*Najvyšší súd SR, rozsudok zo dňa 27. 7. 2017, [5Tdo/32/2017](https://www.nsud.sk/ws/opendata.php?getDecision&id=145115), ECLI:SK:NSSR:2017:3813010711.1.*
 
 ### § 208 — Týranie blízkej osoby a zverenej osoby
 
@@ -155,16 +142,25 @@ Odsek 2 rozširuje trestnosť na obdobné konanie, ktoré samo osebe nemusí dos
 
 Kvalifikované skutkové podstaty v odsekoch 3 a 4 postupne sprísňujú trest podľa závažnosti následku a okolností spáchania: spôsobenie ťažkej ujmy na zdraví alebo smrti, spáchanie z osobitného motívu, recidíva v predchádzajúcich dvadsiatich štyroch mesiacoch alebo závažnejší spôsob konania (odsek 3), a napokon najprísnejšia forma — spôsobenie ťažkej ujmy na zdraví alebo smrti viacerým osobám (odsek 4), za ktorú zákon pripúšťa aj trest odňatia slobody na doživotie.
 
-**Citácia z odôvodnenia NS SR (dolovaná, nekurátorská):**
+**Časové vymedzenie týrania a historické číslovanie.** Najvyšší súd považoval časové vymedzenie v skutkovej vete za dostatočné. Zo sústavných fyzických útokov, nadávok a vyhrážok počas takmer troch rokov vyvodil naplnenie znaku podľa § 138 písm. b). Dovolanie odmietol. V rozhodnutí sa uvádza § 208 ods. 2 písm. d), čo zodpovedá číslovaniu v júli 2012, keď sa posudzované konanie skončilo. V znení účinnom 28. apríla 2021 bol závažnejší spôsob konania uvedený v odseku 3 písm. d).
 
-- *NS SR* ECLI ECLI:SK:NSSR:2021:7715010417.1, 2021-04-28
-  > „Z uvedeného je zrejmé, že vymedzenie času skutku v skutkovej vete výrokovej časti rozsudku súdu prvého stupňa zodpovedá kvalifikačnému znaku „po dlhší čas,“ a preto musel dovolací súd konštatovať, že konanie dovolateľa bolo s poukazom na § 138 písm. b) Trestného zákona správne právne posúdené podľa § 208 ods. 1 písm. a), ods. 2 písm. d) Trestného zákona."
-- *NS SR* ECLI ECLI:SK:NSSR:2020:4217010221.1, 2020-01-22
-  > „Pre dovolací súd je podstatnou výlučne tá skutočnosť, že vo veci tvoriacej predmet dovolacieho prieskumu použitú právnu kvalifikáciu odôvodňujú všetky skutkové okolnosti, ktoré sú v popise skutku zahrnuté a ktoré vyjadrujú naplnenie príslušných znakov skutkovej podstaty označeného trestného činu, a ktoré majú zároveň tomu zodpovedajúci odraz v právnej vete, čomu zodpovedá právny záver vyjadrený v posúdení skutku ako zločinu týrania blízkej a zverenej osoby podľa § 208 ods. 1 písm. b), ods. 3 písm. d) Trestného zákona s poukazom na § 138 písm. b) Trestného zákona."
-- *NS SR* ECLI ECLI:SK:NSSR:2018:8711010304.1, 2018-03-28
-  > „Navyše dovolací súd po preskúmaní obsahu spisu dospel k záveru, že rozhodnutie súdu prvého stupňa, ako aj krajského súdu bolo vydané v súlade so zákonom a na podklade riadne zisteného skutkového i právneho stavu po zohľadnení všetkých okolností významných pre rozhodnutie a riadnu kvalifikáciu konania obvineného pod príslušnú skutkovú podstatu trestného činu podľa § 208 ods. 1 písm. a/ Trestného zákona."
-- *NS SR* sp. zn. 3Tdo/67/2017, 2018-03-28
-  > „Navyše dovolací súd po preskúmaní obsahu spisu dospel k záveru, že rozhodnutie súdu prvého stupňa, ako aj krajského súdu bolo vydané v súlade so zákonom a na podklade riadne zisteného skutkového i právneho stavu po zohľadnení všetkých okolností významných pre rozhodnutie a riadnu kvalifikáciu konania obvineného pod príslušnú skutkovú podstatu trestného činu podľa § 208 ods. 1 písm. a/ Trestného zákona."
+*NS SR, uznesenie zo dňa 28. 4. 2021, [2Tdo/26/2020](https://www.nsud.sk/ws/opendata.php?getDecision&id=124237), ECLI:SK:NSSR:2021:7715010417.1.*
+
+**Opis udalosti v uznesení o začatí trestného stíhania.** V priestupkovom spise bolo aj uznesenie z 28. novembra 2008 o začatí trestného stíhania vo veci týrania blízkej osoby a zverenej osoby. Najvyšší súd v bodoch 26 a 27 porovnal opis udalosti s podkladmi priestupkového konania. Neskoršie vznesenie obvinenia pre nebezpečné vyhrážanie podľa neho nevylúčilo totožnosť skutku.
+
+*NS SR, rozsudok zo dňa 28. 3. 2018, [5Sžo/1/2018](https://www.nsud.sk/ws/opendata.php?getDecision&id=138716), ECLI:SK:NSSR:2018:9013010007.1.*
+
+**Rozsah zásahu do rozsudku.** Krajský súd ponechal výrok o vine nedotknutý. Pri ukladaní nového súhrnného trestu vychádzal zo sadzby podľa vtedajšieho odseku 3 a po jej úprave uložil osem rokov namiesto jedenástich. Zmena sa týkala iba trestu.
+
+*Krajský súd v Nitre, rozsudok zo dňa 3. 5. 2018, [4To/27/2018](https://obcan.justice.sk/content/public/item/bec96a10-0b67-43fb-9561-75cdbef80a92), ECLI:SK:KSNR:2018:4217010221.4.*
+
+**Opakované násilie v spoločnej domácnosti po novom prejednaní veci.** Po zrušení pôvodného rozsudku okresný súd prijal vyhlásenie obžalovaného o vine. Podľa nového výroku zastrašovanie, ponižovanie, bitie a vyhrážky spôsobovali manželke fyzické aj psychické utrpenie. Súd posúdil konanie od nezisteného dňa roku 2011 do októbra 2016 podľa ods. 1 písm. a) a ods. 3 písm. d) v spojení s § 138 písm. b). Údaj o písmene vychádza z výroku okresného súdu. Krajský súd v uznesení 4To/20/2020 pri opise odsúdenia uviedol písm. b), rozhodoval však o odvolaniach proti trestu.
+
+*Okresný súd Zvolen, rozsudok zo dňa 7. 2. 2020, [3T/26/2017](https://obcan.justice.sk/content/public/item/caf11099-19b7-4c54-bae6-168276385ec6), ECLI:SK:OSZV:2020:6717010145.11.*
+
+**Utrpenie a syndróm týranej osoby.** Krajský súd vychádzal z toho, ako deti vnímali tresty a aké následky na ich vývine zistila znalkyňa. Upozornil, že hoci sa v tejto veci preukázali aj znaky syndrómu týranej osoby, jeho zistenie nepovažoval za podmienku naplnenia skutkovej podstaty.
+
+*Krajský súd Trenčín, uznesenie zo dňa 14. 8. 2018, [23To/56/2018](https://obcan.justice.sk/content/public/item/8e424eb0-c67b-4589-9dc9-5ff5ef20c3ef), ECLI:SK:KSTN:2018:3517010541.2.*
 
 ### § 209 — Únos
 
@@ -200,17 +196,6 @@ Základná skutková podstata chráni právo osoby oprávnenej podľa zákona al
 
 Kvalifikované skutkové podstaty postupne sprísňujú trestnú sadzbu podľa spôsobu spáchania a sledovaného cieľa. Odsek 2 postihuje spáchanie závažnejším spôsobom konania, z osobitného motívu, alebo ak páchateľ svojím konaním ohrozí mravný vývoj unesenej osoby. Odsek 3 sa zameriava na prípady s cudzozemským alebo majetkovým rozmerom — úmysel zavliecť unesenú osobu do cudziny, úmysel získať pre seba alebo iného značný prospech, alebo spôsobenie ťažkej ujmy na zdraví, smrti či iného obzvlášť závažného následku. Najprísnejšia sadzba v odseku 4 postihuje spáchanie činu v rámci nebezpečného zoskupenia alebo v úmysle získať prospech veľkého rozsahu — teda organizovanú alebo mimoriadne ziskovo motivovanú formu únosu.
 
-**Citácia z odôvodnenia NS SR (dolovaná, nekurátorská):**
-
-- *NS SR* ECLI ECLI:SK:NSSR:2018:8409200430.1, 2018-10-25
-  > „Podobne v rozhodnutí sp. zn. Zm I 664/26 z 26. januára 1927 Najvyšší súd ČSR ustálil, že k zločinu nactiutŕhania v zmysle § 209 trestného zákona je žiadúce, aby páchateľ niekoho u vrchnosti vinil zo zločinu, ktorý vôbec nebol spáchaný alebo bol síce spáchaný, avšak nie osobou páchateľom menovanou, pričom v subjektívnom smere je nutnou vedomosť o nepravdivosti onoho obvinenia a nestačí len nepriamy úmysel."
-- *NS SR* ECLI ECLI:SK:NSSR:2017:4110010817.1, 2017-08-01
-  > „Súd nakoniec neakceptoval návrh prokurátora kvalifikovať konanie obvinených aj ako trestný čin poškodzovania cudzích práv podľa § 209 Trestného zákona."
-- *NS SR* sp. zn. 2TdoV/3/2017, 2017-08-01
-  > „Súd nakoniec neakceptoval návrh prokurátora kvalifikovať konanie obvinených aj ako trestný čin poškodzovania cudzích práv podľa § 209 Trestného zákona.Podľa názoru prokurátora prvostupňový súd nevhodne posúdil zistené skutkové okolnosti v časti, keď sa zaoberal výlučne konaním spočívajúcim v zabezpečovaní rozsudkov Okresného súdu Levice, keď konštatoval, že splnomocnenia a čestné vyhlásenia sú nepravdivé a falošné a nie je možné, aby bol súd uvedený do omylu v rozpore s takýmto zistením."
-- *NS SR* sp. zn. 2 Tost 31/2015, 2015-09-08
-  > „v J., pre prečin podvodu podľa § 209 ods. 1 Trestného zákona Českej republiky, o sťažnosti vyžiadanej osoby proti uzneseniu Krajského súdu v Trenčíne z 19. augusta 2015, sp. zn. 2 Ntc 3/2015, takto r o z h o d o l : Podľa § 193 ods. 1, písm. c) Tr. por. sťažnosť vyžiadanej osoby P."
-
 ### § 210 — Únos
 
 > **§ 210**
@@ -228,11 +213,6 @@ Kvalifikované skutkové podstaty postupne sprísňujú trestnú sadzbu podľa s
 Ide o privilegovanú skutkovú podstatu k § 209, ktorá postihuje rovnaké konanie — odňatie dieťaťa alebo osoby postihnutej duševnou poruchou či duševne nedostatočne vyvinutej z opatery oprávnenej osoby — ak sa ho dopustí špeciálny subjekt: rodič alebo príbuzný unesenej osoby v priamom rade. Nižšia trestná sadzba oproti § 209 (odňatie slobody na šesť mesiacov až tri roky namiesto troch až ôsmich rokov) zohľadňuje skutočnosť, že páchateľom je osoba, ktorá má k unesenej osobe blízky rodinný, spravidla aj citový vzťah, a jej pohnútkou tak často býva samotný záujem o dieťa alebo osobu blízku, hoci konanie napriek tomu zasahuje do zákonom alebo úradne zverenej opatery inej oprávnenej osoby.
 
 Kvalifikovaná skutková podstata v odseku 2 sprísňuje trest pri spáchaní závažnejším spôsobom konania alebo z osobitného motívu, obdobne ako pri základnej skutkovej podstate podľa § 209.
-
-**Citácia z odôvodnenia NS SR (dolovaná, nekurátorská):**
-
-- *NS SR* sp. zn. 1 Tost 22/2009, 2009-11-02
-  > „L.) sa mal dopustil trestného činu závažnej sprenevery zneužitím právomoci podľa § 210 odsek 3 Trestného zákona Bieloruskej republiky tým, že majúc úmysel zmocniť sa finančných prostriedkov občanov formou zneužitia služobných kompetencií vo funkcii osoby riaditeľa spoločnosti „M."
 
 ### § 211 — Ohrozovanie mravnej výchovy mládeže
 
@@ -268,14 +248,14 @@ Odsek 2 osobitne postihuje zamestnávanie dieťaťa mladšieho ako pätnásť ro
 
 Kvalifikovaná skutková podstata v odseku 3 sprísňuje trestnú sadzbu, ak páchateľ spácha ktorýkoľvek z činov podľa odseku 1 alebo 2 závažnejším spôsobom konania alebo z osobitného motívu.
 
-**Citácia z odôvodnenia NS SR (dolovaná, nekurátorská):**
+**Zrušený trestný rozkaz.** Okresný súd pôvodne posudzoval zanedbanie školskej dochádzky za celý školský rok. Tento rozsah zahŕňal aj obdobie, o ktorom sa už právoplatne rozhodlo. Najvyšší súd rozsudkom 3Tdo/66/2018 trestný rozkaz zrušil. Pôvodný výrok nemožno uvádzať ako trvajúce odsúdenie.
 
-- *NS SR* ECLI ECLI:SK:NSSR:2021:4218010645.1, 2021-05-11
-  > „Navyše obvinený sa dopustil trestného činu vydierania podľa § 189 Trestného zákona, ktorý sa nenachádza v ustanovení § 211 Trestného poriadku, a teda na trestné stíhanie obvineného pre uvedený trestný čin sa nevyžaduje súhlas poškodeného."
-- *NS SR* ECLI ECLI:SK:NSSR:2020:6118010824.1, 2020-12-09
-  > „S poukazom na uvedené neobstojí ani argumentácia generálneho prokurátora vo vzťahu k nesprávnej právnej kvalifikácii zisteného skutku, nakoľko aj pre trestný čin sprenevery podľa § 213 Trestného zákona je podľa § 211 ods. 1 Trestného poriadku možno trestné stíhanie začať a v už začatom trestnom stíhaní pokračovať len so súhlasom poškodeného."
-- *NS SR* ECLI ECLI:SK:NSSR:2019:8116011840.1, 2019-07-24
-  > „za vinných zo spáchania prečinu ohrozovania mravnej výchovy mládeže podľa § 211 ods. 1 písm. b) zák. č. 300/2005 Z. z. Trestného zákona (ďalej len „Trestný zákon"), ktorého sa dopustili na tom skutkovom základe, že - v školskom roku 2015/2016 v obci Y."
-- *NS SR* sp. zn. 2 Tost 26/2013, 2013-08-20
-  > „pre trestný čin lúpeže podľa § 211 Trestného zákona Rumunska na neverejnom zasadnutí 20. augusta 2013 v Bratislave o sťažnosti vyžiadanej osoby proti uzneseniu Krajského súdu v Trenčíne z 2. augusta 2013, sp. zn. 2 Ntc 7/2013, takto rozhodol: Podľa § 193 ods. 1 písm. c/ Tr. por. sťažnosť vyžiadanej osoby E."
+*Okresný súd Prešov, trestný rozkaz zo dňa 28. 9. 2016, [4T/103/2016](https://obcan.justice.sk/content/public/item/be3e80d7-834c-4883-b163-8d626ea12638), ECLI:SK:OSPO:2016:8116011840.1.*
 
+**Jeden následok vo vzťahu k dvom deťom.** Najvyšší súd vychádzal z reálneho nebezpečenstva spustnutia, pričom samotný morálny úpadok ešte nemusel nastať. V posudzovanom období nepovažoval počet detí za určujúci pre počet skutkov. Ďalšie stíhanie pripustil iba za obdobie po oznámení vznesenia obvinenia.
+
+*NS SR, rozsudok zo dňa 24. 7. 2019, [3Tdo/66/2018](https://www.nsud.sk/ws/opendata.php?getDecision&id=130016), ECLI:SK:NSSR:2019:8116011840.1.*
+
+**Výsledok po vrátení veci.** Po vylúčení už rozhodnutého obdobia okresný súd vychádzal zo správy školy a zo zistenia 82 neospravedlnených hodín za zostávajúce obdobie. V takto vymedzenom skutku nezistil naplnenie znakov prečinu a trestné stíhanie zastavil. Ide o hodnotenie konkrétneho skutku po zrušení trestného rozkazu rozsudkom 3Tdo/66/2018.
+
+*Okresný súd Prešov, uznesenie zo dňa 28. 8. 2019, [4T/103/2016](https://obcan.justice.sk/content/public/item/efddb1c1-dbf7-41a2-a1d2-dfab33b66a8a), ECLI:SK:OSPO:2019:8116011840.4.*

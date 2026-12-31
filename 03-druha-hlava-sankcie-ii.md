@@ -34,16 +34,9 @@
 
 Trest domáceho väzenia je alternatívou k nepodmienečnému trestu odňatia slobody pri menej závažnej kriminalite — podmienkami sú horná hranica trestnej sadzby neprevyšujúca desať rokov, postačivosť tohto trestu vzhľadom na povahu činu a osobu páchateľa, písomný sľub odsúdeného zdržiavať sa v obydlí a súčinnosť pri kontrole, a napokon reálna technická uskutočniteľnosť kontroly (odsek 1). Výmera je jeden rok až päť rokov, s korekciou nadol na dolnú hranicu sadzby trestu odňatia slobody, ak je ustanovená (odsek 2). Obsahom trestu je povinnosť zdržiavať sa v obydlí (vrátane priľahlých vonkajších priestorov), viesť riadny život a podrobiť sa technickej kontrole (odsek 3), pričom súd môže popri tom uložiť aj ďalšie obmedzenia a povinnosti podľa § 51 ods. 3 a 4 (odsek 4). Odsek 5 pripúšťa výnimočné opustenie obydlia len so súhlasom probačného a mediačného úradníka a z naliehavého dôvodu, pričom tento čas sa napriek opusteniu obydlia do výkonu trestu započítava. Odsek 6 upravuje sankciu za neplnenie trestu — premenu na nepodmienečný trest odňatia slobody v pomere deň za deň.
 
-**Citácia z odôvodnenia NS SR (dolovaná, nekurátorská):**
+**Premena trestu a prípustnosť dovolania.** V bode 15 ústavný súd reprodukuje rozlíšenie, z ktorého vychádzal najvyšší súd pri premene podľa vtedajšieho ods. 6. Súd skúmal plnenie obmedzení a povinností a prípadné marenie technickej kontroly. O vine už bolo rozhodnuté. Vylúčenie dovolania odsúdeného proti rozhodnutiu o sťažnosti v tejto veci ústavný súd nepovažoval za svojvoľné (bod 17).
 
-- *NS SR* ECLI ECLI:SK:NSSR:2021:9519100278.1, 2021-03-24
-  > „Podľa § 53 ods. 1 Trestného zákona účinného v čase spáchania súd obvinenému uložil peňažný trest vo výške 400.000,- Sk, v prepočte 13.277,57 €."
-- *NS SR* ECLI ECLI:SK:NSSR:2020:9505100014.1, 2020-09-07
-  > „Súčasne mu podľa § 53 ods. 1 Trestného zákona uložil peňažný trest vo výške 5.000,- Eur (päťtisíc eur) a pre prípad, že by výkon trestu mohol byť úmyselne zmarený, náhradný trest odňatia slobody vo výmere 1 (jeden) rok (§ 54 ods. 3 Trestného zákona)."
-- *NS SR* ECLI ECLI:SK:NSSR:2020:9505100014.3, 2020-06-29
-  > „Podľa § 53 ods. 1 Trestného zákona súd prvého stupňa obžalovaným X.."
-- *NS SR* ECLI ECLI:SK:NSSR:2020:5113011474.1, 2020-04-21
-  > „Podľa § 53 ods. 1 Trestného zákona uložil súd prvého stupňa obvinenému Ing."
+*Ústavný súd SR, uznesenie zo dňa 28. 10. 2021, [II. ÚS 499/2021](https://www.ustavnysud.sk/docDownload/61672c81-16ee-4a57-87b4-6ae62ce1b7df).*
 
 ### § 54 a § 55 — Trest povinnej práce
 
@@ -75,16 +68,9 @@ Trest domáceho väzenia je alternatívou k nepodmienečnému trestu odňatia sl
 
 Trest povinnej práce je vyhradený pre prečiny s hornou hranicou trestnej sadzby odňatia slobody do päť rokov, vo výmere 40 až 300 hodín (§ 54). Odsek 1 § 55 stanovuje ročnú lehotu na výkon trestu a možnosť pripojiť ďalšie obmedzenia a povinnosti (typicky náhradu škody); písmená a) až d) vymenúvajú okolnosti, ktoré sa do plynutia tejto lehoty nezapočítavajú (práceneschopnosť bez pridelenej práce, vojenská služba, pobyt v cudzine, väzba či výkon iného trestu odňatia slobody). Odsek 2 vylučuje uloženie trestu dlhodobo práceneschopným a invalidným osobám a odsek 3 zdôrazňuje osobný a bezodplatný charakter výkonu vo voľnom čase. Odsek 4 upravuje premenu na nepodmienečný trest odňatia slobody pri zavinenom neplnení (v pomere dve nevykonané hodiny za jeden deň odňatia slobody), zatiaľ čo odsek 5 umožňuje súdu od výkonu trestu upustiť pri objektívnych prekážkach, ktoré odsúdený nezavinil (trvalá práceneschopnosť, invalidita, iné závažné dôvody).
 
-**Citácia z odôvodnenia NS SR (dolovaná, nekurátorská):**
+**Posúdenie vhodnosti povinnej práce.** Okresný súd pri návrhu na tento druh trestu posudzoval, či postačí na nápravu obžalovanej. Za významné považoval spáchanie jedného útoku v skúšobnej dobe skoršieho podmienečného odsúdenia. Návrhu obhajoby nevyhovel.
 
-- *NS SR* ECLI ECLI:SK:NSSR:2021:9519100278.1, 2021-03-24
-  > „Podľa § 54 ods. 3 Trestného zákona účinného v čase spáchania skutku pre prípad, že by výkon tohto trestu mohol byť úmyselne zmarený, ustanovil súd náhradný trest odňatia slobody vo výmere 8 mesiacov."
-- *NS SR* ECLI ECLI:SK:NSSR:2020:9505100014.1, 2020-09-07
-  > „Súčasne mu podľa § 53 ods. 1 Trestného zákona uložil peňažný trest vo výške 5.000,- Eur (päťtisíc eur) a pre prípad, že by výkon trestu mohol byť úmyselne zmarený, náhradný trest odňatia slobody vo výmere 1 (jeden) rok (§ 54 ods. 3 Trestného zákona)."
-- *NS SR* ECLI ECLI:SK:NSSR:2020:9505100014.3, 2020-06-29
-  > „uložil aj peňažný trest vo výmere po 300 000 Sk (9 958,18 eur), a pre prípad jeho úmyselného zmarenia obom podľa § 54 ods. 3 Trestného zákona zhodne ustanovil náhradné tresty odňatia slobody v trvaní 1 rok."
-- *NS SR* ECLI ECLI:SK:NSSR:2020:5113011474.1, 2020-04-21
-  > „aj peňažný trest vo výške 4 000,- eur (štyritisíc eur) a podľa § 54 ods. 3 Trestného zákona, pre prípad, že by výkon peňažného trestu mohol byť úmyselne zmarený, mu ustanovil náhradný trest odňatia slobody vo výmere 2 (dva) mesiace."
+*Okresný súd Dunajská Streda, rozsudok zo dňa 18. 7. 2018, [4T/139/2017](https://obcan.justice.sk/content/public/item/c31b6223-0696-491c-863d-19af4aeab2ad), ECLI:SK:OSDS:2018:2217010540.2.*
 
 ### § 56 a § 57 — Peňažný trest
 
@@ -118,16 +104,167 @@ Peňažný trest má dva samostatné dôvody uloženia: odsek 1 ho viaže na úm
 
 § 57 dopĺňa ukladanie peňažného trestu o hmotné poistky: súd musí prihliadnuť na pomery páchateľa a trest neuloží, ak je zrejmé, že ho odsúdený nezaplatí (odsek 1) — vylučuje sa tak iluzórne ukladanie nevymožiteľných trestov. Zaplatená suma pripadá štátu (odsek 2). Kľúčovým poistným mechanizmom je náhradný trest odňatia slobody až na päť rokov pre prípad úmyselného marenia výkonu peňažného trestu (odsek 3), ktorý však nesmie spolu s uloženým trestom odňatia slobody presiahnuť zákonom dovolenú hranicu sadzby; ak by táto hranica bola prekročená, alebo ak sa peňažný trest ukladá popri doživotí, náhradný trest sa neustanoví vôbec (odsek 4).
 
-**Citácia z odôvodnenia NS SR (dolovaná, nekurátorská):**
+**Majetkový prospech z prijatia úplatku.** Inšpektor práce prevzal 1 000 eur. Okrem trestu odňatia slobody mu súd uložil peňažný trest 1 500 eur. Odvolací súd spojil jeho uloženie so získaním majetkového prospechu úmyselnou trestnou činnosťou a pri posúdení primeranosti prihliadol na majetkové pomery obžalovaného. Pre prípad úmyselného zmarenia výkonu peňažného trestu prvostupňový súd ustanovil náhradný trest odňatia slobody na jeden mesiac.
 
-- *NS SR* ECLI ECLI:SK:NSSR:2020:9519100165.1, 2020-05-27
-  > „So záverom Špecializovaného trestného súdu vo vzťahu k uloženému peňažnému trestu vo výške 500,- EUR podľa § 56 ods. 1, ods. 2 Trestného zákona, spolu s náhradným trestom odňatia slobody v trvaní 3 mesiace pre prípad, že by výkon peňažného trestu mohol byť úmyselne zmarený podľa § 57 ods. 3 Trestného zákona, sa najvyšší súd stotožnil ako s logicky správnym a majúcim základ v relevantných zákonných ustanoveniach."
-- *NS SR* ECLI ECLI:SK:NSSR:2021:8316010767.1, 2021-05-18
-  > „Podľa § 56 ods. 1 Trestného zákona obvinenému uložil aj peňažný trest vo výmere 400 eur."
-- *NS SR* ECLI ECLI:SK:NSSR:2021:9514100101.1, 2021-04-15
-  > „Podľa § 56 ods. 1 Trestného zákona na peňažný trest vo výmere 2.000,- € (dvetisíc eur) a pre prípad úmyselného zmarenia jeho výkonu podľa § 57 ods. 2 Trestného zákona k náhradnému trestu odňatia slobody vo výmere 8 (osem) mesiacov."
-- *NS SR* ECLI ECLI:SK:NSSR:2021:1019200375.1, 2021-04-15
-  > „Podľa § 13 ods. 2 zák. č. 183/2011 Z. z. o uznávaní a výkone rozhodnutí o peňažnej sankcii v Európskej únii a o zmene a doplnení niektorých zákonov s poukazom na § 57 ods. 3 Trestného zákona sa povinnému Z. D., nar."
+*NS SR, uznesenie zo dňa 21. 1. 2015, [3To/5/2014](https://www.nsud.sk/ws/opendata.php?getDecision&id=165171), ECLI:SK:NSSR:2015:9513100045.1.*
+
+**§ 56 ods. 1 a 2 — Majetkový prospech a výmera peňažného trestu.** Špecializovaný trestný súd nepovažoval úmysel získať majetkový prospech za dostatočne preukázaný. Na odsek 1 odkázal pri výmere a pri ukladaní trestu za prečin uviedol aj odsek 2. Súčasne uložený trest odňatia slobody neskôr zrušil Najvyšší súd vo veci 3To/1/2020.
+
+*Špecializovaný trestný súd, rozsudok zo dňa 18. 9. 2019, [3T/20/2019](https://obcan.justice.sk/content/public/item/36a75271-221b-471c-a5a0-c1d1ae7c647f), ECLI:SK:SSPK:2019:9519100165.5.*
+
+**§ 56 ods. 1 a 2 — Dostatočnosť peňažného trestu.** Po zrušení trestu odňatia slobody a zákazu činnosti Najvyšší súd ponechal peňažný trest 500 eur. Pri posúdení jeho dostatočnosti zohľadnil charakter a spôsob spáchania podplácania aj osobu obžalovaného.
+
+*NS SR, rozsudok zo dňa 27. 5. 2020, [3To/1/2020](https://www.nsud.sk/ws/opendata.php?getDecision&id=126404), ECLI:SK:NSSR:2020:9519100165.1.*
+
+**§ 56 ods. 1 — Snaha získať prospech.** Uloženie peňažného trestu 400 eur popri podmienečne odloženom treste odňatia slobody okresný súd odôvodnil majetkovou povahou podvodu a snahou obžalovaného získať neoprávnený majetkový prospech.
+
+*Okresný súd Humenné, rozsudok zo dňa 5. 9. 2018, [3T/139/2016](https://obcan.justice.sk/content/public/item/171e667c-2844-486e-b8f6-97c690c1997a), ECLI:SK:OSHE:2018:8316010767.5.*
+
+**§ 56 ods. 1 — Preskúmanie peňažného trestu za podvod.** Krajský súd pri zamietnutí odvolania výslovne potvrdil splnenie podmienok na uloženie peňažného trestu 400 eur. Samostatnú úvahu o výpočte sumy nerozviedol.
+
+*Krajský súd v Prešove, uznesenie zo dňa 15. 8. 2019, [9To/4/2019](https://obcan.justice.sk/content/public/item/a264c983-8956-479b-beb7-236796a54d25), ECLI:SK:KSPO:2019:8316010767.4.*
+
+**Peňažný trest za ublíženie na zdraví.** Krajský súd uložil podľa odsekov 1 a 2 peňažný trest 160 eur. Pri voľbe vtedajšej dolnej hranice zohľadnil popri veku a predchádzajúcom živote obžalovaného aj to, že z mesačného dôchodku aspoň 400 eur dokáže trest zaplatiť.
+
+*Krajský súd v Banskej Bystrici, rozsudok zo dňa 16. 4. 2019, [5To/26/2019](https://obcan.justice.sk/content/public/item/82e66827-c360-4b77-a70e-de047619816e), ECLI:SK:KSBB:2019:6416010078.1.*
+
+**§ 56 ods. 1 — Peňažný trest popri podmienečnom odsúdení.** V rozhodnutí o nepriamej korupcii zostal popri ročnom treste s odkladom aj peňažný trest 3 000 eur. Pri posúdení skutku najvyšší súd vychádzal zo zištného konania v prospech záujemcov o kúpu pozemkov, hoci u obžalovanej nezistil vyhliadku na konkrétnu vlastnú finančnú výhodu.
+
+*NS SR, uznesenie zo dňa 20. 5. 2020, [3To/7/2019](https://www.nsud.sk/ws/opendata.php?getDecision&id=126296), ECLI:SK:NSSR:2020:9519100005.1.*
+
+**Splátky peňažného trestu.** Okresný súd pri nedbanlivostnom ublížení na zdraví považoval vzhľadom na okolnosti činu a osobu obžalovaného za postačujúci samostatný peňažný trest 400 eur. Podľa odseku 3 určil dve mesačné splátky po 200 eur.
+
+*Okresný súd Poprad, rozsudok zo dňa 12. 6. 2019, [5T/137/2014](https://obcan.justice.sk/content/public/item/32bab8e1-85b7-4c5b-8973-bfeff0cd0c53), ECLI:SK:OSPP:2019:8714010506.11.*
+
+**Chýbajúci odkaz na odsek 1 vo výroku.** Krajský súd vytkol, že okresný súd pri uložení peňažného trestu popri odseku 2 neuviedol aj odsek 1. Keďže druh a výmeru trestu považoval za správne a chyba neovplyvnila postavenie obžalovaného, upozornil na ňu v odôvodnení a výrok nezrušil.
+
+*Krajský súd v Prešove, uznesenie zo dňa 11. 3. 2020, [10To/30/2019](https://obcan.justice.sk/content/public/item/2f166ea7-75b8-4373-a968-1c0ecf82f13d), ECLI:SK:KSPO:2020:8714010506.3.*
+
+**Peňažný trest popri podmienečnom odklade.** Súčasťou schválenej dohody o vine a treste za poškodzovanie finančných záujmov Európskych spoločenstiev bol aj peňažný trest 10 000 eur. Podmienečný odklad sa vo výroku týkal výkonu dvojročného trestu odňatia slobody.
+
+*Špecializovaný trestný súd, rozsudok zo dňa 14. 7. 2014, [4T/6/2014](https://obcan.justice.sk/content/public/item/5c862a19-e94e-4e10-96c5-a68f8202b8e3), ECLI:SK:SSPK:2014:9514100020.2.*
+
+**Samostatný peňažný trest.** Za prečin skresľovania údajov hospodárskej a obchodnej evidencie okresný súd uložil peňažný trest 1 000 eur. Pri voľbe tohto trestu zohľadnil osobu obžalovanej aj jej správanie počas deviatich rokov od skutku.
+
+*Okresný súd Komárno, rozsudok zo dňa 10. 10. 2018, [1T/88/2017](https://obcan.justice.sk/content/public/item/72eecafa-f4e5-4f56-a172-48ea174693eb), ECLI:SK:OSKN:2018:4217010768.6.*
+
+**Majetkový prospech a voľba trestu.** Súd zvažoval peňažný trest pri pomocníkovi aj príjemcovi úplatku, keďže obaja sledovali a získali majetkový prospech. Po zohľadnení dôvodov, pre ktoré tento trest neuložil ďalším osobám, nepovažoval za spravodlivé uložiť ho príjemcovi len preto, že pracoval a trest by bol vykonateľný.
+
+*Špecializovaný trestný súd, rozsudok zo dňa 16. 7. 2020, [4T/31/2019](https://obcan.justice.sk/content/public/item/edeb0416-4aae-41fa-8b5b-4e902837506c), ECLI:SK:SSPK:2020:9519100240.7.*
+
+**Samostatný peňažný trest za podplácanie.** Prvostupňový súd uložil 300 eur popri dvoch rokoch odňatia slobody s podmienečným odkladom. Odvolací súd po zrušení výroku o treste uložil podľa ods. 1 a 2 rovnakú sumu už bez podmienečného odsúdenia. Zohľadnil aj bezúhonnosť a hodnotu sľúbeného plnenia.
+
+*NS SR, rozhodnutie zo dňa 10. 6. 2021, [5To/12/2020](https://www.nsud.sk/ws/opendata.php?getDecision&id=172452), ECLI:SK:NSSR:2021:9519100296.1.*
+
+**Výpočet dolnej hranice podľa právnej úpravy použitej v rozsudku.** Z pôvodného rozpätia od 160 do 331 930 eur vychádzal rozdiel 331 770 eur. Pri prevahe priťažujúcich okolností súd pripočítal k pôvodnej dolnej hranici tretinu rozdielu, teda 110 590 eur. Suma 1 500 eur uložená krajským súdom preto nedosahovala upravenú hranicu 110 750 eur. Dovolací súd túto hranicu vypočítal, sám taký trest neuložil.
+
+*NS SR, rozsudok zo dňa 24. 3. 2021, [1Tdo/18/2020](https://www.nsud.sk/ws/opendata.php?getDecision&id=124385), ECLI:SK:NSSR:2021:4114011078.1.*
+
+**Návrh na ďalší trest pri podplácaní.** Odvolací súd prihliadol na druh a výmeru už uloženého podmienečného trestu odňatia slobody a na to, že išlo o prvý preukázaný exces obžalovaného. V týchto okolnostiach považoval účel trestu z hľadiska všeobecnej aj individuálnej prevencie za dosiahnuteľný aj bez peňažného trestu. Odvolanie prokurátora proti výroku o treste zamietol.
+
+*NS SR, uznesenie zo dňa 25. 6. 2020, [5To/6/2020](https://www.nsud.sk/ws/opendata.php?getDecision&id=125805), ECLI:SK:NSSR:2020:9519100140.1.*
+
+**Prípustnosť peňažného trestu ako jedinej sankcie.** Všeobecná možnosť uložiť peňažný trest nepostačovala na uloženie samostatných peňažných trestov 2 000 eur a 1 500 eur. Pri použitej kvalifikácii poškodzovania veriteľa vyžadoval vtedajší § 34 ods. 6 aj odňatie slobody. NS vytkol nesprávny druh samostatne uloženého trestu, výšku súm nepovažoval za rozhodujúcu.
+
+*NS SR, rozsudok zo dňa 1. 6. 2016, [3Tdo/73/2015](https://www.nsud.sk/ws/opendata.php?getDecision&id=156237), ECLI:SK:NSSR:2016:5112011350.1.*
+
+**Peňažný trest popri odňatí slobody.** Okresný súd vychádzal z majetkového prospechu získaného úmyselným činom. Pri určení sumy zohľadnil aj dĺžku súčasne ukladaného trestu odňatia slobody. Za postačujúcu považoval výmeru bližšie k dolnej hranici vtedajšej sadzby a uložil peňažný trest 15 000 eur.
+
+*Okresný súd Liptovský Mikuláš, rozsudok zo dňa 18. 6. 2018, [3T/35/2014](https://obcan.justice.sk/content/public/item/3ddcef9b-8099-4f93-9469-a013d11b08eb), ECLI:SK:OSLM:2018:5614010187.9.*
+
+**Výber peňažného trestu.** Súd zohľadnil povahu podvodu, jeho následok a dovtedajší bezúhonný život páchateľa. Na dosiahnutie individuálnej a generálnej prevencie považoval za postačujúci peňažný trest 300 eur.
+
+*Okresný súd Košice II, rozsudok zo dňa 23. 6. 2016, [3T/153/2012](https://obcan.justice.sk/content/public/item/66ac2b9b-904b-46dc-a0fe-52d988656246), ECLI:SK:OSKE2:2016:7212011674.7.*
+
+<a name="jud-sk-57"></a>
+
+**Reálna schopnosť zaplatiť peňažný trest.** Obhajoba argumentovala priaznivými účinkami zaplatenia trestu na budúcnosť mladistvého. Súd skúmal aj možnosť úhrady. Vychádzal z jeho vyjadrenia o nezamestnanosti a nemajetnosti, chýbajúceho údaja o príjme a absencie dokladu o zmene pomerov. Pri čítaní odkazu súdu na odsek 1 treba zohľadniť aj osobitnú úpravu zárobkovej činnosti a majetkových pomerov mladistvého v § 114 ods. 1.
+
+*Okresný súd Malacky, rozsudok zo dňa 1. 2. 2019, [1T/101/2018](https://obcan.justice.sk/content/public/item/7bda8fcb-416f-4d68-ab50-40f0d3f45f3e), ECLI:SK:OSMA:2019:1618010708.2.*
+
+**Určenie sumy podľa príjmu a následná zmena náhradného trestu.** Pri voľbe peňažného trestu za prečin podľa § 56 súd považoval odňatie slobody za neprimerane prísne. Pri mesačnom príjme 1 100 eur zvolil sumu 1 000 eur, aby trest citeľne zasiahol do pomerov páchateľa. Prvostupňový výrok o treste vrátane desaťmesačného náhradného trestu bol zrušený. Najvyšší súd vo veci 6To/11/2019 za rovnakú sumu ustanovil náhradný trest tridsať dní.
+
+*Špecializovaný trestný súd, rozsudok zo dňa 25. 9. 2019, [4T/20/2019](https://obcan.justice.sk/content/public/item/194ba205-298c-4762-b3f6-dc682cefa20d), ECLI:SK:SSPK:2019:9519100161.3.*
+
+**Účel a primeranosť náhradného trestu podľa odseku 3.** Náhradný trest má predovšetkým motivovať páchateľa zaplatiť peňažný trest hrozbou odňatia slobody pre prípad úmyselného zmarenia jeho výkonu. Pri sume 1 000 eur považoval najvyšší súd desať mesiacov odňatia slobody za nevyvážený zásah do osobnej slobody. Ustanovil tridsať dní. Číselné príklady v odôvodnení ilustrujú úvahu o primeranosti v tejto veci. Pri vyšších sumách súd výslovne zdôraznil potrebu ďalšieho posúdenia primeranosti.
+
+*NS SR, rozsudok zo dňa 3. 3. 2021, [6To/11/2019](https://www.nsud.sk/ws/opendata.php?getDecision&id=122825), ECLI:SK:NSSR:2021:9519100161.3.*
+
+**Náhradný trest pri úhrnnom peňažnom treste.** Najvyšší súd v prehľade prvostupňového rozhodnutia uviedol, že k úhrnnému peňažnému trestu 300 eur za ublíženie na zdraví a výtržníctvo okresný súd ustanovil deväť dní odňatia slobody pre prípad úmyselného zmarenia výkonu peňažného trestu. Ide o konkrétnu výmeru zo skoršieho výroku. Dovolací súd v tejto veci nevyslovil všeobecné pravidlo prevodu sumy na dni.
+
+*NS SR, uznesenie zo dňa 18. 12. 2019, [3Tdo/74/2019](https://www.nsud.sk/ws/opendata.php?getDecision&id=128053), ECLI:SK:NSSR:2019:5116011337.1.*
+
+**Dve odlišné výmery v prvostupňovom výroku.** Pri peňažnom treste 15 000 eur pre príjemcu úplatkov súd určil náhradný trest jeden rok, pri samostatnom peňažnom treste 1 000 eur pre poskytovateľa jeden mesiac. Vo vzťahu k príjemcovi bol rozsudok v odvolacom konaní 2To/13/2014 zrušený.
+
+*Špecializovaný trestný súd, rozsudok zo dňa 31. 7. 2014, [1T/23/2013](https://obcan.justice.sk/content/public/item/4ed55d9b-5bf2-4baa-b97e-f9dfe60f4040), ECLI:SK:SSPK:2014:9513100142.3.*
+
+**Výmera po novom rozhodnutí o vine a treste.** Pri peňažnom treste 15 000 eur pre príjemcu úplatkov určil odvolací súd pre prípad úmyselného zmarenia jeho výkonu náhradný trest jeden mesiac. Hoci odôvodnenie hovorí o rovnakom treste, v tejto časti sa výrok od prvostupňového líši.
+
+*NS SR, rozsudok zo dňa 19. 1. 2016, [2To/13/2014](https://www.nsud.sk/ws/opendata.php?getDecision&id=160542), ECLI:SK:NSSR:2016:9513100142.1.*
+
+**Peňažný trest a náhradný trest pri úmyselnom zmarení výkonu.** Pri jednom zo spoluobžalovaných okresný súd zohľadnil priznanie a úprimnú ľútosť a na nápravu považoval za postačujúci úhrnný peňažný trest 1 000 eur. Podľa § 57 ods. 3 pre prípad úmyselného zmarenia výkonu určil náhradný trest odňatia slobody na 30 dní.
+
+*Okresný súd Námestovo, rozsudok zo dňa 31. 10. 2013, [4T/117/2012](https://obcan.justice.sk/content/public/item/153525cd-62b8-4bc3-ace5-ce0bfb42c30d), ECLI:SK:OSNO:2013:5812010329.4.*
+
+**§ 57 ods. 3 — Náhradný trest pri úmyselnom zmarení výkonu.** K peňažnému trestu 500 eur Špecializovaný trestný súd určil trojmesačný náhradný trest odňatia slobody pre prípad úmyselného zmarenia výkonu peňažného trestu. Táto časť zostala po odvolacom rozhodnutí 3To/1/2020 nedotknutá.
+
+*Špecializovaný trestný súd, rozsudok zo dňa 18. 9. 2019, [3T/20/2019](https://obcan.justice.sk/content/public/item/36a75271-221b-471c-a5a0-c1d1ae7c647f), ECLI:SK:SSPK:2019:9519100165.5.*
+
+**§ 57 ods. 2 a 3 — Pripísanie zaplatenej sumy štátu.** Najvyšší súd považoval uvedenie tohto následku priamo vo výroku za nadbytočné, keďže vyplýval zo zákona. Formálnu chybu nepovažoval za dôvod zasiahnuť do peňažného trestu. Ponechal aj trojmesačný náhradný trest pre prípad úmyselného zmarenia jeho výkonu.
+
+*NS SR, rozsudok zo dňa 27. 5. 2020, [3To/1/2020](https://www.nsud.sk/ws/opendata.php?getDecision&id=126404), ECLI:SK:NSSR:2020:9519100165.1.*
+
+**§ 57 ods. 3 — Dva odlišné tresty odňatia slobody.** Pre prípad úmyselného zmarenia výkonu peňažného trestu súd ustanovil náhradný trest na štyri mesiace. Podmienečný odklad so skúšobnou dobou jedného roka sa týkal samostatne uloženého trojmesačného trestu.
+
+*Okresný súd Humenné, rozsudok zo dňa 5. 9. 2018, [3T/139/2016](https://obcan.justice.sk/content/public/item/171e667c-2844-486e-b8f6-97c690c1997a), ECLI:SK:OSHE:2018:8316010767.5.*
+
+**§ 57 ods. 3 — Náhradný trest v odvolacom prieskume.** Krajský súd pri peňažnom treste 400 eur akceptoval aj štvormesačný náhradný trest. Posudzoval zákonnosť jeho ustanovenia, o nariadení jeho výkonu nerozhodoval.
+
+*Krajský súd v Prešove, uznesenie zo dňa 15. 8. 2019, [9To/4/2019](https://obcan.justice.sk/content/public/item/a264c983-8956-479b-beb7-236796a54d25), ECLI:SK:KSPO:2019:8316010767.4.*
+
+**Náhradný trest pri úmyselnom zmarení výkonu.** K peňažnému trestu 160 eur krajský súd podľa odseku 3 ustanovil náhradný trest odňatia slobody na jeden mesiac. Vo výroku ho výslovne spojil s prípadom úmyselného zmarenia výkonu peňažného trestu.
+
+*Krajský súd v Banskej Bystrici, rozsudok zo dňa 16. 4. 2019, [5To/26/2019](https://obcan.justice.sk/content/public/item/82e66827-c360-4b77-a70e-de047619816e), ECLI:SK:KSBB:2019:6416010078.1.*
+
+**§ 57 ods. 3 — Odlišné predpoklady výkonu dvoch trestov.** Pre prípad úmyselného zmarenia výkonu peňažného trestu 3 000 eur určil prvostupňový súd náhradný trest tri mesiace. Samostatný jednoročný trest odňatia slobody podmienečne odložil na dva roky. Oba výroky po zamietnutí odvolaní zostali zachované.
+
+*NS SR, uznesenie zo dňa 20. 5. 2020, [3To/7/2019](https://www.nsud.sk/ws/opendata.php?getDecision&id=126296), ECLI:SK:NSSR:2020:9519100005.1.*
+
+**Náhradný trest pri úmyselnom zmarení výkonu.** K peňažnému trestu 400 eur splatnému v dvoch mesačných splátkach okresný súd podľa odseku 3 určil náhradný trest odňatia slobody na dva mesiace. Vo výroku ho viazal na prípad úmyselného zmarenia výkonu peňažného trestu.
+
+*Okresný súd Poprad, rozsudok zo dňa 12. 6. 2019, [5T/137/2014](https://obcan.justice.sk/content/public/item/32bab8e1-85b7-4c5b-8973-bfeff0cd0c53), ECLI:SK:OSPP:2019:8714010506.11.*
+
+**Náhradný trest v samostatnom výroku.** Pre prípad úmyselného zmarenia výkonu peňažného trestu 10 000 eur súd uložil dvojročný náhradný trest odňatia slobody. V tom istom rozsudku samostatne rozhodol o podmienečnom odklade výkonu trestu odňatia slobody uloženého za samotný čin.
+
+*Špecializovaný trestný súd, rozsudok zo dňa 14. 7. 2014, [4T/6/2014](https://obcan.justice.sk/content/public/item/5c862a19-e94e-4e10-96c5-a68f8202b8e3), ECLI:SK:SSPK:2014:9514100020.2.*
+
+**Doplnenie údajov o majetkových pomeroch v odvolacom konaní.** Krajský súd vytkol okresnému súdu, že pred uložením peňažného trestu nezistil majetkové pomery obžalovanej. Na verejnom zasadnutí zisťoval príjmy domácnosti, dlhy a vyživovacie povinnosti. Až po tomto doplnení považoval trest 1 000 eur za primeraný a akceptoval aj dvojmesačný náhradný trest pre prípad úmyselného zmarenia výkonu peňažného trestu.
+
+*Krajský súd v Nitre, uznesenie zo dňa 20. 2. 2019, [2To/9/2019](https://obcan.justice.sk/content/public/item/0aa0c1c1-75da-408a-94cf-16fe7495db6b), ECLI:SK:KSNR:2019:4217010768.1.*
+
+**Zrejmá nevymožiteľnosť peňažného trestu.** Pomocník bol nezamestnaný a nemajetný. Súd z týchto pomerov vyvodil zrejmú nevymožiteľnosť peňažného trestu, hoci pomocník činom získal majetkový prospech. Pri zamestnanom spoluobžalovanom založil rozhodnutie o neuložení tohto trestu na odlišnej úvahe o spravodlivosti postihu.
+
+*Špecializovaný trestný súd, rozsudok zo dňa 16. 7. 2020, [4T/31/2019](https://obcan.justice.sk/content/public/item/edeb0416-4aae-41fa-8b5b-4e902837506c), ECLI:SK:SSPK:2020:9519100240.7.*
+
+**Náhradný trest v novom výroku.** Po vypustení podmienečne odloženého trestu odňatia slobody ostala pri peňažnom treste 300 eur možnosť odňatia slobody na jeden mesiac. Súd ju výslovne viazal na prípad úmyselného zmarenia výkonu peňažného trestu.
+
+*NS SR, rozhodnutie zo dňa 10. 6. 2021, [5To/12/2020](https://www.nsud.sk/ws/opendata.php?getDecision&id=172452), ECLI:SK:NSSR:2021:9519100296.1.*
+
+**Schopnosť zaplatiť po úprave sadzby.** Pri zvýšení dolnej hranice na 110 750 eur senát zdôraznil význam osobných a majetkových pomerov. Ak by bolo zrejmé, že odsúdený trest nezaplatí pre nedostatok prostriedkov, súd by tento druh trestu nemohol uložiť. Zrušený odvolací rozsudok obsahoval aj štvormesačný náhradný trest pre prípad úmyselného zmarenia výkonu. To je odlišná situácia od neschopnosti zaplatiť podľa ods. 1.
+
+*NS SR, rozsudok zo dňa 24. 3. 2021, [1Tdo/18/2020](https://www.nsud.sk/ws/opendata.php?getDecision&id=124385), ECLI:SK:NSSR:2021:4114011078.1.*
+
+**Samostatná zmena náhradného trestu (§ 57 ods. 3).** Podľa opisu odvolacieho konania v uznesení zostal peňažný trest 160 eur zachovaný. Krajský súd zmenil len náhradný trest odňatia slobody pre prípad úmyselného zmarenia výkonu peňažného trestu z dvoch mesiacov na dva týždne. Ide o individuálnu úpravu výroku. Z uznesenia nevyplýva všeobecný prepočítací pomer medzi sumou a dĺžkou náhradného trestu.
+
+*NS SR, uznesenie zo dňa 26. 4. 2017, [3Tdo/65/2016](https://www.nsud.sk/ws/opendata.php?getDecision&id=148866), ECLI:SK:NSSR:2017:6413010845.1.*
+
+**Preskúmanie náhradného trestu.** Krajský súd sa popri primeranosti peňažného trestu osobitne zaoberal aj výrokom pre prípad úmyselného zmarenia jeho výkonu. V tejto veci pri použití odseku 3 nezistil pochybenie a náhradný trest odňatia slobody na jeden rok považoval za primeraný.
+
+*Krajský súd v Žiline, uznesenie zo dňa 21. 5. 2019, [1To/113/2018](https://obcan.justice.sk/content/public/item/a7552145-4782-4a21-952e-52fcbad1c4e2), ECLI:SK:KSZA:2019:5614010187.6.*
+
+**Náhradný trest.** Pri uložení peňažného trestu 300 eur súd podľa odseku 3 ustanovil tri mesiace odňatia slobody pre prípad úmyselného zmarenia výkonu peňažného trestu.
+
+*Okresný súd Košice II, rozsudok zo dňa 23. 6. 2016, [3T/153/2012](https://obcan.justice.sk/content/public/item/66ac2b9b-904b-46dc-a0fe-52d988656246), ECLI:SK:OSKE2:2016:7212011674.7.*
 
 ### § 58 a § 59 — Trest prepadnutia majetku
 
@@ -159,16 +296,29 @@ Peňažný trest má dva samostatné dôvody uloženia: odsek 1 ho viaže na úm
 
 Trest prepadnutia majetku je najprísnejším majetkovým trestom — postihuje celý majetok odsúdeného, nie jednotlivú vec. Uloží sa len pri odsúdení na doživotie, alebo pri nepodmienečnom treste odňatia slobody za zločin spojený so ziskom či škodou veľkého rozsahu (odsek 1 § 58), a to iba ak je vzhľadom na povahu činu, pomery páchateľa a dopad na jeho rodinu primeraný — dobrovoľná náhrada škody alebo vydanie celého prospechu je výslovným dôvodom na jeho neuloženie (odsek 2). § 59 upravuje technický rozsah trestu vo vzťahu ku konkurznému konaniu (odsek 1: výťažok zo speňaženia, vylúčený majetok, nespeňažený majetok), povinné vylúčenie neprimerane prísne postihnutej časti majetku (odsek 2) s premietnutím do výroku rozsudku (odsek 3), prechod vlastníctva na štát s výnimkou plynúcou z medzinárodnej zmluvy (odsek 4) a osobitne rieši dôsledky pre bezpodielové spoluvlastníctvo manželov — jeho zánik, vylúčenie majetku druhého manžela z konkurznej podstaty po vyporiadaní a možnosť odporovateľnosti skorších vyporiadaní (odsek 5), čím sa chránia majetkové záujmy manžela, ktorý sa na trestnej činnosti nepodieľal.
 
-**Citácia z odôvodnenia NS SR (dolovaná, nekurátorská):**
+**Prepadnutie majetku podľa § 58 a § 59 a neskorší nález ústavného súdu.** Najvyšší súd v roku 2021 vykladal vtedajší § 58 ods. 2 ako príkaz viazaný na splnenie zákonných podmienok. Vyžadoval príčinnú súvislosť medzi konkrétnym trestným činom a nadobudnutím majetku aspoň v značnom rozsahu. Pri posúdení podľa § 59 ods. 1 odlíšil oprávnenie konateľa nakladať s vratkou DPH vo výške 35 923,93 eura od vlastníctva tejto sumy, ktorá patrila spoločnosti. Ústavný súd SR neskôr vyslovil nesúlad vtedajšieho § 58 ods. 2 a 3 s ústavou. V bode 70 vysvetlil, že povinné prepadnutie majetku vylučovalo posúdenie primeranosti zásahu do vlastníckych práv v jednotlivom prípade (nález PL. ÚS 1/2021-164 z 27. septembra 2023, č. 402/2023 Z. z.).
 
-- *NS SR* ECLI ECLI:SK:NSSR:2020:9519100047.2, 2020-01-22
-  > „Najvyšší súd si však neosvojil úvahy Špecializovaného trestného súdu, najmä k nemožnosti uloženia trestu prepadnutia majetku podľa § 58 ods. 2 Trestného zákona, pretože - „nie je možné predpokladať, že by vlastnili majetok v značnom rozsahu"."
-- *NS SR* ECLI ECLI:SK:NSSR:2021:7218010254.1, 2021-01-13
-  > „Navrhujem, aby Najvyšší súd Slovenskej republiky: 1.) podľa § 386 ods. 1 Trestného poriadku vyslovil, že uznesením Krajského súdu v Košiciach, sp. zn. 7To/105/2018 zo 14.02.2019 právoplatným toho istého dňa, bol porušený zákon v ustanovení § 319 Trestného poriadku a v ustanovení § 58 ods. 2 Trestného zákona v prospech obvineného O."
-- *NS SR* ECLI ECLI:SK:NSSR:2021:8813010424.1, 2021-04-07
-  > „Podľa § 58 ods. 1 Trestného zákona účinného do 31. decembra 2005 mu výkon trestu odňatia slobody podmienečne odložil."
-- *NS SR* ECLI ECLI:SK:NSSR:2021:9519100068.6, 2021-01-12
-  > „Práve fakultatívnosť trestu prepadnutia majetku podľa § 58 ods. 1 Trestného zákona, podľa názoru poškodeného, umožňuje súdu zvážiť uloženie tohto trestu, a to vzhľadom k rôznym okolnostiam činu, napríklad k jeho rozsahu, spôsobu jeho spáchania, či motivácii páchateľov."
+*NS SR, uznesenie zo dňa 13. 1. 2021, [3Tdo/49/2020](https://www.nsud.sk/ws/opendata.php?getDecision&id=172574), ECLI:SK:NSSR:2021:7218010254.1.*
+
+**§ 58 — Posúdenie rozsahu majetku v pôvodnom rozsudku.** Špecializovaný trestný súd pri zisťovaní rozsahu majetku skúmal účty, nehnuteľnosti a vozidlá. Návrhu na prepadnutie majetku nevyhovel, hoci rozhodol o prepadnutí konkrétnej hotovosti. Práve rozpor medzi týmito úvahami následne vytkol odvolací súd.
+
+*Špecializovaný trestný súd, rozsudok zo dňa 22. 5. 2019, [3T/5/2019](https://obcan.justice.sk/content/public/item/c14457ac-f1db-4ac9-9616-4fe7b3639a37), ECLI:SK:SSPK:2019:9519100047.3.*
+
+**§ 58 ods. 2 — Hotovosť ako súčasť majetku.** Najvyšší súd upozornil, že pri posúdení rozsahu majetku treba počítať aj s hotovosťou, ktorú prvostupňový súd sám pripísal obžalovaným pri prepadnutí veci. Išlo výslovne o úvahu nad rámec rozhodnutia. Vzhľadom na rozsah odvolania prokurátora a zákaz zmeny k horšiemu súd prepadnutie majetku neuložil.
+
+*NS SR, rozsudok zo dňa 22. 1. 2020, [3To/5/2019](https://www.nsud.sk/ws/opendata.php?getDecision&id=127696), ECLI:SK:NSSR:2020:9519100047.2.*
+
+**Návrh prokurátora na prepadnutie majetku.** Podľa rekapitulácie v bode 9 odvolací súd považoval uložené tresty za dostatočné z hľadiska prevencie. Poukázal aj na nedostatok podkladov a ďalších okolností pre postup podľa vtedajšieho ods. 1 a na nesplnenie podmienok ods. 2. Ide o zhrnutie dôvodov odvolacieho súdu.
+
+*Ústavný súd SR, uznesenie zo dňa 26. 5. 2022, [III. ÚS 302/2022](https://www.ustavnysud.sk/docDownload/881d9061-cce1-428d-94b8-6eefddd3c1cc).*
+
+**Dokazovanie pôvodu majetku po vrátení veci.** ŠTS pri použití § 58 ods. 2 v znení účinnom do 31. augusta 2010 vychádzal u dvoch obžalovaných z odsúdenia podľa § 296 a u tretieho podľa § 233 ods. 4. Po doplnení dokazovania spojil záver o nelegálnych príjmoch so skutkom uvedeným v bode 2 skoršieho rozsudku. Všetkým trom uložil prepadnutie majetku. Podľa vtedajšieho § 59 ods. 2 pri každom výslovne rozhodol aj o vlastníctve štátu. Potrebu rozhodnúť odvodil z možnosti súdu určiť na základe vyhlásenej medzinárodnej zmluvy inak.
+
+*Špecializovaný trestný súd, rozsudok zo dňa 27. 11. 2020, [3T/20/2016](https://obcan.justice.sk/content/public/item/97f172ae-3cf7-495c-a1a6-a16a39a646dc), ECLI:SK:SSPK:2020:9516100121.22.*
+
+**Preukázanie pôvodu majetku.** Okresný súd v úvahách o pôvodnom treste nevidel dôkaz o nadobudnutí majetku aspoň v značnom rozsahu trestnou činnosťou alebo z príjmov z nej. Podľa vtedajšieho ods. 2 preto neuložil prepadnutie majetku. Osobitne posúdil konkrétnu vec použitú na čin. Odvolací súd výrok o súhrnnom treste následne zrušil.
+
+*Okresný súd Zvolen, rozsudok zo dňa 8. 11. 2017, [4T/118/2017](https://obcan.justice.sk/content/public/item/4b46ab3d-a29d-41fa-99f5-15e0529f7d3f), ECLI:SK:OSZV:2017:6717010321.26.*
 
 ### § 60 — Trest prepadnutia veci
 
@@ -202,16 +352,109 @@ Trest prepadnutia majetku je najprísnejším majetkovým trestom — postihuje 
 
 Na rozdiel od prepadnutia majetku (§ 58, § 59), ktoré postihuje majetok ako celok, prepadnutie veci sa viaže na konkrétnu vec — nástroj trestného činu, vec určenú na jeho spáchanie alebo výnos z trestnej činnosti (odsek 1); súd ho uloží obligatórne, ak sú podmienky splnené. Odsek 2 rieši prípad, keď vec už nie je dosiahnuteľná alebo je zmiešaná s legálne nadobudnutým majetkom — vtedy súd uloží prepadnutie hodnotového ekvivalentu, pričom odsek 3 definuje pojem nedosiahnuteľnej veci (zničenej, poškodenej, stratenej, ukrytej, prevedenej s cieľom vyhnúť sa postihu a pod.). Trest možno uložiť len na vec patriacu páchateľovi (odsek 4, zásada, že trest nesmie postihovať tretie osoby) a vlastníctvo prechádza na štát s výhradou medzinárodnej zmluvy (odsek 5). Odsek 6 vylučuje uloženie trestu v troch prípadoch — ak by prepadnutím bola znemožnená náhrada škody poškodenému, ak je hodnota veci v zjavnom nepomere k závažnosti prečinu (zásada proporcionality), alebo ak súd od potrestania upustil.
 
-**Citácia z odôvodnenia NS SR (dolovaná, nekurátorská):**
+**Vlastníctvo prijatého úplatku.** Súd prvého stupňa uložil príjemkyni úplatku trest prepadnutia sumy 200 eur. Najvyšší súd vychádzal z podmienky, že vec musí patriť páchateľovi. Podľa súdu obžalovaná prijatím úplatku vlastníctvo peňazí nenadobudla. Po zrušení výroku o treste preto namiesto prepadnutia veci uložil ochranné opatrenie zhabania veci.
 
-- *NS SR* ECLI ECLI:SK:NSSR:2017:9515100022.1, 2017-05-17
-  > „Okrem vyššie uvedeného najvyšší súd na rozdiel od špecializovaného trestného súdu vo výrokoch jednotlivých trestov neaplikoval konštatačné zákonné ustanovenia: - „Podľa § 51 ods. 5 Trestného zákona obžalovaná je povinná strpieť nad sebou kontrolu vykonávanú probačným a mediačným úradníkom okresného súdu v mieste bydliska obžalovanej“, - „Podľa § 57 ods. 2 Trestného zákona zaplatená suma peňažného trestu pripadá štátu“, - „Podľa § 60 ods. 6 Trestného zákona vlastníkom prepadnutej veci sa stáva štát“."
-- *NS SR* sp. zn. 6To/7/2016, 2017-05-17
-  > „Okrem vyššie uvedeného najvyšší súd na rozdiel od špecializovaného trestného súdu vo výrokoch jednotlivých trestov neaplikoval konštatačné zákonné ustanovenia: - „Podľa § 51 ods. 5 Trestného zákona obžalovaná je povinná strpieť nad sebou kontrolu vykonávanú probačným a mediačným úradníkom okresného súdu v mieste bydliska obžalovanej“, - „Podľa § 57 ods. 2 Trestného zákona zaplatená suma peňažného trestu pripadá štátu“, - „Podľa § 60 ods. 6 Trestného zákona vlastníkom prepadnutej veci sa stáva štát“."
-- *NS SR* ECLI ECLI:SK:NSSR:2021:6717010321.1, 2021-06-30
-  > „Podľa § 60 ods. 1 písm. a) Trestného zákona súd obvinenému uložil aj trest prepadnutia veci, a to 1 ks notebook Lenovo model 80 GO, Lenovo G50-30. Na podklade odvolania obvineného a prokurátora rozhodol Krajský súd v Banskej Bystrici rozsudkom, sp. zn. 4To/154/2017, z 3. apríla 2018 tak, že podľa § 321 ods. 1 písm. d), písm. e) Trestného poriadku zrušil napadnutý rozsudok vo výroku o súhrnnom treste pri zmene čiastkového skutku uvedeného pod bodom 2/ tak, že: časť obuvi zn. SCHÜTZE-SCHUHE, v množstve najmenej 565 párov, na podklade vystavenej faktúry č. XXXXXXX, medzi dodávateľom W."
-- *NS SR* ECLI ECLI:SK:NSSR:2021:4118011622.1, 2021-06-23
-  > „Podľa § 60 ods. 1 písm. a) Trestného zákona uložil súd prvého stupňa obvinenému trest prepadnutia veci a to mobilného telefónu zn. BlackBerry IMEI XXXXXXXXXXXXXXX čiernej farby, SIM karta F."
+*NS SR, rozsudok zo dňa 17. 5. 2017, [6To/7/2016](https://www.nsud.sk/ws/opendata.php?getDecision&id=146554), ECLI:SK:NSSR:2017:9515100022.1.*
+
+**Výrok o vlastníctve prepadnutých vecí.** Najvyšší súd považoval výslovné uvedenie prechodu vlastníctva na štát vo výroku o treste za nadbytočné. V posudzovanom prípade tento následok vyplýval priamo zo zákona. Formálnu chybu vo formulácii výroku súd nepovažoval za dôvod spochybniť zákonnosť trestu ani rozsudku.
+
+*NS SR, uznesenie zo dňa 13. 5. 2020, [3To/5/2020](https://www.nsud.sk/ws/opendata.php?getDecision&id=126449), ECLI:SK:NSSR:2020:9519100067.3.*
+
+**Vlastníctvo a použitie veci pri príprave zločinu.** Pri doplnení chýbajúcich dôvodov prepadnutia revolvera Najvyšší súd osobitne preveril jeho použitie na spáchanie trestného činu a vlastníctvo obžalovaného. Poukázal tiež na to, že obžalovaný revolver dobrovoľne vydal a súd ho mal k dispozícii ako vecný dôkaz. Výrok o prepadnutí ponechal v platnosti.
+
+*NS SR, rozsudok zo dňa 2. 12. 2015, [3To/11/2015](https://www.nsud.sk/ws/opendata.php?getDecision&id=160982), ECLI:SK:NSSR:2015:9515100124.3.*
+
+**Veci nájdené pri domovej prehliadke a ich prepadnutie.** V rozhodnutí o dovolaní najvyšší súd uviedol, že popri úhrnnom treste odňatia slobody bol podľa odseku 1 písm. a) uložený trest prepadnutia zbrane a piatich nábojov so zásobníkom. Námietky proti použiteľnosti týchto vecí ako dôkazov posúdil podľa okolností ich nečakaného nálezu a zaistenia pri prehliadke. Podmienky prepadnutia veci samostatne nerozoberal.
+
+*NS SR, uznesenie zo dňa 20. 11. 2019, [3Tdo/37/2019](https://www.nsud.sk/ws/opendata.php?getDecision&id=128585), ECLI:SK:NSSR:2019:4415010348.1.*
+
+**Použitie vecí na spáchanie činu.** Prvostupňový súd odôvodnil prepadnutie vecí ich použitím na spáchanie trestného činu. Predtým samostatne rozhodol o nesplnení podmienok vrátenia požadovanej techniky. Po zrušení výroku o treste odvolací súd v konaní 2To/10/2020 prepadnutie vecí znovu uložil.
+
+*Špecializovaný trestný súd, rozsudok zo dňa 20. 8. 2020, [4T/17/2020](https://obcan.justice.sk/content/public/item/5e7bc2b5-bf52-4089-b1ed-ecf2994a4eeb), ECLI:SK:SSPK:2020:9520100123.3.*
+
+**Prepadnutie vecí po zrušení výroku o treste.** Odvolací súd pri novom rozhodnutí opäť vymenoval veci podliehajúce prepadnutiu podľa odseku 1 písm. a) a vyslovil prechod vlastníctva na štát podľa odseku 5. V tejto časti sa stotožnil s vecným aj právnym posúdením prvého stupňa.
+
+*NS SR, rozsudok zo dňa 24. 11. 2020, [2To/10/2020](https://www.nsud.sk/ws/opendata.php?getDecision&id=125174), ECLI:SK:NSSR:2020:9520100123.1.*
+
+**Vzťah jednotlivej veci k činu a vlastníctvo.** Najvyšší súd pri výklade vtedajších odsekov 1 a 4 vyžadoval popri niektorej zo zákonných väzieb veci na trestný čin aj to, aby vec patrila páchateľovi. Osobnú povahu veci pri splnení týchto predpokladov nepovažoval za rozhodujúcu. Pri dovolaní obvineného nanovo nehodnotil dôkazy o pôvode jednotlivých vecí.
+
+*NS SR, uznesenie zo dňa 15. 7. 2020, [3Tdo/31/2020](https://www.nsud.sk/ws/opendata.php?getDecision&id=124159), ECLI:SK:NSSR:2020:6114010841.1.*
+
+**Pôvodné posúdenie zaistenej hotovosti.** Súd považoval peniaze zaistené pri domových prehliadkach za tržby z predaja nezdanených tabakových výrobkov. U jedného z troch obžalovaných odvolací súd tento výrok následne zrušil pre nedostatočné dokazovanie o zaistených sumách a ich vlastníctve.
+
+*Špecializovaný trestný súd, rozsudok zo dňa 22. 5. 2019, [3T/5/2019](https://obcan.justice.sk/content/public/item/c14457ac-f1db-4ac9-9616-4fe7b3639a37), ECLI:SK:SSPK:2019:9519100047.3.*
+
+**Preukázanie vzťahu páchateľa k peniazom.** Pri námietke, že hotovosť patrila príbuzným, najvyšší súd vytkol nevykonanie ani základných listinných dôkazov o prehliadkach. Vyžadoval objasniť, o aké sumy išlo a komu patrili. Osobitne uviedol, že nadobudnutie vlastníctva štátom priamo zo zákona netreba opakovať vo výroku.
+
+*NS SR, rozsudok zo dňa 22. 1. 2020, [3To/5/2019](https://www.nsud.sk/ws/opendata.php?getDecision&id=127696), ECLI:SK:NSSR:2020:9519100047.2.*
+
+**Prepadnutie hotovosti po doplnení dokazovania.** Pri novom posúdení súd porovnal tvrdenia o peniazoch od rodičov s nápismi na obálkach a skladbou hotovosti. Menšie bankovky a mince zodpovedali podľa súdu predaju drobným odberateľom za hotovosť. Dotknutému obžalovanému znovu uložil prepadnutie konkrétnych súm.
+
+*Špecializovaný trestný súd, rozsudok zo dňa 6. 3. 2020, [3T/5/2019](https://obcan.justice.sk/content/public/item/a08aabf9-6969-4094-a1d9-441d1c913d31), ECLI:SK:SSPK:2020:9519100047.4.*
+
+**Použitie peňazí na čin a absencia trestu prepadnutia.** Po zastavení stíhania súd pri návrhu na zhabanie overil, že trest prepadnutia veci uložený nebol. Z výpovedí a listín vrátane zápisnice o vydaní vecí vyvodil, že suma 3 500 eur bola použitá na nepriamu korupciu v zmysle odseku 1 písm. a). Otázku vlastníctva následne spochybnil dovolací súd.
+
+*Špecializovaný trestný súd, uznesenie zo dňa 10. 12. 2015, [2Nt/3/2015](https://obcan.justice.sk/content/public/item/8c38a230-e8f0-4ed2-9dbf-f0775a4fadec), ECLI:SK:SSPK:2015:9515100213.2.*
+
+**Stopy na veciach a rozsah prepadnutia.** Súd pri posudzovaní použitia zaistených vecí vychádzal z ich povahy, účelu a zo znaleckého zistenia stôp drog aj na peniazoch. Odvolací súd tento záver pri cudzej mene nepovažoval za dostatočne doložený a rozsah prepadnutia zúžil.
+
+*Okresný súd Malacky, rozsudok zo dňa 23. 11. 2017, [1T/200/2016](https://obcan.justice.sk/content/public/item/e60478e6-504a-42ba-910a-52306e20f8cc), ECLI:SK:OSMA:2017:1616010510.13.*
+
+**Vzťah zaistenej hotovosti k činu.** Pri preskúmaní prepadnutia cudzej meny krajský súd nenašiel dôkazy, že by obžalovaní za ňu zadovažovali omamné alebo psychotropné látky. Cudziu menu z nových výrokov vypustil. Pri obžalovanom ponechal obe sumy v eurách aj telefón s kartami.
+
+*Krajský súd v Bratislave, rozsudok zo dňa 27. 3. 2018, [3To/4/2018](https://obcan.justice.sk/content/public/item/eb6a8c1b-1a9c-4e9c-9328-ff527ae6b3f1), ECLI:SK:KSBA:2018:1616010510.2.*
+
+**Identifikácia nástroja činu.** Okresný súd vo výroku o prepadnutí veci opísal kuchynský nôž rovnakými rozmermi ako v opise útoku. Prepadnutie odôvodnil použitím noža na spáchanie trestného činu. Vo výroku podľa vtedajšieho odseku 5 označil za vlastníka prepadnutej veci štát.
+
+*Okresný súd Nitra, rozsudok zo dňa 17. 7. 2018, [3Tk/1/2018](https://obcan.justice.sk/content/public/item/970727a2-03ba-4e83-a8da-08d4acb39b6f), ECLI:SK:OSNR:2018:4118010705.2.*
+
+**Vec použitá pri lúpeži.** V novom výroku súd podľa odseku 1 písm. a) uložil aj prepadnutie plynovej pištole so zásobníkom a siedmimi nábojmi. Výslovne uviedol, že podľa odseku 5 sa vlastníkom veci stáva štát. Skutkový opis lúpeže zachytáva namierenie plynovej zbrane na hrudník poškodeného.
+
+*Okresný súd Trenčín, rozsudok zo dňa 17. 7. 2026, [NM-1T/53/2019](https://obcan.justice.sk/content/public/item/73f4a5ff-326e-4a57-9b0e-6c34f96713b4), ECLI:SK:OSTN:2026:3519010279.28.*
+
+**Rozsah pôvodného výroku.** Okresný súd podľa odseku 1 písm. a) vyslovil prepadnutie kuchynského noža a kladiva a pri nadobudnutí vlastníctva štátom odkázal na vtedajší odsek 6. Rozsudok bol v odvolaní zrušený. Po následnom zrušení odvolacieho rozsudku vo veci 6Tdo/53/2016 nemožno z tohto výroku vyvodiť konečný osud vecí.
+
+*Okresný súd Dunajská Streda, rozsudok zo dňa 11. 11. 2015, [2T/135/2015](https://obcan.justice.sk/content/public/item/b6f5b8a7-cca8-43d4-8574-5c891c684bf6), ECLI:SK:OSDS:2015:2215010520.2.*
+
+**Prepadnutie použitých aj prechovávaných falzifikátov.** Krajský súd ponechal v platnosti prepadnutie zaistených bankoviek. Vychádzal z toho, že patrili obžalovanému a že ich použil na spáchanie trestného činu alebo nimi čin spáchal. Výrok tak zahŕňal bankovku odovzdanú pri platení aj bankovky z vozidla.
+
+*Krajský súd v Bratislave, uznesenie zo dňa 15. 5. 2018, [4To/47/2018](https://obcan.justice.sk/content/public/item/db091f7a-ed2a-4988-8077-86a581e61de8), ECLI:SK:KSBA:2018:1117010688.3.*
+
+**Bankovky vydané agentom.** Svedok vystupujúci ako agent vydal štyri desaťeurové a tri dvadsaťeurové bankovky, ktoré dostal ako úplatok. Súd ich vo výroku jednotlivo označil a ich prepadnutie podľa odseku 1 písm. a) odôvodnil tým, že práve tieto bankovky boli použité na spáchanie činu.
+
+*Špecializovaný trestný súd, rozsudok zo dňa 16. 7. 2020, [4T/31/2019](https://obcan.justice.sk/content/public/item/edeb0416-4aae-41fa-8b5b-4e902837506c), ECLI:SK:SSPK:2020:9519100240.7.*
+
+**Postupné použitie dvoch vecí pri jednom útoku.** Výrok o prepadnutí podľa ods. 1 písm. a) sa vzťahoval na oba kuchynské nože. Pri každom súd vychádzal z jeho skutočného použitia pri bodaní, pričom v právnom hodnotení útoku opísal postupné použitie oboch zbraní.
+
+*Okresný súd Banská Bystrica, rozsudok zo dňa 19. 1. 2017, [1Tk/4/2016](https://obcan.justice.sk/content/public/item/bce632d7-8b09-407e-adc7-425ec8e888b4), ECLI:SK:OSBB:2017:6116011011.2.*
+
+**Možnosť prepadnutia pri rozhodovaní o vrátení veci.** Okresný súd pri zamietnutí žiadosti o vrátenie vecí vychádzal z toho, že pri uznaní viny by prichádzal do úvahy trest prepadnutia veci. Ústavný súd v okolnostiach prípadu pripustil, že tento dôvod môže opodstatniť aj viacročné zaistenie. Posudzoval ďalšie trvanie dočasného opatrenia. O uložení trestu nerozhodoval (body 2, 7 a 9).
+
+*Ústavný súd SR, uznesenie zo dňa 15. 1. 2026, [III. ÚS 22/2026](https://www.ustavnysud.sk/docDownload/efcc0f66-98aa-45b1-981e-149dfe55db02).*
+
+**Prepadnutie veci a nadobudnutie vlastníctva štátom.** Pri prepadnutí plynovej pištole, zásobníka a streliva považoval Najvyšší súd výslovné uvedenie prechodu vlastníctva na štát za nadbytočné. Tento následok vyplýval priamo z odseku 5. Rozhodovanie o inom vlastníkovi treba odlíšiť od tohto zákonného následku. V jednom mieste odôvodnenia je pri § 60 ods. 5 uvedený Trestný poriadok. Citované pravidlo o vlastníctve je v Trestnom zákone.
+
+*NS SR, uznesenie zo dňa 22. 1. 2020, [3Tdo/52/2019](https://www.nsud.sk/ws/opendata.php?getDecision&id=127743), ECLI:SK:NSSR:2020:4417010582.1.*
+
+**Prepadnutie veci a už vzniknutá daňová povinnosť.** Pri rozhodovaní o spotrebnej dani z liehu Najvyšší súd rozlíšil dva okamihy. Dňa 28. februára 2006 colné orgány zistili u žalobcu lieh, ktorého pôvod nevedel preukázať v súlade so zákonom č. 105/2004 Z. z. Vtedy mu vznikla daňová povinnosť. Štát sa stal vlastníkom liehu až po právoplatnosti trestného rozsudku o prepadnutí veci (§ 60 ods. 6 v dobovom znení). Oslobodenie štátu spojené s následným zničením liehu colným úradom sa preto nevzťahovalo na skoršiu povinnosť žalobcu.
+
+*NS SR, rozsudok zo dňa 21. 3. 2012, [2Sžf/9/2011](https://www.nsud.sk/ws/opendata.php?getDecision&id=21052).*
+
+**Vlastníctvo reklamných predmetov.** Podľa bodu 6 uznesenia Ústavného súdu odvolací súd po opätovnom prejednaní zrušil výrok o prepadnutí veci uloženom konateľovi, pretože predmety patrili spoločnosti. Ústavný súd túto okolnosť uviedol v prehľade priebehu konania. Pri rozhodovaní o ústavných sťažnostiach sa sústredil na odôvodnenie viny a hodnotenie dôkazov.
+
+*Ústavný súd SR, uznesenie zo dňa 7. 2. 2023, [III. ÚS 52/2023](https://www.ustavnysud.sk/docDownload/38376361-da0b-4b3d-b513-7f48d8e7b5f5).*
+
+**Vlastníctvo a použitie veci pri čine.** Okresný súd uložil podľa ods. 1 písm. a) prepadnutie plastovej trubice použitej pri útoku. Vychádzal z dôkazov o jej vlastníctve a použití pri spáchaní činu, ktoré obžalovaný nespochybňoval. Podľa vtedajšieho ods. 6 vyslovil, že vlastníkom prepadnutej veci sa stáva štát.
+
+*Okresný súd Piešťany, rozsudok zo dňa 9. 8. 2016, [16T/57/2016](https://obcan.justice.sk/content/public/item/57e6a3be-35e8-4299-b1aa-4a39042bd4d8), ECLI:SK:OSPN:2016:2516010147.2.*
+
+**Opätovné rozhodnutie o prepadnutí veci.** Po zrušení súhrnného trestu krajský súd znova uložil aj prepadnutie notebooku. Patril obžalovanému a slúžil na vyhotovenie faktúr súvisiacich s činom. Súd preto použil ods. 1 písm. a) a vo výroku uviedol aj prechod vlastníctva na štát podľa vtedajšieho ods. 5.
+
+*Krajský súd v Banskej Bystrici, rozsudok zo dňa 3. 4. 2018, [4To/154/2017](https://obcan.justice.sk/content/public/item/9c4bc5fd-6fe9-4a05-9738-ceb13c6644f0), ECLI:SK:KSBB:2018:6717010321.3.*
+
+**Cudzia vec v zrušenom výroku.** Najvyšší súd označil prepadnutie kabelky nepatriacej obvinenému za chybu okresného súdu. Krajský súd túto chybu napravil tým, že pri novom rozhodnutí prepadnutie veci neuložil.
+
+*Najvyšší súd SR, uznesenie zo dňa 23. 1. 2018, [2Tdo/13/2017](https://www.nsud.sk/ws/opendata.php?getDecision&id=140686), ECLI:SK:NSSR:2018:6615010114.1.*
 
 ### § 61 — Trest zákazu činnosti
 
@@ -243,16 +486,101 @@ Na rozdiel od prepadnutia majetku (§ 58, § 59), ktoré postihuje majetok ako c
 
 Trest zákazu činnosti postihuje výkon zamestnania, povolania, funkcie alebo činnosti viazanej na osobitné povolenie či reguláciu, ktorá súvisela so spáchaným trestným činom (odsek 1). Základná výmera je jeden rok až desať rokov (odsek 2), s možnosťou uloženia ako samostatného trestu. Osobitne prísne je ustanovenie odseku 3 (recidíva pri ohrození pod vplyvom návykovej látky alebo usmrtení ako vodič) a odseku 6 (daňové trestné činy) — v oboch prípadoch sa trest ukladá v hornej polovici sadzby. Odseky 4 a 5 zavádzajú možnosť, resp. povinnosť uloženia trestu na doživotie: fakultatívne pri najzávažnejších trestných činoch spáchaných na dieťati (obchodovanie s ľuďmi, znásilnenie, sexuálne násilie, sexuálne zneužívanie, detská pornografia), obligatórne pri opakovanej (dvakrát už odsúdenej) recidíve vodičov pod vplyvom návykovej látky. Odsek 7 vylučuje vplyv zahladenia odsúdenia na tieto prísnejšie sadzby (recidíva sa zohľadní aj po zahladení). Odsek 8 upravuje započítanie doby výkonu trestu (nezapočítava sa doba výkonu odňatia slobody a väzby, započítava sa doba predbežného odňatia oprávnenia). Odsek 9 rieši započítanie už vykonaného trestu do nového a odsek 10 stanovuje osobitný obchodnoprávny účinok trestu pri zákaze výkonu štatutárnych a obdobných funkcií — rozsudok tu pôsobí priamo ako rozhodnutie o vylúčení podľa predpisov obchodného práva.
 
-**Citácia z odôvodnenia NS SR (dolovaná, nekurátorská):**
+**Význam slov „za taký trestný čin“ (§ 61 ods. 5 písm. a)).** Pri doživotnom zákaze činnosti vodiča súd posudzoval, či možno zohľadniť aj skoršie odsúdenia za ohrozenie pod vplyvom návykovej látky podľa § 201 zákona č. 140/1961 Zb. Zákon podľa súdu vyžadoval dve predchádzajúce odsúdenia za taký čin spáchaný ako vodič. Výklad obvineného by okruh odsúdení obmedzil na prípady označené priamo ako § 289. Súd túto námietku odmietol a postup prvostupňového súdu pri zohľadnení skorších odsúdení považoval za správny.
 
-- *NS SR* ECLI ECLI:SK:NSSR:2020:5116011395.1, 2020-05-07
-  > „Najvyšší súd na margo tejto dovolacej námietky zdôrazňuje, že zákonná úprava ukladania trestu zákazu činnosti vedenia motorového vozidla podľa § 61 ods. 5 písm. b) Trestného zákona upravuje povinnosť súdu v prípade odsudzovania páchateľa za trestný čin usmrtenia podľa § 149 ods. 4, ktorého sa dopustil ako vodič dopravného prostriedku obligatórne uložiť trest zákazu činnosti na doživotie."
-- *NS SR* ECLI ECLI:SK:NSSR:2017:9515100022.1, 2017-05-17
-  > „V neposlednom rade najvyšší súd rozhodol zhodne ako súd prvého stupňa vo výroku podľa § 61 ods. 1, ods. 2 Trestného zákona, ktorým bol obžalovanej uložený trest zákazu činnosti spočívajúci v zákaze výkonu funkcie spojenej s rozhodovacou činnosťou vo verejnej správe na dobu 4 roky, pretože aj na uloženie takéhoto druhu trestu a v takej výmere boli splnené všetky zákonom predpokladané podmienky."
-- *NS SR* sp. zn. 6To/7/2016, 2017-05-17
-  > „V neposlednom rade najvyšší súd rozhodol zhodne ako súd prvého stupňa vo výroku podľa § 61 ods. 1, ods. 2 Trestného zákona, ktorým bol obžalovanej uložený trest zákazu činnosti spočívajúci v zákaze výkonu funkcie spojenej s rozhodovacou činnosťou vo verejnej správe na dobu 4 roky, pretože aj na uloženie takéhoto druhu trestu a v takej výmere boli splnené všetky zákonom predpokladané podmienky."
-- *NS SR* ECLI ECLI:SK:NSSR:2017:1413000255.1, 2017-03-23
-  > „Dovolací súd sa preto zaoberal len dôvodnosťou aplikácie mimoriadnych okolností podľa § 438d Tr. zák. Po preštudovaní spisu dospel dovolací súd k názoru, že krajský súd nepochybil pri ukladaní výšky trestu zákazu činnosti, keď prihliadol na okolnosti predchádzajúcich odsúdení a neaplikoval § 61 ods. 5 Tr. zák. Aj keď Trestný zákon účinný od 1. januára 2006 nešpecifikuje mimoriadne okolnosti prípadov, za takéto možno považovať osobu obvineného a spôsob spáchania trestného činu."
+*NS SR, uznesenie zo dňa 16. 10. 2018, [2Tdo/46/2018](https://www.nsud.sk/ws/opendata.php?getDecision&id=134514), ECLI:SK:NSSR:2018:2517010005.1.*
+
+**Od porovnania činov k výmere zákazu činnosti.** Najvyšší súd pripustil, že skoršie odsúdenia vodiča môžu byť relevantné podľa § 61 ods. 3 a 5. Osobitne však skúmal výnimku podľa § 438d. Vzhľadom na okolnosti skorších prípadov a časový odstup považoval doživotný zákaz za neprimerane prísny. Šesťročný zákaz vedenia motorových vozidiel podľa súdu postačoval na splnenie účelu trestu. Dovolanie generálneho prokurátora odmietol.
+
+*NS SR, uznesenie zo dňa 23. 3. 2017, [5Tdo/10/2017](https://www.nsud.sk/ws/opendata.php?getDecision&id=148079), ECLI:SK:NSSR:2017:1413000255.1.*
+
+**Doživotný zákaz vedenia vozidiel pri usmrtení (§ 61 ods. 5 písm. b)).** Vodič namietal, že doživotný zákaz mu sťaží získanie zamestnania a náhradu škody poškodeným. Najvyšší súd vysvetlil, že pri odsúdení vodiča dopravného prostriedku za usmrtenie podľa § 149 ods. 4 súd musel uložiť zákaz činnosti na doživotie. Odlíšil túto povinnosť od možnosti uložiť doživotný zákaz podľa vtedajšieho § 61 ods. 4. Dovolanie odmietol.
+
+*NS SR, uznesenie zo dňa 7. 5. 2020, [5Tdo/25/2020](https://www.nsud.sk/ws/opendata.php?getDecision&id=126462), ECLI:SK:NSSR:2020:5116011395.1.*
+
+**Rozsah zákazu pri rozhodovaní vo verejnej správe.** Po zrušení výroku o treste za prijímanie úplatku Najvyšší súd opätovne uložil štvorročný zákaz výkonu funkcie spojenej s rozhodovacou činnosťou vo verejnej správe. Pokiaľ ide o splnenie podmienok tohto druhu trestu a jeho výmeru, odkázal na odôvodnenie prvostupňového rozsudku.
+
+*NS SR, rozsudok zo dňa 17. 5. 2017, [6To/7/2016](https://www.nsud.sk/ws/opendata.php?getDecision&id=146554), ECLI:SK:NSSR:2017:9515100022.1.*
+
+**Súbežné plynutie dvoch zákazov.** Podľa najvyššieho súdu výkon sankcie za priestupok neodložil začiatok výkonu súdneho zákazu viesť motorové vozidlá uloženého za iný skutok. Počas prekrývania plynuli oba zákazy súbežne. Súd pri výklade § 61 ods. 8 odlíšil výkon nepodmienečného trestu odňatia slobody. V posudzovanej veci bol výkon odňatia slobody podmienečne odložený.
+
+*NS SR, rozsudok zo dňa 13. 12. 2017, [3Tdo/24/2017](https://www.nsud.sk/ws/opendata.php?getDecision&id=141558), ECLI:SK:NSSR:2017:9017200069.1.*
+
+**Začiatok výkonu pri skoršom zákaze za priestupok.** Najvyšší súd pri výklade ods. 8 odlíšil výkon nepodmienečného trestu odňatia slobody od už vykonávanej sankcie zákazu činnosti. Skoršia priestupková sankcia neodložila začiatok výkonu súdneho zákazu uloženého za iný skutok. Oba zákazy preto v čase, keď sa prekrývali, plynuli súbežne.
+
+*NS SR, rozsudok zo dňa 13. 12. 2017, [3Tdo/22/2017](https://www.nsud.sk/ws/opendata.php?getDecision&id=141572), ECLI:SK:NSSR:2017:1516000362.1.*
+
+**Zákaz vedenia vozidiel v trestnom rozkaze.** Okresný súd uložil obvinenému za prečin podľa § 289 ods. 1 desaťročný zákaz viesť motorové vozidlá s odkazom na § 61 ods. 1, 2 a 5 písm. a) a § 438d. Najvyšší súd tento výrok opísal v procesnej histórii. Pre oneskorený odpor sa správnosťou výmery nezaoberal.
+
+*NS SR, uznesenie zo dňa 7. 3. 2018, [3Tdo/4/2018](https://www.nsud.sk/ws/opendata.php?getDecision&id=139143), ECLI:SK:NSSR:2018:4416893558.1.*
+
+**Súvislosť zákazu činnosti s výkonom verejnej funkcie.** Inšpektor práce žiadal peniaze za priaznivý výsledok kontroly. Najvyšší súd pri hodnotení účelu sedemročného zákazu vykonávať zamestnanie, povolanie a funkcie v orgánoch štátnej moci a v štátnej správe zdôraznil, že práve v súvislosti s touto činnosťou obžalovaný spáchal trestnú činnosť.
+
+*NS SR, uznesenie zo dňa 21. 1. 2015, [3To/5/2014](https://www.nsud.sk/ws/opendata.php?getDecision&id=165171), ECLI:SK:NSSR:2015:9513100045.1.*
+
+**Tretie odsúdenie vodiča.** Okresný súd vychádzal z odpisu registra trestov a pripojených rozhodnutí o dvoch skorších odsúdeniach za ohrozenie pod vplyvom návykovej látky. Po zistení, že obžalovaný aj pri jazde na mopede zo zadnej časti sedadla skutočne riadil vozidlo, považoval toto tretie odsúdenie za dôvod na povinné uloženie doživotného zákazu vedenia motorových vozidiel podľa vtedy použitého odseku 5 písm. a).
+
+*Okresný súd Galanta, rozsudok zo dňa 29. 3. 2019, [31T/131/2018](https://obcan.justice.sk/content/public/item/be0cab71-8a06-46ee-9156-6efdc8ac12a9), ECLI:SK:OSGA:2019:2318011260.4.*
+
+**Potrebnosť zákazu výkonu funkcie.** Prokurátor žiadal zakázať odsúdenému vykonávať funkciu riaditeľa štátneho podniku. Súd prihliadol na odsúdenie, uložený trest aj reálne podmienky výberového konania. V ich súhrne už ďalší trest nepovažoval za fakticky potrebný.
+
+*NS SR, rozsudok zo dňa 19. 1. 2016, [2To/13/2014](https://www.nsud.sk/ws/opendata.php?getDecision&id=160542), ECLI:SK:NSSR:2016:9513100142.1.*
+
+**Súvislosť odmietnutia vyšetrenia s vedením vozidla.** Okresný súd vyvodil súvislosť prečinu s vodičskou činnosťou z toho, že obžalovaný odmietol vyšetrenie pri kontrole ako vodič. Popri podmienečne odloženom treste odňatia slobody mu zakázal viesť motorové vozidlá akéhokoľvek druhu na dva roky.
+
+*Okresný súd Nitra, rozsudok zo dňa 14. 3. 2019, [0T/127/2018](https://obcan.justice.sk/content/public/item/4e7d3da9-d616-4de0-9218-0b1bf904f897), ECLI:SK:OSNR:2019:4118212587.6.*
+
+**Súvislosť podplácania s výkonom služby.** Špecializovaný trestný súd odôvodnil päťročný zákaz činnosti tým, že obžalovaný chcel získať povolenie potrebné na plnenie služobných povinností bez výcviku a testov. Najvyšší súd vo veci 3To/1/2020 tento výrok zrušil pre neodôvodnené sprísnenie trestu.
+
+*Špecializovaný trestný súd, rozsudok zo dňa 18. 9. 2019, [3T/20/2019](https://obcan.justice.sk/content/public/item/36a75271-221b-471c-a5a0-c1d1ae7c647f), ECLI:SK:SSPK:2019:9519100165.5.*
+
+**Zrušenie zákazu činnosti po odpore.** Najvyšší súd porovnal päťročný zákaz činnosti uložený po hlavnom pojednávaní s pôvodným trestným rozkazom, ktorý taký zákaz neobsahoval. Keďže sa okolnosti významné pre voľbu a výmeru trestu nezmenili, zrušil aj tento výrok.
+
+*NS SR, rozsudok zo dňa 27. 5. 2020, [3To/1/2020](https://www.nsud.sk/ws/opendata.php?getDecision&id=126404), ECLI:SK:NSSR:2020:9519100165.1.*
+
+**Zákaz vedenia vozidiel ako súčasť súhrnného trestu.** Pri jednom zo žiadateľov okresný súd zrušil výrok o treste zo skoršieho trestného rozkazu za marenie výkonu úradného rozhodnutia. V súhrnnom treste opäť uložil štvorročný zákaz viesť motorové vozidlá každého druhu. Súvislosť zákazu vysvetľuje skoršie odsúdenie.
+
+*Okresný súd Nitra, rozsudok zo dňa 12. 6. 2018, [1T/85/2014](https://obcan.justice.sk/content/public/item/32b4bfb4-07e4-45f6-b384-e1acff959491), ECLI:SK:OSNR:2018:4114010930.15.*
+
+**Vymedzenie zakázanej činnosti po skončení služby.** Hoci obžalovaný medzičasom odišiel z Policajného zboru a pracoval u iného zamestnávateľa, súd v novom výroku opäť zakázal na päť rokov výkon štátnej služby príslušníka Policajného zboru. Zákaz spojil s podmienečným odkladom a dohľadom.
+
+*NS SR, rozsudok zo dňa 22. 7. 2020, [6To/10/2016](https://www.nsud.sk/ws/opendata.php?getDecision&id=124122), ECLI:SK:NSSR:2020:9514100084.4.*
+
+**Zákaz činnosti a podmienka bezúhonnosti.** Najvyšší súd nevyhovel návrhu prokurátora pridať zákaz činnosti. Pri odsúdení advokátky za nepriamu korupciu poukázal na následky pre bezúhonnosť aj po zahladení odsúdenia. Uznesenie uvádza rok 2002, citovaná úprava však zodpovedá § 3 ods. 3 zákona č. 586/2003 Z. z. o advokácii v znení účinnom 20. mája 2020.
+
+*NS SR, uznesenie zo dňa 20. 5. 2020, [3To/7/2019](https://www.nsud.sk/ws/opendata.php?getDecision&id=126296), ECLI:SK:NSSR:2020:9519100005.1.*
+
+**Určitosť zákazu a väzba na skutok.** Obžalovaný skrátil daň ako konateľ. Krajský súd preto obmedzil zákaz na výkon funkcie štatutára obchodnej spoločnosti. Všeobecný odkaz na ďalšie činnosti vyžadujúce povolenie alebo upravené osobitným predpisom ponechával ich okruh neurčitý a nevysvetľoval súvislosť s činom. Pri skrátení zákazu zo siedmich rokov na päť súd prihliadol na doterajšiu bezúhonnosť a dĺžku trestu odňatia slobody.
+
+*Krajský súd v Žiline, rozsudok zo dňa 25. 6. 2020, [3To/66/2019](https://obcan.justice.sk/content/public/item/1edaa6d4-5412-42e6-a3bd-53173e62748e), ECLI:SK:KSZA:2020:5416010171.5.*
+
+**Skoršia vina pri upustení od uloženia súhrnného trestu.** Pri skoršom odsúdení za ohrozenie pod vplyvom návykovej látky súd upustil od uloženia súhrnného trestu. Najvyšší súd napriek tomu pri ďalšom odsúdení vodiča vychádzal z právoplatného výroku o vine. Zákaz vedenia motorových vozidiel na 26 mesiacov síce spadal do všeobecnej sadzby odseku 2, no nedosiahol jej hornú polovicu vyžadovanú v tomto prípade odsekom 3. Na dovolanie ministra spravodlivosti preto trestný rozkaz zrušil.
+
+*NS SR, rozsudok zo dňa 24. 9. 2014, [1Tdo/22/2014](https://www.nsud.sk/ws/opendata.php?getDecision&id=170393), ECLI:SK:NSSR:2014:3813000268.1.*
+
+**Postavenie vodiča pri každom odsúdení.** Pri výklade vtedajšieho odseku 5 písm. a) Najvyšší súd nad rámec dôvodov odmietnutia dovolania zdôraznil, že pri všetkých troch odsúdeniach podľa § 289 musí ísť o čin spáchaný ako vodič dopravného prostriedku. Okresný súd preto na hlavnom pojednávaní oboznámil obsah oboch skorších trestných spisov. Súdy sa zaoberali aj možnosťou nezohľadniť skoršie odsúdenie podľa § 438d, no mimoriadne okolnosti nezistili.
+
+*NS SR, uznesenie zo dňa 19. 7. 2018, [4Tdo/29/2017](https://www.nsud.sk/ws/opendata.php?getDecision&id=136023), ECLI:SK:NSSR:2018:1415010158.1.*
+
+**Čo znamená skoršie odsúdenie za taký trestný čin.** Pri použití odseku 3 súd porovnal skutkovú podstatu, podľa ktorej bol vodič odsúdený v roku 2005, so skutkovou podstatou podľa § 289. Za rozhodujúcu považoval zhodu zákonných znakov. Samotné pomenovanie činu, jeho systematické zaradenie ani číslo paragrafu túto otázku neriešia. Dovolanie proti rozhodnutiu, ktorým zostal zachovaný zákaz vedenia vozidiel na päť rokov a šesť mesiacov, odmietol.
+
+*NS SR, uznesenie zo dňa 5. 12. 2019, [5Tdo/72/2019](https://www.nsud.sk/ws/opendata.php?getDecision&id=128221), ECLI:SK:NSSR:2019:2115011435.1.*
+
+**Zákaz vedenia vozidiel popri podmienečnom odklade.** Súd vyhodnotil osobné pomery vodiča tak, že na jeho nápravu nebol potrebný výkon dvojmesačného trestu odňatia slobody. Samostatne posúdil potrebu obmedziť činnosť, pri ktorej sa skutku dopustil. Preventívnym a výchovným účelom odôvodnil dvojročný zákaz viesť motorové vozidlá každého druhu.
+
+*Okresný súd Veľký Krtíš, rozsudok zo dňa 31. 1. 2018, [9T/42/2017](https://obcan.justice.sk/content/public/item/827c44eb-a397-4d7b-b082-abfd55325815), ECLI:SK:OSVK:2018:6217010102.4.*
+
+**Zákaz činnosti pri porovnávaní trestných zákonov.** Pri novom posudzovaní priaznivejšieho zákona upozornil najvyšší súd aj na vtedajší ods. 6. Pri tam vymenovaných kvalifikovaných daňových trestných činoch upravoval uloženie zákazu činnosti v hornej polovici sadzby. Tento následok mal krajský súd zohľadniť pri posudzovaní prípadného použitia zákona č. 300/2005 Z. z.
+
+*NS SR, uznesenie zo dňa 2. 8. 2013, [6To/2/2013](https://www.nsud.sk/ws/opendata.php?getDecision&id=174480), ECLI:SK:NSSR:2013:9013899434.1.*
+
+**Návrh na zákaz výkonu funkcií v obchodných spoločnostiach.** Okresný súd pri skutku posudzovanom podľa skoršej úpravy nepovažoval zákaz činnosti za povinný. Návrhu prokurátora na zákaz výkonu funkcie štatutárneho orgánu alebo prokuristu nevyhovel vzhľadom na čas od skutku a absenciu predchádzajúcich postihov za protiprávne konanie súvisiace s podnikaním.
+
+*Okresný súd Žilina, rozsudok zo dňa 31. 5. 2018, [28T/199/2013](https://obcan.justice.sk/content/public/item/7fa43e32-a2f6-4d4d-9d97-9a65996c8b48), ECLI:SK:OSZA:2018:5113011474.13.*
+
+**Primeranosť zákazu vedenia vozidiel.** Krajský súd akceptoval uloženie zákazu, ale jeho pôvodnú šesťročnú výmeru vyhodnotil ako neprimerane prísnu. Po zohľadnení konkrétnej chyby vodiča a jeho života po nehode určil zákaz na tri roky.
+
+*Krajský súd v Trenčíne, rozsudok zo dňa 20. 3. 2013, [3To/20/2013](https://obcan.justice.sk/content/public/item/d2a17af6-bcd1-46ba-a83a-902782c848ce), ECLI:SK:KSTN:2013:3210010259.2.*
 
 ### § 62 — Trest zákazu pobytu
 
@@ -274,16 +602,9 @@ Trest zákazu činnosti postihuje výkon zamestnania, povolania, funkcie alebo �
 
 Trest zákazu pobytu zakazuje zdržiavanie sa na určenom mieste alebo v obvode (s výnimkou povoleného prechodného pobytu v nevyhnutnej osobnej veci) na jeden rok až päť rokov, pri úmyselnom trestnom čine a s odôvodnením ochrany verejného poriadku, rodiny, zdravia, mravnosti alebo majetku vzhľadom na doterajší spôsob života páchateľa; nikdy sa nemôže vzťahovať na miesto trvalého pobytu páchateľa (odseky 1 – 2). Súd môže popri tomto treste uložiť ďalšie obmedzenia a povinnosti podľa § 51 ods. 3 a 4, avšak iba ak trest zákazu pobytu neukladá popri nepodmienečnom odňatí slobody (odsek 3) — táto podmienka logicky plynie z toho, že pri súbehu s nepodmienečným trestom odňatia slobody by kontrola obmedzení v čase väzby/výkonu trestu bola bezpredmetná. Odsek 4 upravuje možnosť technickej kontroly, odsek 5 vylučuje zo započítania dobu výkonu odňatia slobody a odsek 6 rieši kolíziu s trestom povinnej práce, ak by sa práca mala vykonávať práve v zakázanej lokalite.
 
-**Citácia z odôvodnenia NS SR (dolovaná, nekurátorská):**
+**Zákaz pobytu v meste, v ktorom došlo ku krádeži.** Okresný súd uložil popri odňatí slobody aj ročný zákaz pobytu na území Dolného Kubína. Pri úmyselnej krádeži poukázal na doterajší spôsob života páchateľky a potrebu chrániť verejný poriadok a majetok. V odôvodnení opísal aj skoršie vreckové krádeže. Osobitne však nevysvetlil, prečo na ochranu týchto záujmov zvolil práve jednoročný zákaz.
 
-- *NS SR* ECLI ECLI:SK:NSSR:2020:3012000003.1, 2020-02-11
-  > „Odôvodnenie Napadnutým uznesením Krajský súd v Trenčíne (ďalej aj „krajský súd" alebo „súd prvého stupňa") rozhodol tak, že podľa § 61 ods. 1 a § 62 ods. 1 Trestného zákona účinného do 31. decembra 2005 sa odsúdený O."
-- *NS SR* ECLI ECLI:SK:NSSR:2016:5415010060.1, 2016-12-21
-  > „Podľa § 62 ods. 1, ods. 2 Trestného zákona za použitia § 38 ods. 2 Trestného zákona súd uložil obvinenej aj trest zákazu pobytu na území Mesta Dolný Kubín na dobu 1 (jeden) rok."
-- *NS SR* sp. zn. 3Tdo/73/2016, 2016-12-21
-  > „Podľa § 62 ods. 1, ods. 2 Trestného zákona za pouţitia § 38 ods. 2 Trestného zákona súd uloţil obvinenej aj trest zákazu pobytu na území Mesta Dolný Kubín na dobu 1 (jeden) rok."
-- *NS SR* sp. zn. 1 Tost 4/2015, 2015-02-18
-  > „3 Ntc 1/2012-249 zamietol podľa § 61 ods. 1, ods. 2, § 62 ods. 1 Tr. zák. účinného do 31. decembra 2005 (ďalej len Trestného zákona) žiadosť odsúdenej J."
+*Okresný súd Dolný Kubín, rozsudok zo dňa 11. 2. 2016, [2T/18/2015](https://obcan.justice.sk/content/public/item/332f5158-8e4f-413f-aa44-4995331a7176), ECLI:SK:OSDK:2016:5415010060.5.*
 
 ### § 62a — Trest zákazu účasti na verejných podujatiach
 
@@ -319,11 +640,6 @@ Tento trest cieli predovšetkým na páchateľov násilia a výtržností spojen
 
 Ide o trest so silne symbolickou funkciou — odníma odsúdenému vyznamenania a čestné tituly udelené podľa osobitných predpisov (odsek 1). Základnou podmienkou je odsúdenie za obzvlášť závažný zločin na trest odňatia slobody prevyšujúci päť rokov (odsek 2), pričom odsek 3 pripúšťa uloženie tohto trestu aj popri kratšom treste odňatia slobody alebo popri inom druhu trestu, ak si to vyžaduje ochrana vážnosti samotného titulu či vyznamenania — teda záujem spoločnosti, aby si nositelia takýchto ocenení zachovali morálnu bezúhonnosť.
 
-**Citácia z odôvodnenia NS SR (dolovaná, nekurátorská):**
-
-- *NS SR* ECLI ECLI:SK:NSSR:2020:3012000003.1, 2020-02-11
-  > „(ďalej aj „odsúdený") podmienečne prepúšťa z výkonu trestu odňatia slobody vo výmere štyroch rokov uloženého mu rozsudkom Krajského súdu v Trenčíne zo 17. júla 2012, sp. zn. 3Ntc/1/2012 v spojení a rozsudkom Krajského súdu v Trenčíne zo 7. augusta 2013, sp. zn. 3Ntc/1/2012 a v spojení s uznesením Najvyššieho súdu Slovenskej republiky z 5. novembra 2013, sp. zn. 2Urto/6/2013. Podľa § 63 ods. 1 Trestného zákona účinného do 31. decembra 2005 súd prvého stupňa napadnutým uznesením určil odsúdenému skúšobnú dobu na 6 (šesť) rokov."
-
 ### § 64 — Trest straty vojenskej a inej hodnosti
 
 > **§ 64**
@@ -337,17 +653,6 @@ Ide o trest so silne symbolickou funkciou — odníma odsúdenému vyznamenania 
 **Výklad:**
 
 Trest postihuje príslušníkov ozbrojených síl alebo iných zborov v služobnom pomere znížením hodnosti na hodnosť vojaka, resp. jej úplným odňatím pri príslušníkoch v služobnom pomere (odsek 1). Na rozdiel od predchádzajúceho trestu je pri splnení podmienok obligatórny — súd ho uloží, ak ide o nositeľa hodnosti odsúdeného za úmyselný trestný čin na nepodmienečný trest odňatia slobody najmenej na dva roky (odsek 2); fakultatívne ho možno uložiť aj popri kratšom alebo inom treste, ak si to vyžaduje záujem na disciplíne a poriadku v ozbrojených silách či službe (odsek 3).
-
-**Citácia z odôvodnenia NS SR (dolovaná, nekurátorská):**
-
-- *NS SR* ECLI ECLI:SK:NSSR:2016:7110011299.1, 2016-08-18
-  > „podľa § 64 ods. 1 Tr. zák. účinného do 31. decembra 2005 (ďalej len „Trestný zákon“) vykoná zvyšok trestu odňatia slobody uloženého rozsudkom Okresného súdu Vranov nad Topľou z 28. januára 2004, sp. zn. 1 T 40/2003 v spojení s rozhodnutím Krajského súdu v Prešove z 11. januára 2005, sp. zn. 4 To 35/2004, z ktorého bol 8. septembra 2011 podmienečne prepustený."
-- *NS SR* sp. zn. 5 Tdo 64/2016, 2016-08-18
-  > „podľa § 64 ods. 1 Tr. zák. účinného do 31. decembra 2005 (ďalej len „Trestný zákon“) vykoná zvyšok trestu odňatia slobody uloženého rozsudkom Okresného súdu Vranov nad Topľou z 28. januára 2004, sp. zn. 1 T 40/2003 v spojení s rozhodnutím Krajského súdu v Prešove z 11. januára 2005, sp. zn. 4 To 35/2004, z ktorého bol 8. septembra 2011 podmienečne prepustený."
-- *NS SR* ECLI ECLI:SK:NSSR:2015:9015898839.1, 2015-09-24
-  > „Odôvodnenie Krajský súd v Banskej Bystrici uznesením z 28. júla 2015, sp. zn. 5Ntc 14/2013, podľa § 61 ods. 1 Trestného zákona, s poukazom na § 64 ods. 4 Tr. zák. účinného do 1. januára 2006 zamietol žiadosť odsúdeného E."
-- *NS SR* sp. zn. 6 Urtost 1/2015, 2015-09-24
-  > „O d ô v o d n e n i e Krajský súd v Banskej Bystrici uznesením z 28. júla 2015, sp. zn. 5Ntc 14/2013, podľa § 61 ods. 1 Trestného zákona, s poukazom na § 64 ods. 4 Tr. zák. účinného do 1. januára 2006 zamietol žiadosť odsúdeného F."
 
 ### § 65 — Trest vyhostenia
 
@@ -379,18 +684,15 @@ Trest vyhostenia je uplatniteľný len voči cudzincom bez azylu alebo doplnkove
 
 ---
 
+**Vyhostenie popri podmienečnom odsúdení.** Okresný súd pri schválení dohody uložil podľa vtedajších odsekov 1 a 4 vyhostenie na dva roky. V tom istom rozsudku odložil výkon trestu odňatia slobody na skúšobnú dobu troch rokov. Ide o príklad spoločného uloženia trestov bez podrobnejšieho rozboru podmienok vyhostenia.
+
+*Okresný súd Košice I, rozsudok zo dňa 20. 1. 2015, [5T/2/2015](https://obcan.justice.sk/content/public/item/bea97346-0dee-4391-89bd-ff9639d6fac9), ECLI:SK:OSKE1:2015:7115010035.2.*
+
+**Vyhostenie popri treste odňatia slobody.** Pri odsúdení za obchodovanie s ľuďmi okresný súd odôvodnil uloženie trestu vyhostenia verejným záujmom a bezpečnosťou osôb. Tieto dôvody spojil s druhom trestnej činnosti a spôsobom jej vykonania. Popri treste odňatia slobody uložil aj desaťročné vyhostenie.
+
+*Okresný súd Trebišov, rozsudok zo dňa 11. 12. 2012, [3T/57/2012](https://obcan.justice.sk/content/public/item/de73f34e-a872-4367-9420-a1f1ab9e3b99), ECLI:SK:OSTV:2012:7912010196.1.*
+
 ## Štvrtý diel — Premena zvyšku trestu odňatia slobody na trest domáceho väzenia, podmienečné prepustenie a podmienečné upustenie od výkonu zvyšku niektorých trestov
-
-**Citácia z odôvodnenia NS SR (dolovaná, nekurátorská):**
-
-- *NS SR* ECLI ECLI:SK:NSSR:2020:7115010035.1, 2020-09-08
-  > „Podľa § 65 ods. 1, ods. 4 Trestného zákona obvinenému Z. Z. uložil trest vyhostenia v trvaní dvoch rokov."
-- *NS SR* ECLI ECLI:SK:NSSR:2020:2217010289.1, 2020-07-15
-  > „Podľa § 65 ods.1, ods. 4 Trestného zákona súd prvého stupňa uložil obvinenému aj trest vyhostenia z územia Slovenskej republiky na 5 rokov."
-- *NS SR* ECLI ECLI:SK:NSSR:2018:6110011036.2, 2018-08-01
-  > „Zároveň bol menovanému uložený aj trest vyhostenia na 10 rokov a to postupom podľa § 65 ods. 1, ods. 3 Trestného zákona."
-- *NS SR* ECLI ECLI:SK:NSSR:2018:6110011036.1, 2018-08-01
-  > „Zároveň bol obvinenému uložený trest vyhostenia na 10 rokov postupom podľa § 65 ods. 1, ods. 3 Trestného zákona."
 
 ### § 65a — Premena zvyšku trestu odňatia slobody na trest domáceho väzenia
 
@@ -436,16 +738,53 @@ Toto ustanovenie umožňuje dodatočnú (počas výkonu trestu prebiehajúcu) pr
 
 Základnou hmotnoprávnou podmienkou podmienečného prepustenia je preukázané polepšenie vo výkone trestu a dôvodný predpoklad budúceho riadneho života (odsek 1, úvodná veta), pričom konkrétna dĺžka vykonanej časti trestu sa odstupňúva podľa závažnosti a osoby páchateľa: polovica trestu pri prečine (písm. a), dve tretiny pri zločine (písm. b), a osobitne polovica trestu pri zločine u páchateľa, ktorý predtým nebol vo výkone trestu odňatia slobody, avšak s povinne nariadenou technickou kontrolou (písm. c) — táto posledná kategória tak kombinuje miernejšiu časovú podmienku s prísnejším dohľadom. Odsek 2 dopĺňa hmotnoprávne kritériá o povahu trestného činu a typ nápravno-výchovného ústavu. Odsek 3 rieši súbeh viacerých trestov odňatia slobody, kde sa vyžaduje výkon súčtu pomerných častí (vrátane osobitných kategórií podľa § 67 a celého zvyšku trestu podľa § 68 ods. 2 pri neosvedčení sa). Odsek 4 stanovuje minimálnu dobu trvania technickej kontroly pri podmienečnom prepustení podľa písm. c) na dve tretiny trestu.
 
-**Citácia z odôvodnenia NS SR (dolovaná, nekurátorská):**
+**Stredné riziko sociálneho zlyhania.** Najvyšší súd zamietol sťažnosť prokurátorky proti podmienečnému prepusteniu. Pri hodnotení šiestich bodov, teda dolnej hranice stredného rizika, upozornil, že dva body vyplývali už z veku a pohlavia odsúdeného. Popri nepriaznivých faktoroch zohľadnil aj pracovné odmeny, plnenie programu zaobchádzania a kritický postoj k činu. Krajský súd určil trojročnú skúšobnú dobu s probačným dohľadom a nariadil technickú kontrolu zákazu opustiť územie Slovenskej republiky.
 
-- *NS SR* ECLI ECLI:SK:NSSR:2021:7119011074.1, 2021-03-16
-  > „Minister spravodlivosti Slovenskej republiky navrhol, aby Najvyšší súd Slovenskej republiky podľa § 386 ods. 1 Trestného poriadku vyslovil, že uznesením Okresného súdu Košice I, z 1. augusta 2019, sp. zn. 7PP/45/2019, bol porušený zákon v ustanoveniach § 66 ods. 1 písm. a), ods. 2 Trestného zákona, v prospech obvineného E."
-- *NS SR* ECLI ECLI:SK:NSSR:2021:3020200017.1, 2021-02-09
-  > „V podstate na základe vyššie uvedených dôvodov prokurátorka navrhla, aby Najvyšší súd Slovenskej republiky napadnuté uznesenie podľa § 194 ods. 1 písm. a) Trestného poriadku zrušil a zároveň podľa § 66 ods. 1, ods. 2 Trestného zákona návrh odsúdeného na jeho podmienečné prepustenie zamietol."
-- *NS SR* ECLI ECLI:SK:NSSR:2019:4019200282.1, 2019-11-12
-  > „Navrhol, aby najvyšší súd podľa § 194 ods. 1 písm. a) Trestného poriadku napadnuté uznesenie krajského súdu zrušil a vo veci sám rozhodol tak, že podľa § 18 ods. 1 zák. č. 549/2011 Z. z. o uznávaní a výkone rozhodnutí, ktorými sa ukladá trestná sankcia spojená s odňatím slobody v Európskej únii a o zmene a doplnení zák. č. 221/2006 Z. z. o výkone väzby v znení neskorších predpisov s použitím § 66 ods. 1 písm. b) Trestného zákona zamietol žiadosť odsúdeného E."
-- *NS SR* ECLI ECLI:SK:NSSR:2019:2019010039.1, 2019-08-28
-  > „Napriek vyššie uvedenému Najvyšší súd Slovenskej republiky konštatuje, že rozhodujúcim kritériom z hľadiska posúdenia dotknutého trestného činu ako prečinu, zločinu alebo obzvlášť závažného zločinu vo vzťahu k podmienke výkonu určitej časti trestu pri podmienečnom prepustení podľa § 66 Trestného zákona je právna kvalifikácia podľa cudzieho rozhodnutia, ktoré bolo uznané príslušným súdom Slovenskej republiky, a to z hľadiska kritérií uvedených v § 10 a § 11 Trestného zákona (rozhodnutie č. 13 uverejnené v Zbierke stanovísk Najvyššieho súdu a rozhodnutí súdov Slovenskej republiky č. 2/2016)."
+*NS SR, uznesenie z 18. 11. 2020, [4Urtos/6/2020](https://www.nsud.sk/ws/opendata.php?getDecision&id=123301), ECLI:SK:NSSR:2020:3017200336.1, výrok a hodnotenie rizika sociálneho zlyhania.*
+
+**Odporúčanie riaditeľa ústavu.** Odsúdený vykonal potrebný súčet pomerných častí trestov a riaditeľ ústavu odporučil jeho prepustenie. Najvyšší súd napriek tomu zamietol sťažnosť odsúdeného. Pri posúdení vyhliadok na riadny život prihliadol aj na jedenásť záznamov v odpise registra trestov, dlhodobú absenciu stáleho zamestnania a experimentovanie s drogami. Početnú trestnú minulosť nepovažoval za absolútnu prekážku prepustenia.
+
+*NS SR, uznesenie z 11. 11. 2020, [1Urtos/5/2020](https://www.nsud.sk/ws/opendata.php?getDecision&id=123338), ECLI:SK:NSSR:2020:2020010044.2, výrok a posúdenie materiálnej podmienky.*
+
+**Prispôsobenie sa režimu a polepšenie.** Dobré správanie a jednu disciplinárnu odmenu za takmer dva roky výkonu trestu najvyšší súd v tejto veci vyhodnotil iba ako prispôsobenie sa režimu. Zohľadnil opakovanie rovnakej trestnej činnosti a nedostatočne kritický postoj odsúdeného. Ani to, že bol vo výkone trestu prvýkrát, nepostačovalo na priaznivú prognózu. Uznesenie krajského súdu zrušil a návrh na podmienečné prepustenie sám zamietol.
+
+*NS SR, uznesenie z 9. 2. 2021, [4Urtos/1/2021](https://www.nsud.sk/ws/opendata.php?getDecision&id=122904), ECLI:SK:NSSR:2021:3020200017.1, výrok a záver odôvodnenia.*
+
+**Fikcia neodsúdenia a prognóza.** Najvyšší súd zamietol sťažnosť odsúdeného. Pri hodnotení jeho osobnosti a možností nápravy pripustil zohľadnenie predchádzajúceho správania aj tam, kde sa na osobu hľadelo, akoby nebola odsúdená. V tejto veci prihliadol na opakované páchanie trestnej činnosti v relatívne krátkom čase.
+
+*NS SR, uznesenie z 7. 10. 2020, [3Urtos/5/2020](https://www.nsud.sk/ws/opendata.php?getDecision&id=123511), ECLI:SK:NSSR:2020:2020010030.1, výrok a odpoveď na námietku fikcie neodsúdenia.*
+
+**Uplynutie potrebnej doby a hodnotenie rizika (§ 66 ods. 1 písm. a) a ods. 2).** Najvyšší súd považoval časovú podmienku za splnenú. Okresnému súdu však vytkol, že sa nevyjadril k opakovanej trestnej činnosti odsúdeného. Predchádzajúce odsúdenia samy osebe neodôvodňovali automatické zamietnutie žiadosti. V spojení s hodnotením riaditeľa ústavu, ktorý prepustenie neodporučil, a s formulárom zachytávajúcim riziko sociálneho zlyhania na hranici stredného a vysokého rizika však podklady podľa dovolacieho súdu nesvedčili o splnení materiálnych podmienok. Na dovolanie ministra spravodlivosti uznesenie o prepustení zrušil a okresnému súdu prikázal vec znovu prerokovať a rozhodnúť.
+
+*NS SR, uznesenie zo dňa 16. 3. 2021, [4Tdo/42/2020](https://www.nsud.sk/ws/opendata.php?getDecision&id=122733), ECLI:SK:NSSR:2021:7119011074.1.*
+
+**Čo podporilo očakávanie riadneho života (§ 66 ods. 1 písm. b)).** Aj v tejto veci súd zohľadnil opakovanú trestnú činnosť a menej priaznivú resocializačnú prognózu. Riaditeľ ústavu však vzhľadom na správanie odsúdeného vo výkone trestu prepustenie odporučil. Najvyšší súd prihliadol aj na možnosť bývania u sestry a prísľub zamestnania. V probačnom dohľade, technickej kontrole a ďalších uložených povinnostiach videl prostriedky, ktoré môžu uľahčiť návrat do spoločnosti a znížiť riziko recidívy. Sťažnosť prokurátora proti podmienečnému prepusteniu zamietol.
+
+*NS SR, uznesenie zo dňa 12. 11. 2019, [4Urtos/8/2019](https://www.nsud.sk/ws/opendata.php?getDecision&id=128648), ECLI:SK:NSSR:2019:4019200282.1.*
+
+**Uznaný cudzí rozsudok a potrebná časť trestu.** Pri určovaní, akú časť trestu treba vykonať, vychádzal Najvyšší súd z právnej kvalifikácie podľa uznaného cudzieho rozsudku. Formu zavinenia a trestnú sadzbu podľa cudzieho práva posúdil podľa kritérií § 10 a § 11 Trestného zákona. Podvod podľa rumunského práva bol úmyselným činom so sadzbou jeden až päť rokov. Súd ho preto posúdil ako prečin. Polovicu trestu, teda deväť mesiacov, odsúdený vykonal. Pri hodnotení možnosti viesť riadny život však zavážilo opakované páchanie v zásade rovnakej trestnej činnosti. Súd sťažnosť zamietol.
+
+*NS SR, uznesenie zo dňa 18. 5. 2021, [4Urtos/3/2021](https://www.nsud.sk/ws/opendata.php?getDecision&id=172449), ECLI:SK:NSSR:2021:6020010019.1.*
+
+**Polepšenie vo výkone trestu a vyhliadky po prepustení.** Aj v tejto veci súd vychádzal pri posudzovaní časovej podmienky z kvalifikácie podľa uznaného cudzieho rozhodnutia a považoval ju za splnenú. Disciplinárne odmeny podľa súdu svedčili o začínajúcom sa polepšení. Na priaznivú prognózu však nestačili. Odsúdený sa po skorších podmienečných trestoch dopustil v Českej republike ďalšej, závažnejšej trestnej činnosti. Najvyšší súd jeho sťažnosť zamietol.
+
+*NS SR, uznesenie zo dňa 27. 4. 2021, [1Urtos/1/2021](https://www.nsud.sk/ws/opendata.php?getDecision&id=124270), ECLI:SK:NSSR:2021:6019010009.1.*
+
+**Súčet pomerných častí dvoch trestov.** Krajský súd vychádzal z polovice súčtu trestov. Najvyšší súd podľa odseku 3 oddelene určil dve tretiny trestu za zločin a polovicu trestu za prečin a až tieto časti sčítal. Odsúdený podľa súdu potrebný čas vykonal. Pri posúdení vyhliadok na vedenie riadneho života však zavážila najmä opakovaná trestná činnosť rovnakého druhu. Najvyšší súd pre chybu v použití zákona uznesenie zrušil a žiadosť sám opäť zamietol.
+
+*NS SR, uznesenie zo dňa 28. 8. 2019, [3Urtos/6/2019](https://www.nsud.sk/ws/opendata.php?getDecision&id=129687), ECLI:SK:NSSR:2019:2019010039.1.*
+
+**Polepšenie vo výkone trestu a prognóza na slobode.** Krajský súd uznal polepšenie, no pri hodnotení vyhliadok na riadny život poukázal na nedokončený program. Z nového hodnotenia ústavu najvyšší súd zistil, že odsúdený už program úspešne absolvoval a dodržal aj podmienky povoleného opustenia ústavu v sprievode príslušníka. Priaznivý záver o druhej podmienke prijal aj pri menej priaznivej resocializačnej prognóze. Šesť bodov predstavovalo dolnú hranicu stredného rizika recidívy.
+
+*NS SR, uznesenie zo dňa 22. 6. 2021, [2Urtos/3/2021](https://www.nsud.sk/ws/opendata.php?getDecision&id=172691), ECLI:SK:NSSR:2021:3016000021.3.*
+
+**Posúdenie vyhliadok po prepustení.** Súd vzal do úvahy pozitívne prejavy správania vo výkone trestu aj menej priaznivú prognózu, neisté sociálne zázemie a užívanie návykových látok. Prihliadol tiež na povahu útoku a zaradenie do ústavu s maximálnym stupňom stráženia. Povahu činu nepovažoval za všeobecnú prekážku prepustenia. V súhrne však podklady neodôvodňovali očakávanie, že odsúdený bude viesť riadny život.
+
+*NS SR, uznesenie zo dňa 6. 11. 2019, [3Urtos/8/2019](https://www.nsud.sk/ws/opendata.php?getDecision&id=128715), ECLI:SK:NSSR:2019:7019200456.1.*
+
+**Čas na vyhodnotenie polepšenia.** V bode 41 ústavný súd akceptoval, že po jedinom týždni plnenia programu zaobchádzania ešte súdy nemali dosť podkladov na posúdenie účelu výkonu trestu. V bode 45 odlíšil túto otázku od dátumu vykonania dvoch tretín trestu, ktorý nastal mesiac po podaní žiadosti.
+
+*Ústavný súd SR, uznesenie zo dňa 15. 4. 2021, [III. ÚS 263/2021](https://www.ustavnysud.sk/docDownload/e4b89e63-2a88-44fb-bc75-a9e39351c9e8).*
 
 ### § 67 — Podmienečné prepustenie pri obzvlášť závažných zločinoch a doživotí
 
@@ -459,16 +798,13 @@ Základnou hmotnoprávnou podmienkou podmienečného prepustenia je preukázané
 
 Pre najzávažnejšiu kriminalitu zákon podstatne sprísňuje podmienky podmienečného prepustenia oproti všeobecnej úprave § 66. Osoba odsúdená za obzvlášť závažný zločin alebo na trest odňatia slobody podľa § 47 ods. 2 (okrem doživotia) môže byť prepustená až po výkone troch štvrtín trestu (odsek 1). Osoba odsúdená na doživotie môže byť prepustená najskôr po 25 rokoch výkonu trestu, a to len pri kladnej prognóze, že jej prepustením nehrozí opakovanie spáchaného alebo obdobného činu, posudzovanej s ohľadom na okolnosti činu a povahu jej osobnosti (odsek 2) — ide o jedinú cestu k skutočnému ukončeniu doživotného trestu, keďže Trestný zákon nepozná automatické prepustenie po uplynutí určitej doby.
 
-**Citácia z odôvodnenia NS SR (dolovaná, nekurátorská):**
+**Časová hranica pri desaťročnom treste.** V prípade odsúdenia za pokus vraždy podľa českého práva najvyšší súd posudzoval možnosť prepustenia podľa § 67 ods. 1. Tri štvrtiny trestu boli vykonané už pri rozhodovaní krajského súdu. Závažnosť činu podľa najvyššieho súdu sťažovala prevýchovu, ale nevylučovala ju. O výsledku preto rozhodlo aj aktuálne hodnotenie predpokladov riadneho života na slobode.
 
-- *NS SR* sp. zn. 5Tost/21/2017, 2017-06-28
-  > „Súčasne bol prokuratúrou vyjadrený právny názor, že konanie by napĺňalo skutkovú podstatu trestného činu vraždy podľa § 219 ods. 1, ods. 2 písm. b/ Trestného zákona, pričom trestné stíhanie by sa podľa § 67 ods. 1 písm. a/ Trestného zákona premlčalo uplynutím premlčacej doby, ktorá je 20 rokov."
-- *NS SR* ECLI ECLI:SK:NSSR:2021:3016000021.3, 2021-06-22
-  > „Podľa § 67 ods. 1 Trestného zákona odsúdeného U."
-- *NS SR* ECLI ECLI:SK:NSSR:2020:7113010503.2, 2020-04-07
-  > „sa vzťahovala 10 ročná lehota na premlčanie trestného stíhania podľa § 67 ods. 1 písm. b) Trestného zákona a tá v predmetnom prípade uplynula už pred vznesením obvinenia obvinenému."
-- *NS SR* ECLI ECLI:SK:NSSR:2019:4019200282.1, 2019-11-12
-  > „Nejde totiž o zákonnú prekážku podľa § 67 ods. 3 Trestného zákona."
+*NS SR, uznesenie zo dňa 22. 6. 2021, [2Urtos/3/2021](https://www.nsud.sk/ws/opendata.php?getDecision&id=172691), ECLI:SK:NSSR:2021:3016000021.3.*
+
+**Výpočet troch štvrtín po prevzatí výkonu trestu.** Pri uznanom desaťročnom treste súd po zaradení činu medzi obzvlášť závažné zločiny uplatnil odsek 1. Z požadovaných troch štvrtín vyšlo 90 mesiacov. Pri výpočte zohľadnil aj rozhodnutie o započítaní väzby. Hoci odsúdený túto dobu vykonal, jeho návrhu súd nevyhovel pre nesplnenie materiálnej podmienky podľa § 66 ods. 1.
+
+*NS SR, uznesenie zo dňa 6. 11. 2019, [3Urtos/8/2019](https://www.nsud.sk/ws/opendata.php?getDecision&id=128715), ECLI:SK:NSSR:2019:7019200456.1.*
 
 ### § 68 — Skúšobná doba, probačný dohľad a osvedčenie sa pri podmienečnom prepustení
 
@@ -488,16 +824,25 @@ Pre najzávažnejšiu kriminalitu zákon podstatne sprísňuje podmienky podmien
 
 Skúšobná doba pri podmienečnom prepustení je jeden rok až sedem rokov, resp. desať rokov pri prepustení z trestu na dvadsaťpäť rokov alebo doživotia — v tomto najprísnejšom prípade sa súčasne obligatórne nariaďuje aj probačný dohľad až na päť rokov (namiesto fakultatívnych troch rokov pri bežnom prepustení); skúšobná doba neplynie počas výkonu iného nepodmienečného trestu odňatia slobody či väzby (odsek 1). Odsek 2 upravuje rozhodnutie o osvedčení sa (pri riadnom vedení života a plnení povinností) alebo naopak o nariadení výkonu zvyšku trestu, s pravidlom plynulej nadväznosti výkonov trestov. Osvedčenie sa má fikciu spätného výkonu trestu ku dňu prepustenia (odsek 3), a rovnaká fikcia platí aj vtedy, ak súd bez zavinenia odsúdeného nerozhodol o výkone zvyšku trestu do roka od uplynutia skúšobnej doby (predĺžené na dva roky pri prebiehajúcom trestnom stíhaní pre nový úmyselný trestný čin spáchaný v skúšobnej dobe) — odsek 4 tak chráni odsúdeného pred neistotou spôsobenou nečinnosťou súdu. Odsek 5 vylučuje opätovné podmienečné prepustenie z výkonu toho istého trestu — ak sa odsúdený neosvedčil, druhú šancu už nedostane.
 
-**Citácia z odôvodnenia NS SR (dolovaná, nekurátorská):**
+**Ako sa určuje zvyšok trestu (§ 68 ods. 2).** Najvyšší súd súhlasil so záverom, že odsúdený v skúšobnej dobe neviedol riadny život. Osobitne však preveril výpočet zostávajúceho trestu. Vychádzal z času medzi podmienečným prepustením 13. mája 2015 a predpokladaným skončením trestu 22. marca 2018. Prvostupňový súd vyčíslil zvyšok na dva roky, desať mesiacov a desať dní. Najvyšší súd uznesenie zrušil a sám určil zvyšok na dva roky, desať mesiacov a deväť dní. Na potrebu osobitne započítať čas už vykonaný na základe skorších rozhodnutí upozornil v závere odôvodnenia.
 
-- *NS SR* ECLI ECLI:SK:NSSR:2019:4019200282.1, 2019-11-12
-  > „Najvyšší súd v súvislosti s obmedzeniami uloženými prvostupňovým súdom v spojení s podmienečným prepustením z výkonu trestu odňatia slobody podľa § 66 ods. 1 písm. b), ods. 2, § 68 ods. 1 Trestného zákona upriamuje pozornosť na to, že medzinárodné dokumenty považujú restoratívne prístupy čoraz častejšie za legitímne, ak nie lepšie prostriedky dosahovania spravodlivosti."
-- *NS SR* ECLI ECLI:SK:NSSR:2018:9018200101.1, 2018-10-24
-  > „Najvyšší súd Slovenskej republiky pri plnení prieskumnej povinnosti považuje postup krajského súdu pri rozhodovaní o osvedčení, resp. neosvedčení sa v skúšobnej dobe podmienečného prepustenia z výkonu trestu odňatia slobody za procesne správny a v súlade so zákonom, keď určil podľa § 416 Trestného poriadku pre rozhodnutie termín verejného zasadnutia a zadovážil všetky rozhodné skutočnosti pre svoje rozhodnutie podľa § 68 ods. 2 Trestného zákona; krajský súd však pochybil, keď vykonal verejné zasadnutie v neprítomnosti odsúdeného, hoci na to neboli splnené zákonné podmienky."
-- *NS SR* ECLI ECLI:SK:NSSR:2014:9014899066.1, 2014-10-08
-  > „S poukazom na vyššie uvedené obvinený navrhol, aby dovolací súd zrušil rozhodnutie Krajského súdu v Bratislave z 13. januára 2014, sp. zn. 2Tos 151/2013, aj rozhodnutie Okresného súdu Bratislava I z 28. novembra 2013, sp. zn. 2T 113/1994, a sám rozhodol tak, že podľa § 68 ods. 1 písm. c/ Trestného zákona je trest odňatia slobody uložený H."
-- *NS SR* sp. zn. 3 Tdo 40/2014, 2014-10-08
-  > „S poukazom na vyššie uvedené obvinený navrhol, aby dovolací súd zrušil rozhodnutie Krajského súdu v Bratislave z 13. januára 2014, sp. zn. 2Tos 151/2013, aj rozhodnutie 3 Tdo 40/2014 4 Okresného súdu Bratislava I z 28. novembra 2013, sp. zn. 2T 113/1994, a sám rozhodol tak, že podľa § 68 ods. 1 písm. c/ Trestného zákona je trest odňatia slobody uložený V."
+*NS SR, uznesenie zo dňa 17. 12. 2020, [5Urtos/7/2020](https://www.nsud.sk/ws/opendata.php?getDecision&id=123077), ECLI:SK:NSSR:2020:5014000035.1.*
+
+**Probačný dohľad a technická kontrola po prepustení.** Krajský súd v rámci trojročného dohľadu zakázal odsúdenému pohyb a pobyt mimo okresu Levice. Nariadil aj kontrolu osobným identifikačným zariadením a zariadením na určenie polohy. Najvyšší súd hodnotil tieto opatrenia spolu s dĺžkou vykonaného trestu, hodnotením ústavu a prísľubmi bývania a práce. Podľa súdu mohli uľahčiť návrat do spoločnosti a znížiť riziko recidívy. Sťažnosť prokurátora zamietol.
+
+*NS SR, uznesenie zo dňa 12. 11. 2019, [4Urtos/8/2019](https://www.nsud.sk/ws/opendata.php?getDecision&id=128648), ECLI:SK:NSSR:2019:4019200282.1.*
+
+**Rozdielna dĺžka skúšobnej doby a dohľadu.** Najvyšší súd pri prepustení určil päťročnú skúšobnú dobu a na tri roky nariadil probačný dohľad. Uložené obmedzenia a povinnosť týkajúca sa zamestnania mali podporiť vedenie riadneho života, uľahčiť sociálne začlenenie a znížiť pravdepodobnosť recidívy.
+
+*NS SR, uznesenie zo dňa 22. 6. 2021, [2Urtos/3/2021](https://www.nsud.sk/ws/opendata.php?getDecision&id=172691), ECLI:SK:NSSR:2021:3016000021.3.*
+
+**Posúdenie správania v skúšobnej dobe po zrušení uznesenia.** Krajský súd vychádzal z odsúdenia za krádež a zo štyroch dopravných priestupkov. Najvyšší súd zrušil rozhodnutie o výkone zvyšku trestu pre chybu pri konaní bez účasti predvolaného odsúdeného. Otázku, či sa odsúdený osvedčil, ponechal na nové verejné zasadnutie. Z uznesenia preto nevyplýva, že počet priestupkov sám určuje výsledok podľa odseku 2.
+
+*NS SR, uznesenie zo dňa 24. 10. 2018, [3Urtos/8/2018](https://www.nsud.sk/ws/opendata.php?getDecision&id=134298), ECLI:SK:NSSR:2018:9018200101.1.*
+
+**Skúšobná doba s dohľadom a povinnosťami.** Okresný súd Spišská Nová Ves pri podmienečnom prepustení spojil päťročnú skúšobnú dobu s probačným dohľadom. Uložil aj účasť na sociálnom výcviku alebo inom výchovnom programe a povinnosť zamestnať sa alebo sa preukázateľne uchádzať o zamestnanie. Zjednodušené uznesenie neuvádza dôvody výberu týchto opatrení.
+
+*Okresný súd Spišská Nová Ves, uznesenie zo dňa 8. 9. 2015, [1PP/5/2015](https://obcan.justice.sk/content/public/item/a6f90744-178e-4498-b7d6-dd90688beab8), ECLI:SK:OSSN:2015:7615010394.1.*
 
 ### § 68a a § 68b — Podmienečné upustenie od výkonu zvyšku trestu domáceho väzenia
 
@@ -521,10 +866,9 @@ Skúšobná doba pri podmienečnom prepustení je jeden rok až sedem rokov, res
 
 Po výkone polovice trestu domáceho väzenia môže súd upustiť od výkonu jeho zvyšku, ak spôsob života odsúdeného preukázal, že ďalší výkon trestu už nie je potrebný (§ 68a ods. 1). Skúšobná doba je až tri roky, minimálne však v dĺžke zvyšku trestu (odsek 2), a súd môže uložiť ďalšie obmedzenia a povinnosti, pričom mimo prípadov náhrady škody, dlhu alebo výživného spravidla nariadi probačný dohľad (odsek 3). § 68b zrkadlí konštrukciu § 68 pre tento konkrétny inštitút: pri osvedčení sa nastáva fikcia vykonania trestu dňom právoplatnosti rozhodnutia o upustení (odsek 2), pri neosvedčení sa zvyšok premení na nepodmienečný trest odňatia slobody v pomere deň za deň s určením spôsobu jeho výkonu (odsek 1), a rovnaká fikcia vykonania trestu platí aj pri nečinnosti súdu presahujúcej zákonom stanovené lehoty (jeden rok, resp. dva roky pri novom trestnom stíhaní — odsek 3).
 
-**Citácia z odôvodnenia NS SR (dolovaná, nekurátorská):**
+**Návrh podľa § 68a ods. 1 a čl. 6 dohovoru.** V bode 27 ústavný súd vysvetlil, prečo na konanie o podmienečnom upustení od výkonu zvyšku trestu domáceho väzenia nevztiahol čl. 6 dohovoru. O trestnom obvinení sa už právoplatne rozhodlo a predmetom návrhu neboli ani občianske práva a záväzky. Podľa súdu tento článok nezaručuje ani samotné podmienečné upustenie.
 
-- *NS SR* ECLI ECLI:SK:NSSR:2021:1119010919.1, 2021-02-18
-  > „1Nt/26/2019-112, podľa § 68a ods. 1 Trestného zákona („Tr. zák.") zamietol návrh obvineného Q."
+*Ústavný súd SR, uznesenie zo dňa 28. 10. 2021, [II. ÚS 499/2021](https://www.ustavnysud.sk/docDownload/61672c81-16ee-4a57-87b4-6ae62ce1b7df).*
 
 ### § 69 a § 70 — Podmienečné upustenie od výkonu zvyšku trestu zákazu činnosti
 
@@ -556,16 +900,13 @@ Po výkone polovice trestu domáceho väzenia môže súd upustiť od výkonu je
 
 Konštrukcia je analogická § 68a/68b, prispôsobená trestu zákazu činnosti: po výkone polovice trestu možno upustiť od zvyšku pri preukázanom polepšení (§ 69 odsek 1), so skúšobnou dobou až na päť rokov (odsek 2) a možnosťou uložiť ďalšie obmedzenia, spravidla vrátane povinnosti nahradiť škodu (odsek 3). Odseky 4 a 5 zavádzajú dôležité výnimky z možnosti upustenia — pri zákaze činnosti viesť motorové vozidlo je upustenie vylúčené pri recidíve trestných činov spáchaných pod vplyvom návykovej látky v predchádzajúcich desiatich rokoch (odsek 4), a rovnako je vylúčené pri najprísnejších kategóriách zákazu činnosti uložených podľa § 61 ods. 3 až 5 (recidivujúci vodiči pod vplyvom návykovej látky, daňové trestné činy, trestné činy na dieťati) — u tejto skupiny páchateľov zákon nepripúšťa skoršie ukončenie trestu (odsek 5). § 70 potom upravuje samotné rozhodnutie o osvedčení sa alebo výkone zvyšku (odsek 1) a rovnaké fikcie vykonania trestu ako pri iných inštitútoch podmienečného upustenia — fikciu pri osvedčení sa (odsek 2) aj pri nečinnosti súdu presahujúcej ročnú lehotu (odsek 3).
 
-**Citácia z odôvodnenia NS SR (dolovaná, nekurátorská):**
+**Výpočet polovice trestu podľa § 69.** Najvyšší súd pri posudzovaní trvania zákazu vysvetlil, že na účely podmienečného upustenia od výkonu zvyšku sa postupne uložené súdne tresty zákazu tej istej činnosti spočítavajú. Pripočítaním zákazu za priestupok by však súd rozhodoval aj o zvyšku sankcie, na čo podľa rozsudku nemal právomoc.
 
-- *NS SR* ECLI ECLI:SK:NSSR:2017:9017200069.1, 2017-12-13
-  > „Pre účely konania podľa § 69 Trestného zákona nemá sankcia zákazu činnosti vedenia motorových vozidiel povahu trestu, tak ako samotný trest zákazu činnosti vedenia motorových vozidiel."
-- *NS SR* ECLI ECLI:SK:NSSR:2017:1516000362.1, 2017-12-13
-  > „Pre účely konania podľa § 69 Trestného zákona nemá sankcia zákazu činnosti vedenia motorových vozidiel povahu trestu, tak ako samotný trest zákazu činnosti vedenia motorových vozidiel."
-- *NS SR* sp. zn. 3Tdo/22/2017, 2017-12-13
-  > „S ohľadom na to odkaz prokurátora na trestnú povahu sankcie zákazu činnosti stráca argumentačnú silu, pokiaľ ide o konanie podľa § 69 Trestného zákona.V konaní podľa § 69 Trestného zákona sa podmienečne upúšťa od výkonu zvyšku trestu zákazu činnosti a teda účinky tohto trestu sa na určitý čas a za splnenia určitých podmienok odkladajú."
-- *NS SR* sp. zn. 3Tdo/24/2017, 2017-12-13
-  > „S ohľadom na to odkaz prokurátora na trestnú povahu sankcie zákazu činnosti stráca argumentačnú silu pokiaľ ide o konanie podľa § 69 Trestného zákona.V konaní podľa § 69 Trestného zákona sa podmienečne upúšťa od výkonu zvyšku trestu zákazu činnosti a teda účinky tohto trestu sa na určitý čas a za splnenia určitých podmienok odkladajú."
+*NS SR, rozsudok zo dňa 13. 12. 2017, [3Tdo/24/2017](https://www.nsud.sk/ws/opendata.php?getDecision&id=141558), ECLI:SK:NSSR:2017:9017200069.1.*
+
+**Výpočet polovice trestu podľa § 69 a následky podľa § 70.** Najvyšší súd vysvetlil, že sa spočítavajú postupne uložené súdne tresty zákazu tej istej činnosti. V príklade prokurátora by sa po pripočítaní štvorročnej priestupkovej sankcie k jednoročnému súdnemu zákazu dosiahla polovica po dva a pol roku. Súd by potom pri rozhodovaní podľa § 70 ods. 1 mohol nariadiť aj výkon zvyšku priestupkovej sankcie, na čo nemal právomoc. Tento dôsledok v neprospech odsúdeného uviedol ako argument proti sčítaniu sankcie a trestu.
+
+*NS SR, rozsudok zo dňa 13. 12. 2017, [3Tdo/22/2017](https://www.nsud.sk/ws/opendata.php?getDecision&id=141572), ECLI:SK:NSSR:2017:1516000362.1.*
 
 ### § 71 a § 72 — Podmienečné upustenie od výkonu zvyšku trestu zákazu pobytu
 
@@ -588,13 +929,6 @@ Konštrukcia je analogická § 68a/68b, prispôsobená trestu zákazu činnosti:
 **Výklad:**
 
 Rovnaká trojkroková štruktúra (podmienky upustenia, skúšobná doba a doplnkové povinnosti, dôsledky osvedčenia/neosvedčenia sa) sa uplatňuje aj pri treste zákazu pobytu, bez osobitných výnimiek analogických § 69 ods. 4 a 5 — po výkone polovice trestu možno upustiť od zvyšku (§ 71 odsek 1) so skúšobnou dobou až na päť rokov (odsek 2) a možnými doplnkovými povinnosťami vrátane náhrady škody (odsek 3). § 72 rieši dôsledky osvedčenia sa alebo neosvedčenia sa rovnako ako v predchádzajúcich prípadoch (odseky 1 – 3).
-
-**Citácia z odôvodnenia NS SR (dolovaná, nekurátorská):**
-
-- *NS SR* sp. zn. 3Tost/43/2017, 2017-12-06
-  > „R. je trestne stíhaný za zločin založenia, zosnovania a podporovania zločineckej skupiny podľa § 296 Trestného zákona, v prípade ktorého pri existencii väzobných dôvodov v zmysle § 71 ods. 1 Trestného poriadku, môže celková doba väzby trvať maximálne 36 mesiacov, z toho na prípravné konanie pripadá 19 mesiacov."
-- *NS SR* sp. zn. 2 Tost 42/2012, 2012-12-18
-  > „Okrem existencie dôvodného podozrenia zo spáchania pokračovacieho trestného činu podvodu so spôsobením škody veľkého rozsahu, v danom prípade škody v zmysle § 14 písm. k/ Tr. por. presahujúcej dvadsaťpäťtisícnásobok malej škody podľa Trestného zákona existuje u obvineného aj konkrétny väzobný dôvod, a to podľa § 71 ods. 1 písm. a/ Tr. por. založený na obave z úteku alebo skrývania sa v úmysle vyhnúť sa trestnému stíhaniu."
 
 ### § 72a a § 72b — Podmienečné upustenie od výkonu zvyšku trestu zákazu účasti na verejných podujatiach
 
@@ -648,16 +982,61 @@ Posledný z paralelných inštitútov podmienečného upustenia od výkonu zvyš
 
 Ochranné liečenie je paradigmatickým ochranným opatrením — nemá represívnu, ale liečebnú a ochrannú funkciu, a preto ho možno uložiť aj osobe, ktorá nie je trestne zodpovedná (nadväzuje na § 7a ods. 2). Obligatórne sa uloží v prípadoch odkazovaných z ustanovení o upustení od potrestania (§ 39 a § 40) alebo nepríčetnému páchateľovi činu inak trestného, ak je jeho pobyt na slobode nebezpečný (odsek 1). Fakultatívne ho možno uložiť páchateľovi v stave zmenšenej príčetnosti, páchateľovi, ktorý čin spáchal v súvislosti s duševnou poruchou, alebo páchateľovi závislému od návykovej látky či hazardných hier (odsek 2), pričom pri poslednej kategórii (závislosti) zákon vyžaduje reálny predpoklad dosiahnutia účelu liečenia — inak sa neuloží (odsek 3). Odsek 4 potvrdzuje kumulovateľnosť ochranného liečenia s trestom, upustením od potrestania alebo podmienečným upustením od potrestania. Odseky 5 a 6 riešia osobitné situácie vznikajúce už počas výkonu trestu odňatia slobody (vznik nie prechodnej duševnej poruchy nebezpečnej pre pobyt na slobode) a pri prepustení z detencie (obligatórne uloženie liečenia pretrvávajúcej duševnej poruche).
 
-**Citácia z odôvodnenia NS SR (dolovaná, nekurátorská):**
+**Podklady pre ústavné protialkoholické liečenie.** Najvyšší súd pri aplikácii ods. 2 písm. d) odlíšil zistenie o vplyve alkoholu pri čine od odborného posúdenia závislosti. Prvé vyplývalo z priznania obžalovaného a výpovedí svedkov. Znalci zistili závislosť a odporučili ústavné liečenie vzhľadom na význam trvalej abstinencie pre predchádzanie recidíve. Týmito dôvodmi súd doplnil odôvodnenie prvostupňového rozsudku.
 
-- *NS SR* ECLI ECLI:SK:NSSR:2021:5819010361.1, 2021-06-22
-  > „Podľa § 73 ods. 2 písm. d) Trestného zákona okresný súd obvinenému uložil aj ochranné protialkoholické liečenie ústavnou formou."
-- *NS SR* ECLI ECLI:SK:NSSR:2021:4218010645.1, 2021-05-11
-  > „Podľa § 73 ods. 2 písm. d) Trestného zákona súd uložil obvinenému ochranné protitoxikomanické liečenie ambulantnou formou."
-- *NS SR* ECLI ECLI:SK:NSSR:2021:4620010086.1, 2021-04-28
-  > „Podľa § 73 ods. 2 písm. d), ods. 4 Trestného zákona a § 74 ods. 1 Trestného zákona mu bolo uložené ochranné protialkoholické liečenie ústavnou formou."
-- *NS SR* ECLI ECLI:SK:NSSR:2021:2215010367.1, 2021-04-27
-  > „Podľa § 76 ods. 1 Trestného zákona súd prvého stupňa zároveň uložil obvinenému ochranný dohľad na dobu 1 roka a podľa § 73 ods. 2 písm. d) Trestného zákona aj ochranné protitoxikomanické liečenie ambulantnou formou."
+*NS SR, rozsudok zo dňa 2. 12. 2015, [3To/11/2015](https://www.nsud.sk/ws/opendata.php?getDecision&id=160982), ECLI:SK:NSSR:2015:9515100124.3.*
+
+**Ochranné liečenie a otázka nepríčetnosti.** Obvinený z uloženia ambulantného protitoxikomanického liečenia vyvodzoval, že skutok mal byť posúdený ako opilstvo. Najvyšší súd spojil opatrenie podľa odseku 2 písm. d) so spáchaním činu pod vplyvom návykovej látky alebo v súvislosti s jej užívaním. Otázku nepríčetnosti pri čine skúmal osobitne na základe znaleckého posudku.
+
+*NS SR, uznesenie zo dňa 17. 9. 2019, [4Tdo/35/2019](https://www.nsud.sk/ws/opendata.php?getDecision&id=129214), ECLI:SK:NSSR:2019:2517010267.1.*
+
+**Rozlíšenie dôvodov ochranného liečenia.** Krajský súd ponechal ambulantnú formu protialkoholického liečenia, ale vo vlastnom výroku ho založil len na vtedajšom odseku 2 písm. d). Za podstatný považoval vplyv alkoholu na násilné správanie. Po zhodnotení vzťahov, odlúčenia a ďalšieho kontaktu dotknutých osôb nepovažoval za opodstatnený aj dôvod podľa písm. c) založený na predpoklade pokračovania v násilí.
+
+*Krajský súd v Prešove, rozsudok zo dňa 24. 6. 2021, [8To/3/2021](https://obcan.justice.sk/content/public/item/4ee6fad3-cd49-4ff9-90f2-84537e0de73f), ECLI:SK:KSPO:2021:8717010305.5.*
+
+**Znalecký podklad pre ochranné liečenie.** Znalec nezistil vplyv závislosti na rozpoznávacie alebo ovládacie schopnosti v čase skutku. Riziko pre spoločnosť spájal s prípadným pokračovaním v užívaní kanabinoidov. Súd tento záver prijal a popri treste uložil podľa vtedajšieho odseku 2 písm. d) ochranné protitoxikomanické liečenie.
+
+*Okresný súd Komárno, rozsudok zo dňa 11. 4. 2019, [2T/113/2018](https://obcan.justice.sk/content/public/item/48d296a6-d4b3-4537-bb91-600f77f6b9af), ECLI:SK:OSKN:2019:4218010645.4.*
+
+**Ochranné liečenie v zrušenom rozsudku.** Krajský súd uviedol, že okresný súd pri uložení ambulantného protitoxikomanického liečenia vychádzal zo psychiatrického posudku. Odsudzujúci rozsudok však zrušil v celom rozsahu vrátane tohto výroku a obžalovaného oslobodil. Dôvodom bola nezákonnosť domovej prehliadky, na ktorej výsledkoch stálo obvinenie. Podmienky liečenia odvolací súd samostatne nepotvrdil.
+
+*Krajský súd v Trnave, rozsudok zo dňa 4. 6. 2019, [6To/4/2019](https://obcan.justice.sk/content/public/item/cf6364d8-9144-4c0f-8561-e6e838a6d44c), ECLI:SK:KSTT:2019:2215010367.1.*
+
+**Súvislosť činu s užívaním návykových látok.** Pri novom rozhodnutí o vine a treste krajský súd znovu uložil ochranné protitoxikomanické liečenie. Vychádzal zo súvislosti trestnej činnosti s užívaním návykových látok, z jej opakovania aj z vyjadrenia samotného obžalovaného o závislosti.
+
+*Krajský súd v Bratislave, rozsudok zo dňa 11. 9. 2019, [1To/53/2019](https://obcan.justice.sk/content/public/item/dec164e9-6ff6-4abb-9c33-fc13a87f7f8d), ECLI:SK:KSBA:2019:1119010210.2.*
+
+**Súbeh dôvodov ochranného liečenia.** Okresný súd pri použití vtedajšieho odseku 2 písm. c) a d) vychádzal z násilnej povahy činu voči blízkej osobe, predpokladu pokračovania v násilí, vplyvu návykovej látky a záverov znalkyne. Podľa najvyššieho súdu bolo po zrušení rozsudku znovu uložené rovnaké liečenie.
+
+*Okresný súd Nitra, rozsudok zo dňa 5. 6. 2019, [33Tk/1/2019](https://obcan.justice.sk/content/public/item/22d57fcf-5709-404c-91b4-7f679751e826), ECLI:SK:OSNR:2019:4119010116.6.*
+
+**Ochranné liečenie pri spoločnom skutku.** Pri rozhodovaní o protitoxikomanickom liečení oboch obžalovaných súd vychádzal zo znaleckého dokazovania. Osobitne posudzoval schopnosť abstinovať mimo ústavu a potrebu poučenia o dôsledkoch užívania. Tomu prispôsobil aj rozdielne formy výkonu.
+
+*Okresný súd Malacky, rozsudok zo dňa 23. 11. 2017, [1T/200/2016](https://obcan.justice.sk/content/public/item/e60478e6-504a-42ba-910a-52306e20f8cc), ECLI:SK:OSMA:2017:1616010510.13.*
+
+**Forma ochranného liečenia.** Okresný súd v rámci dokazovania o treste prečítal aj psychiatrický posudok. Podľa odseku 2 uložil ochranné protialkoholické liečenie ambulantnou formou. Podrobnejšie dôvody výberu formy liečenia v rozsudku neuviedol.
+
+*Okresný súd Nitra, rozsudok zo dňa 17. 7. 2018, [3Tk/1/2018](https://obcan.justice.sk/content/public/item/970727a2-03ba-4e83-a8da-08d4acb39b6f), ECLI:SK:OSNR:2018:4118010705.2.*
+
+**Znalecký podklad ústavného liečenia.** Okresný súd podľa ods. 2 písm. d) popri treste uložil ochranné psychiatrické liečenie ústavnou formou. Odkázal na závery znaleckej organizácie. Znalci opísali závislosť od alkoholu a úlohu opitosti pri čine. Rozlíšili podstatné zníženie ovládacích schopností pri zachovaní ich časti a iba nevýznamné zníženie rozpoznávacích schopností.
+
+*Okresný súd Banská Bystrica, rozsudok zo dňa 19. 1. 2017, [1Tk/4/2016](https://obcan.justice.sk/content/public/item/bce632d7-8b09-407e-adc7-425ec8e888b4), ECLI:SK:OSBB:2017:6116011011.2.*
+
+**Podklad pre ochranné liečenie.** Znalec hodnotil aj nebezpečnosť pobytu na slobode a odporučil dve formy odbornej liečby. Súd popri úhrnnom treste uložil sexuologické aj protitoxikomanické liečenie ústavnou formou. Pri hodnotení posudku zdôraznil, že znalec vychádzal zo skutkového predpokladu vysloveného podmienene. O vine rozhodol súd.
+
+*Okresný súd Považská Bystrica, rozsudok zo dňa 16. 1. 2019, [2T/12/2018](https://obcan.justice.sk/content/public/item/78ef6bd7-7997-40ff-aaaa-98ef57e1bc18), ECLI:SK:OSPB:2019:3718010068.8.*
+
+**Rozhodovanie o ochrannom liečení.** Znalkyňa navrhla začať ústavnou liečbou. Odvolací súd vysvetlil, že o uložení liečenia aj o jeho forme rozhoduje súd. Pri preskúmaní ambulantnej formy prihliadol aj na vývoj pomerov obžalovaného za viac ako rok od vypracovania posudku.
+
+*Krajský súd v Bratislave, uznesenie zo dňa 15. 5. 2018, [4To/33/2018](https://obcan.justice.sk/content/public/item/1e078ece-2ebf-4b37-8807-5abbab5d1602), ECLI:SK:KSBA:2018:1517010244.1.*
+
+**Podklady na uloženie ochranného liečenia.** Pri posúdení podmienok podľa vtedajšieho § 73 vychádzal Najvyšší súd zo znaleckých posudkov, výpovedí znalcov a ďalšieho obsahu spisu. Podklady priložené k dovolaniu vznikli až po právoplatnosti rozhodnutia o uložení opatrenia. Súd v tejto veci nezistil, že by pri jeho uložení chýbal zákonný predpoklad. O ďalšom trvaní opatrenia nerozhodoval.
+
+*NS SR, uznesenie zo dňa 21. 11. 2018, [3Tdo/58/2018](https://www.nsud.sk/ws/opendata.php?getDecision&id=133770), ECLI:SK:NSSR:2018:5311010487.1.*
+
+**Podmienky ochranného liečenia podľa odseku 1.** Znalci pri neskoršom vyšetrení považovali pobyt obvineného na slobode bez liečenia za nebezpečný. Na uloženie liečenia podľa odseku 1 bolo potrebné aj zistenie, že obvinený pre nepríčetnosť nebol za čin trestne zodpovedný. Táto podmienka v čase skutku splnená nebola. Uloženie ochranného opatrenia preto založilo samostatný dovolací dôvod.
+
+*NS SR, rozsudok zo dňa 31. 1. 2017, [2Tdo/64/2016](https://www.nsud.sk/ws/opendata.php?getDecision&id=151147), ECLI:SK:NSSR:2017:2606010083.1.*
 
 ### § 74 — Formy a priebeh ochranného liečenia
 
@@ -679,16 +1058,29 @@ Ochranné liečenie je paradigmatickým ochranným opatrením — nemá represí
 
 Ochranné liečenie sa ukladá v ambulantnej alebo ústavnej forme podľa toho, či možno účel liečenia dosiahnuť pri zachovaní slobody pohybu páchateľa, alebo je nevyhnutná izolácia — pravidlom je ambulantná forma, ústavná je vyhradená pre prípady nebezpečnosti pobytu na slobode alebo kde ambulantná forma nesľubuje úspech; osobitne pri liečení závislostí súbežne s nepodmienečným trestom odňatia slobody zákon vyžaduje priamo ústavnú formu (odsek 1). Formu možno počas výkonu meniť obidvoma smermi podľa vývoja liečby, s dôrazom na možnosť zmiernenia z ústavnej na ambulantnú formu (odsek 2). Pri súbehu s nepodmienečným trestom odňatia slobody sa liečenie vykonáva priamo v ústave na výkon trestu, s možnosťou pokračovania po prepustení, ak trest na dosiahnutie účelu liečenia nepostačoval (odsek 3). Vo všeobecnosti trvá liečenie, kým to vyžaduje jeho účel, bez pevne stanovenej hornej hranice (odsek 4) — výnimkou je liečenie závislostí podľa § 73 ods. 2 písm. c), kde zákon stanovuje konkrétne časové limity (ambulantná forma najviac dvanásť mesiacov, ústavná forma najviac tri mesiace s následným ambulantným doliečovaním do dvanástich mesiacov — odsek 5), čo odráža osobitnú povahu liečby závislostí. Odsek 6 umožňuje od výkonu liečenia úplne upustiť, ak dôvody jeho uloženia zanikli ešte pred jeho začatím.
 
-**Citácia z odôvodnenia NS SR (dolovaná, nekurátorská):**
+**Voľba ambulantnej formy.** Okresný súd popri sedemročnom nepodmienečnom treste uložil ambulantné ochranné liečenie. Pri výbere formy sa stotožnil s odporúčaním znalca, ktorý nebezpečenstvo pobytu na slobode viazal na ďalšie užívanie kanabinoidov. Rozsudok neporovnával účinnosť jednotlivých foriem liečenia.
 
-- *NS SR* ECLI ECLI:SK:NSSR:2021:4620010086.1, 2021-04-28
-  > „Podľa § 73 ods. 2 písm. d), ods. 4 Trestného zákona a § 74 ods. 1 Trestného zákona mu bolo uložené ochranné protialkoholické liečenie ústavnou formou."
-- *NS SR* ECLI ECLI:SK:NSSR:2021:7220010522.2, 2021-04-22
-  > „Odôvodnenie Okresný súd Košice II (ďalej len „okresný súd“ alebo „prvostupňový súd“) uznesením z 11. júna 2020, sp. zn. 6Nt/16/2020 podľa § 73 ods. 1 Trestného zákona (ďalej len „Tr. zák.“) a § 74 ods. 2 Tr. zák. na základe návrhu prokurátora Okresnej prokuratúry Košice II (podanie z 29. apríla 2020, doručené prvostupňovému súdu 30. apríla 2020, č. l."
-- *NS SR* ECLI ECLI:SK:NSSR:2021:1119010210.1, 2021-03-30
-  > „Zároveň súd prvého stupňa podľa § 73 ods. 2 písm. d) Trestného zákona v spojení s ustanovením § 74 ods. 1 Trestného zákona uložil obvinenému ochranné protitoxikomanické liečenie ústavnou formou."
-- *NS SR* ECLI ECLI:SK:NSSR:2021:4119010116.1, 2021-01-14
-  > „Podľa § 73 odsek 2 písmeno c), písmeno d) Trestného zákona a § 74 odsek 1, odsek 2 Trestného zákona mu uložil ochranné protitoxikomanické liečenie ústavnou formou."
+*Okresný súd Komárno, rozsudok zo dňa 11. 4. 2019, [2T/113/2018](https://obcan.justice.sk/content/public/item/48d296a6-d4b3-4537-bb91-600f77f6b9af), ECLI:SK:OSKN:2019:4218010645.4.*
+
+**Dôvody ústavnej formy liečenia.** Pri voľbe formy ochranného liečenia krajský súd prihliadol na to, že obžalovaný sa po skoršom odsúdení za drogovú trestnú činnosť dopustil takej činnosti opäť. Za týchto okolností od ambulantného liečenia neočakával splnenie jeho účelu a rozhodol o ústavnej forme.
+
+*Krajský súd v Bratislave, rozsudok zo dňa 11. 9. 2019, [1To/53/2019](https://obcan.justice.sk/content/public/item/dec164e9-6ff6-4abb-9c33-fc13a87f7f8d), ECLI:SK:KSBA:2019:1119010210.2.*
+
+**Podklad pre ústavnú formu liečenia.** Znalkyňa poukázala na závislosť od viacerých látok a neschopnosť vôľou riadenej abstinencie. Pobyt obžalovaného na slobode hodnotila ako nebezpečný a navrhla ústavnú formu. Okresný súd na posudok pri výbere formy odkázal. Odvolací súd podľa najvyššieho súdu uložil rovnaké opatrenie aj po zrušení prvého rozsudku.
+
+*Okresný súd Nitra, rozsudok zo dňa 5. 6. 2019, [33Tk/1/2019](https://obcan.justice.sk/content/public/item/22d57fcf-5709-404c-91b4-7f679751e826), ECLI:SK:OSNR:2019:4119010116.6.*
+
+**Individuálne určenie formy liečenia.** Pri obžalovanej súd vychádzal zo znaleckého záveru, že na slobode nie je schopná abstinencie, a zvolil ústavnú formu. Pri obžalovanom znalkyňa poukázala na nedostatočné poznanie následkov užívania a odporučila ambulantnú formu, ktorú súd uložil.
+
+*Okresný súd Malacky, rozsudok zo dňa 23. 11. 2017, [1T/200/2016](https://obcan.justice.sk/content/public/item/e60478e6-504a-42ba-910a-52306e20f8cc), ECLI:SK:OSMA:2017:1616010510.13.*
+
+**Forma liečenia po zrušení výroku o ochrannom opatrení.** Krajský súd v novom výroku zachoval rozdielne formy protitoxikomanického liečenia. Obžalovanej určil ústavnú formu, obžalovanému ambulantnú. Rovnaká konečná výmera trestu odňatia slobody preto neviedla k rovnakému režimu liečenia.
+
+*Krajský súd v Bratislave, rozsudok zo dňa 27. 3. 2018, [3To/4/2018](https://obcan.justice.sk/content/public/item/eb6a8c1b-1a9c-4e9c-9328-ff527ae6b3f1), ECLI:SK:KSBA:2018:1616010510.2.*
+
+**Primeranosť ambulantnej formy.** Obžalovaný dosiaľ obdobnú liečbu neabsolvoval a po prepustení z väzby viedol podľa zistení súdu riadny život. Pri podmienečnom odklade výkonu trestu považoval krajský súd ústavnú formu za neprimeraný zásah do osobnej slobody. Zohľadnil aj možnosť neskoršej zmeny formy, ak by ambulantná liečba neplnila svoj účel.
+
+*Krajský súd v Bratislave, uznesenie zo dňa 15. 5. 2018, [4To/33/2018](https://obcan.justice.sk/content/public/item/1e078ece-2ebf-4b37-8807-5abbab5d1602), ECLI:SK:KSBA:2018:1517010244.1.*
 
 ### § 75 — Ochranná výchova
 
@@ -699,17 +1091,6 @@ Ochranné liečenie sa ukladá v ambulantnej alebo ústavnej forme podľa toho, 
 **Výklad:**
 
 Toto ustanovenie je čisto odkazovacou normou — samotné podmienky ukladania a výkonu ochrannej výchovy (ktorá je ochranným opatrením ukladaným mladistvým páchateľom) nie sú v tejto hlave upravené, ale sú vyhradené osobitnej časti zákona venovanej trestnej zodpovednosti mladistvých. Zaradenie tohto stručného odkazu medzi ostatné ochranné opatrenia zachováva systematickú úplnosť výpočtu ochranných opatrení v tomto diele (ochranné liečenie, ochranná výchova, ochranný dohľad, detencia, zhabanie veci a zhabanie časti majetku), hoci vecná úprava ochrannej výchovy nasleduje až v neskoršej hlave zákona.
-
-**Citácia z odôvodnenia NS SR (dolovaná, nekurátorská):**
-
-- *NS SR* sp. zn. 4Tost/7/2018, 2018-02-28
-  > „bol usmrtený, a teda že došlo k spáchaniu trestného činu vraždy podľa § 75 StGB v štáte pôvodu a podľa § 219 Trestného zákona Slovenskej republiky."
-- *NS SR* sp. zn. 2Tost/5/2018, 2018-02-19
-  > „pre zločin vraždy podľa § 75 rakúskeho Trestného zákona 19. februára 2018 v Bratislave o sťažnosti prokurátorky Krajskej prokuratúry v Trnave proti uzneseniu Krajského súdu v Trnave z 12. januára 2018, sp. zn. 5Ntc/26/2017, takto r o z h o d o l : Podľa § 188 ods. 4 Tr. por. berie na vedomie späťvzatie sťažnosti prokurátorky Krajskej prokuratúry v Trnave."
-- *NS SR* sp. zn. 4 Tost 34/2011, 2011-10-19
-  > „viacerými bodnými ranami do hornej časti tela 4 4 Tost 34/2011 úmyselne usmrtili R. A., právne kvalifikovaný ako trestný čin vraždy podľa § 75 Trestného zákona Rakúskej republiky."
-- *NS SR* sp. zn. 2Tost/46/2017, 2017-12-28
-  > „pre zločin vraždy podľa § 75 rakúskeho Trestného zákona vo forme určenia na spáchanie (návodu) na trestný čin podľa § 12, druhý prípad rakúskeho Trestného zákona, na neverejnom zasadnutí konanom 28. decembra 2017 v Bratislave, o sťažnosti vyžiadanej osoby proti uzneseniu Krajského súdu v Trnave z 8. decembra 2017, sp. zn. 5Ntc/26/2017, takto r o z h o d o l : Podľa § 193 ods. 1 písm. c) Tr. por. sťažnosť vyžiadanej osoby T."
 
 ### § 76 — Ochranný dohľad — všeobecné podmienky
 
@@ -725,16 +1106,85 @@ Toto ustanovenie je čisto odkazovacou normou — samotné podmienky ukladania a
 
 Ochranný dohľad podľa § 76 je preventívnym opatrením cieleným na recidivistov a páchateľov zločinov s nepriaznivou prognózou budúceho riadneho života — uloží sa buď pri kvalifikovanej recidíve úmyselného trestného činu (najmenej dve predchádzajúce odsúdenia za takýto čin a opätovné uloženie nepodmienečného trestu), alebo pri páchateľovi zločinu, kde vzhľadom na jeho osobu, prostredie a povahu trestnej činnosti nemožno očakávať riadny život po výkone trestu (odsek 1). Odsek 2 pripúšťa uloženie dohľadu aj bez splnenia týchto podmienok, na návrh prokurátora alebo riaditeľa nápravno-výchovného ústavu, ak k negatívnej prognóze vedie správanie počas výkonu trestu. Odsek 3 vylučuje uloženie dohľadu mladistvým (pre nich platí osobitná úprava) a osobám odsúdeným na doživotie (kde je ochranný dohľad po prepustení nahradený inými inštitútmi, napr. skúšobnou dobou pri podmienečnom prepustení podľa § 68 ods. 1).
 
-**Citácia z odôvodnenia NS SR (dolovaná, nekurátorská):**
+**Povinné uloženie ochranného dohľadu.** Najvyšší súd pri preskúmaní rozsudku za prípravu úkladnej vraždy a ďalšie trestné činy vychádzal z toho, že súd odsúdil obžalovaného za obzvlášť závažný zločin na nepodmienečný trest odňatia slobody. Za týchto okolností považoval uloženie ochranného dohľadu podľa odseku 1 za povinné.
 
-- *NS SR* ECLI ECLI:SK:NSSR:2021:1518010363.1, 2021-06-01
-  > „Podľa § 76 ods. 1, § 78 ods. 1 Trestného zákona, bol obvinenému uložený ochranný dohľad v trvaní 1 (jedného) roka."
-- *NS SR* ECLI ECLI:SK:NSSR:2021:9520100067.1, 2021-05-14
-  > „Zároveň bol obžalovanému podľa § 76 ods. 1 Trestného zákona v spojení s § 78 ods. 1 Trestného zákona uložený ochranný dohľad v trvaní 1 (jeden) rok."
-- *NS SR* ECLI ECLI:SK:NSSR:2021:8719010425.1, 2021-05-11
-  > „Zároveň mu podľa § 76 ods. 1 Trestného zákona s použitím § 78 ods. 1 Trestného zákona uložil ochranný dohľad na dva roky."
-- *NS SR* ECLI ECLI:SK:NSSR:2021:6118010357.1, 2021-04-30
-  > „Podľa § 76 ods. 1, § 78 ods. 1 Trestného zákona bol obvinenému uložený ochranný dohľad v trvaní 2 (dva) roky."
+*NS SR, uznesenie zo dňa 13. 5. 2020, [3To/5/2020](https://www.nsud.sk/ws/opendata.php?getDecision&id=126449), ECLI:SK:NSSR:2020:9519100067.3.*
+
+**Dôvod uloženia dohľadu a úplnosť výroku.** Najvyšší súd považoval uloženie ochranného dohľadu pri odsúdení za prípravu obzvlášť závažného zločinu na nepodmienečný trest za správne. Výrok napriek tomu zrušil a sám podľa ods. 1 dohľad opätovne uložil. Skrátil jeho trvanie a doplnil chýbajúcu lehotu osobného hlásenia.
+
+*NS SR, rozsudok zo dňa 2. 12. 2015, [3To/11/2015](https://www.nsud.sk/ws/opendata.php?getDecision&id=160982), ECLI:SK:NSSR:2015:9515100124.3.*
+
+**Ochranný dohľad po zrušení výroku o treste.** Najvyšší súd považoval uloženie ochranného dohľadu podľa odseku 1 za povinné aj pri odsúdení za prípravu obzvlášť závažného zločinu úkladnej vraždy. Vysvetlil, že výrok o tomto ochrannom opatrení zostal pri konkrétnom rozsahu zrušenia rozsudku nedotknutý. Pri novom ukladaní trestu preto ochranný dohľad do výroku znovu nezahrnul, aby ho neuložil dvakrát.
+
+*NS SR, rozsudok zo dňa 26. 2. 2020, [3To/12/2019](https://www.nsud.sk/ws/opendata.php?getDecision&id=127468), ECLI:SK:NSSR:2020:9519100067.2.*
+
+**Ochranný dohľad pri rozdielnom zaradení na výkon trestu.** Najvyšší súd potvrdil ochranný dohľad u oboch obžalovaných. Rozhodujúce bolo uloženie trestov odňatia slobody za obzvlášť závažné zločiny, hoci jeden z odsúdených mal trest vykonávať v ústave so stredným a druhý s maximálnym stupňom stráženia.
+
+*NS SR, uznesenie zo dňa 27. 3. 2014, [5To/11/2013](https://www.nsud.sk/ws/opendata.php?getDecision&id=170657), ECLI:SK:NSSR:2014:9513100009.1.*
+
+**Prognóza po prepustení.** Súd zistil viac než dva predchádzajúce výkony trestu za úmyselnú trestnú činnosť a opätovne uložil nepodmienečný trest. Pri úvahe podľa odseku 2 hodnotil aj spôsob života, prostredie a povahu činov. Pre opakované návraty ku krádežiam neočakával, že odsúdený po prepustení povedie riadny život.
+
+*Okresný súd Trnava, rozsudok zo dňa 13. 3. 2018, [0T/244/2017](https://obcan.justice.sk/content/public/item/e379668d-3011-4d49-b0a1-5df17c6eff7e), ECLI:SK:OSTT:2018:2117000424.2.*
+
+**Preskúmanie potreby dohľadu v odvolaní.** Krajský súd prevzal odôvodnenie prvostupňového súdu k trestu a ochrannému opatreniu. Zdôraznil, že ani opakované nepodmienečné tresty obžalovaného neodradili od ďalšej trestnej činnosti. Uloženie ochranného opatrenia popri treste považoval za potrebné.
+
+*Krajský súd v Trnave, uznesenie zo dňa 19. 10. 2018, [5To/50/2018](https://obcan.justice.sk/content/public/item/6f80c5ad-bfe5-43b7-8eeb-b607385e53a5), ECLI:SK:KSTT:2018:2117000424.11.*
+
+**Dohľad pri odsúdení za pokus.** Pri nepodmienečnom treste za pokus úkladnej vraždy najvyšší súd považoval ochranný dohľad za povinný vzhľadom na odsúdenie za obzvlášť závažný zločin. Za správnu uznal aj dvojročnú výmeru.
+
+*NS SR, uznesenie zo dňa 26. 1. 2021, [4To/12/2020](https://www.nsud.sk/ws/opendata.php?getDecision&id=124776), ECLI:SK:NSSR:2021:9520100086.1.*
+
+**Dohľad popri liečení.** Oboch obžalovaných okresný súd odsúdil za obzvlášť závažný zločin na nepodmienečné tresty. Z tohto dôvodu každému povinne uložil ochranný dohľad na jeden rok. O ochrannom liečení rozhodol osobitne.
+
+*Okresný súd Malacky, rozsudok zo dňa 23. 11. 2017, [1T/200/2016](https://obcan.justice.sk/content/public/item/e60478e6-504a-42ba-910a-52306e20f8cc), ECLI:SK:OSMA:2017:1616010510.13.*
+
+**Prevzatie povinného dohľadu do nového výroku.** Odvolací súd vysvetlil, že dohľad má po výkone trestu prispieť k dovŕšeniu nápravy. Keď nanovo rozhodol o sankciách a ochranných opatreniach, pre úplnosť prevzal aj povinný dohľad u oboch obžalovaných.
+
+*Krajský súd v Bratislave, rozsudok zo dňa 27. 3. 2018, [3To/4/2018](https://obcan.justice.sk/content/public/item/eb6a8c1b-1a9c-4e9c-9328-ff527ae6b3f1), ECLI:SK:KSBA:2018:1616010510.2.*
+
+**Dôvod uloženia dohľadu.** V neskôr zrušenom rozsudku okresný súd vysvetlil uloženie ochranného dohľadu spojením odsúdenia za obzvlášť závažný zločin s nepodmienečným trestom odňatia slobody. Určil dohľad na dva roky.
+
+*Okresný súd Nitra, rozsudok zo dňa 25. 4. 2014, [5T/19/2014](https://obcan.justice.sk/content/public/item/c0820cc9-2424-42c1-bd85-c33646b029f8), ECLI:SK:OSNR:2014:4114010204.2.*
+
+**Dohľad popri mimoriadne zníženom treste.** Napriek zníženiu trestu pod dolnú hranicu a zaradeniu do miernejšieho režimu súd vychádzal z toho, že ide o odsúdenie za obzvlášť závažný zločin na nepodmienečný trest odňatia slobody. Uloženie ochranného dohľadu preto považoval za nevyhnutné.
+
+*Okresný súd Nitra, rozsudok zo dňa 18. 7. 2013, [5T/22/2013](https://obcan.justice.sk/content/public/item/87cd11a5-1b91-4656-a161-b10698cef5d6), ECLI:SK:OSNR:2013:4113010207.1.*
+
+**Dohľad popri ďalšom ochrannom opatrení.** Okresný súd pri odsúdení za obzvlášť závažný zločin vraždy uložil podľa odseku 1 ochranný dohľad. O ambulantnom protialkoholickom liečení rozhodol samostatným výrokom.
+
+*Okresný súd Nitra, rozsudok zo dňa 17. 7. 2018, [3Tk/1/2018](https://obcan.justice.sk/content/public/item/970727a2-03ba-4e83-a8da-08d4acb39b6f), ECLI:SK:OSNR:2018:4118010705.2.*
+
+**Nový výrok o ochrannom dohľade.** Po zrušení prvostupňového rozsudku krajský súd sám uznal obžalovaného za vinného z obzvlášť závažného zločinu podľa vtedajšieho § 172 ods. 2 písm. a). Popri nepodmienečnom treste znova uložil ochranný dohľad podľa § 76 ods. 1. Nález III. ÚS 37/2022 zrušil následné dovolacie uznesenie. Sťažnosť proti tomuto rozsudku Ústavný súd SR odmietol pre nedostatok právomoci (bod 28).
+
+*Krajský súd v Trnave, rozsudok zo dňa 2. 11. 2017, [5To/87/2017](https://obcan.justice.sk/content/public/item/ff285e87-30a3-45d8-b27b-37a8ff6893e5), ECLI:SK:KSTT:2017:2316010302.2.*
+
+**Ochranný dohľad pri zmene trestu odňatia slobody.** Krajský súd vymedzil rozsah zrušenia na tresty a spôsob ich výkonu. Výslovne ponechal nezmenené výroky o ochrannom dohľade, ktorý okresný súd uložil dvom obžalovaným za obzvlášť závažný zločin.
+
+*Krajský súd v Košiciach, rozsudok zo dňa 27. 3. 2013, [4To/20/2013](https://obcan.justice.sk/content/public/item/219d75c3-3f4a-4342-adf8-7521e328d75d), ECLI:SK:KSKE:2013:7611010972.1.*
+
+**Dôvod povinného dohľadu.** Krajský súd pri prieskume výroku o ochrannom dohľade spojil odsúdenie za obzvlášť závažný zločin s uložením nepodmienečného trestu odňatia slobody. Obe podmienky odseku 1 považoval za splnené a výrok o dohľade ponechal nedotknutý.
+
+*Krajský súd v Bratislave, uznesenie zo dňa 15. 5. 2018, [4To/47/2018](https://obcan.justice.sk/content/public/item/db091f7a-ed2a-4988-8077-86a581e61de8), ECLI:SK:KSBA:2018:1117010688.3.*
+
+**Ochranný dohľad pri pokuse vraždy.** Pri odsúdení za obzvlášť závažný zločin v štádiu pokusu súd považoval uloženie dohľadu podľa ods. 1 za povinné. Popri mimoriadne zníženom nepodmienečnom treste odňatia slobody ho uložil na dva roky.
+
+*Okresný súd Banská Bystrica, rozsudok zo dňa 19. 1. 2017, [1Tk/4/2016](https://obcan.justice.sk/content/public/item/bce632d7-8b09-407e-adc7-425ec8e888b4), ECLI:SK:OSBB:2017:6116011011.2.*
+
+**Ochranný dohľad po mimoriadnom znížení trestu.** Popri päťročnom treste za pokus činu posúdeného podľa dobovej úpravy ako obzvlášť závažný zločin Najvyšší súd označil uloženie ochranného dohľadu za povinné. U odvolateľa akceptoval dohľad na jeden rok podľa § 78 ods. 1.
+
+*NS SR, uznesenie zo dňa 9. 1. 2019, [3To/11/2016](https://www.nsud.sk/ws/opendata.php?getDecision&id=133150), ECLI:SK:NSSR:2019:9512100097.3.*
+
+**Ochranný dohľad pri zabití.** Pri schválení dohody o vine a treste za obzvlášť závažný zločin zabitia súd uložil obom obvineným podľa odseku 1 aj ochranný dohľad. V rámci otázok na verejnom zasadnutí obaja potvrdili, že sa podriadia aj ochrannému opatreniu v rozsahu dohody.
+
+*Okresný súd Košice I, rozsudok zo dňa 14. 9. 2016, [10T/52/2016](https://obcan.justice.sk/content/public/item/e0327114-5787-4178-9d0e-a57683531f92), ECLI:SK:OSKE1:2016:7116011368.2.*
+
+**Dohľad pri odsúdení za vraždu.** Okresný súd uložil podľa odseku 1 ochranný dohľad na 36 mesiacov samostatne popri treste odňatia slobody. V odôvodnení uviedol právny základ a trvanie dohľadu bez samostatného rozboru voľby jeho dĺžky.
+
+*Okresný súd Košice I, rozsudok zo dňa 30. 7. 2013, [1T/27/2013](https://obcan.justice.sk/content/public/item/5a8ca29e-0439-4fcd-8d87-529b6be3b8d5), ECLI:SK:OSKE1:2013:7113010504.2.*
+
+**Povinné uloženie dohľadu.** Súd spojil povinnosť uložiť ochranný dohľad s odsúdením za obzvlášť závažný zločin a uložením nepodmienečného trestu odňatia slobody. Návrhom prokurátora sa zaoberal pri určovaní dĺžky dohľadu.
+
+*Špecializovaný trestný súd, rozsudok zo dňa 6. 11. 2020, [3T/10/2020](https://obcan.justice.sk/content/public/item/5b264d14-b4da-44b1-8e05-3530a224bcb6), ECLI:SK:SSPK:2020:9520100067.15.*
 
 ### § 76a — Ochranný dohľad ukladaný v súvislosti s ochranným liečením
 
@@ -780,16 +1230,17 @@ Na rozdiel od § 76 (dohľad ako reakcia na recidívu alebo nepriaznivú prognó
 
 Obsah ochranného dohľadu sa odlišuje podľa toho, či bol uložený podľa § 76 (dohľad nad recidivistom po výkone trestu) alebo podľa § 76a (dohľad viazaný na ambulantné liečenie). V prvom prípade sa dohľad zameriava na kontrolu zdrojov obživy, pravidelné hlásenie sa a oznamovanie vzdialenia sa z bydliska (odsek 1). V druhom prípade sa kladie dôraz na kontrolu dodržiavania liečebného režimu popri hlásení sa a oznamovaní vzdialení (odsek 2). Odsek 3 upravuje mechanizmus reakcie na nedodržiavanie liečebného režimu alebo povinností dohľadu — zdravotnícke zariadenie informuje probačného a mediačného úradníka, ktorý podá návrh na zmenu ambulantnej formy liečenia na ústavnú alebo na uloženie ďalších obmedzení; pri bezprostrednom nebezpečenstve môže návrh na zmenu formy vrátane predbežného príkazu na umiestnenie podať priamo zdravotnícke zariadenie. Odseky 4 a 5 dopĺňajú možnosť uložiť ďalšie obmedzenia a povinnosti podľa § 51 ods. 3 a 4 spolu s prípadnou technickou kontrolou ich dodržiavania.
 
-**Citácia z odôvodnenia NS SR (dolovaná, nekurátorská):**
+**Lehoty osobného hlásenia patria do rozsudku.** Najvyšší súd vyložil ods. 1 písm. b) v spojení s § 455 Trestného poriadku. Frekvenciu osobného hlásenia určuje súd už v rozsudku. Probačný a mediačný úradník kontroluje plnenie tejto povinnosti. V posudzovanej veci súd považoval na primeranú kontrolu po prepustení za dostatočné jedno osobné hlásenie v každom kalendárnom týždni.
 
-- *NS SR* ECLI ECLI:SK:NSSR:2015:9515100124.3, 2015-12-02
-  > „V ďalšom najvyšší súd postupom podľa § 77 ods. 1 písm. b/ Trestného zákona a § 455 Trestného poriadku doplnil chýbajúcu časť výroku o ochrannom dohľade."
-- *NS SR* sp. zn. 3To/11/2015, 2015-12-02
-  > „V ďalšom najvyšší súd postupom podľa § 77 ods. 1 písm. b/ Trestného zákona a § 455 Trestného poriadku doplnil chýbajúcu časť výroku o ochrannom dohľade."
-- *NS SR* ECLI ECLI:SK:NSSR:2020:5118010633.2, 2020-12-09
-  > „Podľa § 78 ods. 1 Trestného zákona č. 300/2005 Z. z. krajský súd uložil obvinenému ochranný dohľad vo výmere 3 roky a podľa § 77 ods. 1 písm. b) Trestného zákona č. 300/2005 Z. z. mu uložil aj povinnosť osobne sa hlásiť jedenkrát za tri mesiace u probačného a mediačného úradníka okresného súdu v mieste svojho pobytu po prepustení z výkonu trestu odňatia slobody."
-- *NS SR* ECLI ECLI:SK:NSSR:2020:2117000424.2, 2020-11-24
-  > „Podľa § 77 ods. 1 Trestného zákona je obvinený povinný po prepustení z výkonu trestu odňatia slobody: a) oznamovať potrebné údaje o spôsobe a zdrojoch svojej obživy a tie aj preukazovať, b) osobne sa hlásiť jedenkrát za dva kalendárne mesiace u probačného a mediačného úradníka Okresného súdu Trnava, a c) vopred oznamovať vzdialenie sa z miesta bydliska uvedeného v rozhodnutí súdu."
+*NS SR, rozsudok zo dňa 2. 12. 2015, [3To/11/2015](https://www.nsud.sk/ws/opendata.php?getDecision&id=160982), ECLI:SK:NSSR:2015:9515100124.3.*
+
+**Rozlíšenie povinností po prepustení.** Podľa odseku 1 mal odsúdený oznamovať a preukazovať spôsob a zdroje obživy, osobne sa hlásiť probačnému a mediačnému úradníkovi raz za dva kalendárne mesiace a vopred oznamovať vzdialenie sa z bydliska. Podľa odseku 2 súd osobitne pridal príkaz zamestnať sa alebo sa o zamestnanie preukázateľne uchádzať.
+
+*Okresný súd Trnava, rozsudok zo dňa 13. 3. 2018, [0T/244/2017](https://obcan.justice.sk/content/public/item/e379668d-3011-4d49-b0a1-5df17c6eff7e), ECLI:SK:OSTT:2018:2117000424.2.*
+
+**Kontrola a pomoc po prepustení.** Vo výroku o dvojročnom ochrannom dohľade súd odkázal na podmienky podľa ods. 1. Pri vysvetlení jeho výkonu po prepustení spojil kontrolu začlenenia odsúdeného do bežného života zo strany probačného a mediačného úradníka s poskytnutím primeranej pomoci.
+
+*Okresný súd Banská Bystrica, rozsudok zo dňa 19. 1. 2017, [1Tk/4/2016](https://obcan.justice.sk/content/public/item/bce632d7-8b09-407e-adc7-425ec8e888b4), ECLI:SK:OSBB:2017:6116011011.2.*
 
 ### § 78 — Doba trvania ochranného dohľadu
 
@@ -805,16 +1256,65 @@ Obsah ochranného dohľadu sa odlišuje podľa toho, či bol uložený podľa §
 
 Základná výmera ochranného dohľadu podľa § 76 je jeden až tri roky (odsek 1), s poistkou pri opätovnom ukladaní pred vykonaním predchádzajúceho dohľadu — súčet nového dohľadu a nevykonaného zvyšku predchádzajúceho nesmie presiahnuť päť rokov (odsek 2). Odsek 3 vyníma z tohto časového rámca ochranný dohľad ukladaný podľa § 76a (viazaný na ambulantné liečenie) — ten trvá, kým to vyžaduje jeho účel, teda bez pevnej hornej hranice, analogicky k ochrannému liečeniu samotnému, čo logicky zodpovedá jeho akcesorickej väzbe na priebeh liečby.
 
-**Citácia z odôvodnenia NS SR (dolovaná, nekurátorská):**
+**Dvojročný ochranný dohľad.** Po posúdení povinnosti uložiť ochranný dohľad sa Najvyšší súd osobitne zaoberal jeho trvaním. Dvojročný dohľad uložený prvostupňovým súdom považoval za primeraný účelu dohľadu najmä vzhľadom na spôsob spáchania skutku a jeho závažnosť.
 
-- *NS SR* ECLI ECLI:SK:NSSR:2021:1518010363.1, 2021-06-01
-  > „Podľa § 76 ods. 1, § 78 ods. 1 Trestného zákona, bol obvinenému uložený ochranný dohľad v trvaní 1 (jedného) roka."
-- *NS SR* ECLI ECLI:SK:NSSR:2021:9520100067.1, 2021-05-14
-  > „Zároveň bol obžalovanému podľa § 76 ods. 1 Trestného zákona v spojení s § 78 ods. 1 Trestného zákona uložený ochranný dohľad v trvaní 1 (jeden) rok."
-- *NS SR* ECLI ECLI:SK:NSSR:2021:8719010425.1, 2021-05-11
-  > „Zároveň mu podľa § 76 ods. 1 Trestného zákona s použitím § 78 ods. 1 Trestného zákona uložil ochranný dohľad na dva roky."
-- *NS SR* ECLI ECLI:SK:NSSR:2021:6118010357.1, 2021-04-30
-  > „Podľa § 76 ods. 1, § 78 ods. 1 Trestného zákona bol obvinenému uložený ochranný dohľad v trvaní 2 (dva) roky."
+*NS SR, uznesenie zo dňa 13. 5. 2020, [3To/5/2020](https://www.nsud.sk/ws/opendata.php?getDecision&id=126449), ECLI:SK:NSSR:2020:9519100067.3.*
+
+**Skrátenie ochranného dohľadu z dvoch rokov na jeden.** Najvyšší súd vychádzal z predpokladaného veku 65 rokov pri prepustení, očakávaného výsledku liečby závislosti od alkoholu a predpokladaného prevýchovného účinku trestu. Za týchto okolností považoval ročný dohľad za dostatočné preventívne opatrenie.
+
+*NS SR, rozsudok zo dňa 2. 12. 2015, [3To/11/2015](https://www.nsud.sk/ws/opendata.php?getDecision&id=160982), ECLI:SK:NSSR:2015:9515100124.3.*
+
+**Dĺžka dohľadu pri opakovaných krádežiach.** Okresný súd zvolil dvojročný ochranný dohľad. Primeranosť tejto doby odôvodnil trestnou minulosťou obžalovaného, ktorú v rozsudku rozobral najmä z hľadiska opakovania krádeží po výkone trestov.
+
+*Okresný súd Trnava, rozsudok zo dňa 13. 3. 2018, [0T/244/2017](https://obcan.justice.sk/content/public/item/e379668d-3011-4d49-b0a1-5df17c6eff7e), ECLI:SK:OSTT:2018:2117000424.2.*
+
+**Voľba dĺžky povinného dohľadu.** V rozpätí jedného až troch rokov súd určil dva roky. Pri voľbe konkrétnej výmery vychádzal z psychologického posudku o predpoklade úspešnej resocializácie a zo skutočnosti, že išlo o prvé odsúdenie.
+
+*Špecializovaný trestný súd, rozsudok zo dňa 7. 9. 2020, [4T/13/2020](https://obcan.justice.sk/content/public/item/89c7ef2e-e632-427f-b0b3-de3ff353de30), ECLI:SK:SSPK:2020:9520100086.4.*
+
+**Posúdenie dĺžky ochranného dohľadu.** Krajský súd považoval jeden rok za dostatočný u oboch obžalovaných. Hoci obžalovanej znížil trest odňatia slobody o rok, výmeru dohľadu v novom výroku zachoval.
+
+*Krajský súd v Bratislave, rozsudok zo dňa 27. 3. 2018, [3To/4/2018](https://obcan.justice.sk/content/public/item/eb6a8c1b-1a9c-4e9c-9328-ff527ae6b3f1), ECLI:SK:KSBA:2018:1616010510.2.*
+
+**Určenie dĺžky ochranného dohľadu.** Okresný súd spojil povahu skutku s hodnotením probačnej a mediačnej úradníčky. Osemnásť mesiacov považoval za dostatočný čas na dovŕšenie nápravy obžalovanej po výkone trestu.
+
+*Okresný súd Nitra, rozsudok zo dňa 18. 7. 2013, [5T/22/2013](https://obcan.justice.sk/content/public/item/87cd11a5-1b91-4656-a161-b10698cef5d6), ECLI:SK:OSNR:2013:4113010207.1.*
+
+**Vymedzenie trvania dohľadu.** Okresný súd vo výroku odlíšil právny základ uloženia dohľadu podľa § 76 ods. 1 od určenia jeho dĺžky podľa § 78 ods. 1. Dohľad určil na tri roky bez bližšieho vysvetlenia výberu tejto doby.
+
+*Okresný súd Nitra, rozsudok zo dňa 17. 7. 2018, [3Tk/1/2018](https://obcan.justice.sk/content/public/item/970727a2-03ba-4e83-a8da-08d4acb39b6f), ECLI:SK:OSNR:2018:4118010705.2.*
+
+**Trvanie dohľadu po zmene skutkovej vety.** Krajský súd vo vlastnom výroku podľa odseku 1 určil dohľad na jeden rok. Hoci zmenil opis skutku, pri dĺžke dohľadu sa zhodol s pôvodným rozhodnutím okresného súdu. Nález III. ÚS 37/2022 zrušil následné dovolacie uznesenie. Sťažnosť proti tomuto rozsudku Ústavný súd SR odmietol pre nedostatok právomoci (bod 28).
+
+*Krajský súd v Trnave, rozsudok zo dňa 2. 11. 2017, [5To/87/2017](https://obcan.justice.sk/content/public/item/ff285e87-30a3-45d8-b27b-37a8ff6893e5), ECLI:SK:KSTT:2017:2316010302.2.*
+
+**Trvanie dohľadu po sprísnení trestu.** Podľa rekapitulácie krajského súdu okresný súd uložil dvom obžalovaným ochranný dohľad na jeden rok. Pri zvýšení ich trestov odňatia slobody na sedem rokov krajský súd do dĺžky dohľadu nezasiahol.
+
+*Krajský súd v Košiciach, rozsudok zo dňa 27. 3. 2013, [4To/20/2013](https://obcan.justice.sk/content/public/item/219d75c3-3f4a-4342-adf8-7521e328d75d), ECLI:SK:KSKE:2013:7611010972.1.*
+
+**Trvanie dohľadu pri odsúdení za prechovávanie falzifikátov.** Okresný súd pri uložení povinného ochranného dohľadu podľa § 76 ods. 1 určil podľa odseku 1 jeho trvanie na jeden rok. V tom istom rozsudku uložil úhrnný trest odňatia slobody na osem rokov.
+
+*Okresný súd Bratislava I, rozsudok zo dňa 23. 1. 2018, [9T/46/2017](https://obcan.justice.sk/content/public/item/5bf6b927-f250-4f0a-a0cc-2083182af7ee), ECLI:SK:OSBA1:2018:1117010688.5.*
+
+**Rozdielna dĺžka povinného dohľadu.** Pri oboch nepodmienečných trestoch za pokus obzvlášť závažného zločinu súd pokladal uloženie ochranného dohľadu podľa § 76 ods. 1 za povinné. V rámci vtedajšieho rozpätia uložil pri jedenásťročnom treste dohľad na tri roky a pri mimoriadne zníženom päťročnom treste na jeden rok.
+
+*Špecializovaný trestný súd, rozsudok zo dňa 17. 2. 2015, [2T/23/2012](https://obcan.justice.sk/content/public/item/b2bbc902-45d9-4683-9e07-3ab46d83bdda), ECLI:SK:SSPK:2015:9512100097.2.*
+
+**Dĺžka dohľadu u spolupáchateľov.** V schválenej dohode súd podľa odseku 1 určil prvému odsúdenému ochranný dohľad na tri roky a druhému na jeden rok. Rozdielne trvanie dohľadu zachytávajú samostatné výroky. Súd bližšie nevysvetlil kritériá voľby jednotlivých výmer.
+
+*Okresný súd Košice I, rozsudok zo dňa 14. 9. 2016, [10T/52/2016](https://obcan.justice.sk/content/public/item/e0327114-5787-4178-9d0e-a57683531f92), ECLI:SK:OSKE1:2016:7116011368.2.*
+
+**Námietka použitia neskoršieho zákona pri ochrannom dohľade.** Sťažovateľ namietal, že krajský súd mu uložil trojročný ochranný dohľad podľa právnej úpravy, ktorá v čase skutku nebola účinná. Ústavný súd v bodoch 41 až 50 poukázal na možnosť dovolania vrátane námietky nesplnenia zákonných podmienok ochranného opatrenia. V čase posúdenia sťažnosti tento prostriedok nebol využitý. Odmietnutím sťažnosti súd nerozhodol o prípustnosti použitia neskoršieho zákona.
+
+*Ústavný súd SR, uznesenie zo dňa 21. 5. 2019, [I. ÚS 210/2019](https://www.ustavnysud.sk/docDownload/71a1f83a-3b18-4847-bb6f-e75d33449d87).*
+
+**Výmera ochranného dohľadu.** V rozpätí jedného až troch rokov súd zvolil dolnú hranicu. Zohľadnil návrh prokurátora na jeden rok a vysvetlil, že nezistil skutočnosti odôvodňujúce dlhšie trvanie dohľadu.
+
+*Špecializovaný trestný súd, rozsudok zo dňa 6. 11. 2020, [3T/10/2020](https://obcan.justice.sk/content/public/item/5b264d14-b4da-44b1-8e05-3530a224bcb6), ECLI:SK:SSPK:2020:9520100067.15.*
+
+**Dôvody najdlhšieho dohľadu.** Po posúdení povinnosti uložiť ochranný dohľad podľa § 76 ods. 1 ŠTS odôvodnil voľbu troch rokov počtom a závažnosťou činov i následkom krádeže. Sledoval ochranu pred ďalšou trestnou činnosťou a posilnenie účinku trestu odňatia slobody.
+
+*Špecializovaný trestný súd, rozsudok zo dňa 27. 11. 2020, [3T/20/2016](https://obcan.justice.sk/content/public/item/97f172ae-3cf7-495c-a1a6-a16a39a646dc), ECLI:SK:SSPK:2020:9516100121.22.*
 
 ### § 79 — Zánik ochranného dohľadu (podľa § 76)
 
@@ -829,17 +1329,6 @@ Základná výmera ochranného dohľadu podľa § 76 je jeden až tri roky (odse
 **Výklad:**
 
 Ustanovenie upravuje dva samostatné dôvody zániku ochranného dohľadu uloženého podľa § 76: uplynutím doby, na ktorú bol uložený (písm. a), alebo skorším zánikom pri súbehu s podmienečným prepustením — ak súd vysloví osvedčenie sa podmienečne prepusteného, ochranný dohľad zaniká už právoplatnosťou tohto rozhodnutia, bez ohľadu na to, či pôvodne určená doba dohľadu ešte neuplynula (písm. b).
-
-**Citácia z odôvodnenia NS SR (dolovaná, nekurátorská):**
-
-- *NS SR* ECLI ECLI:SK:NSSR:2021:1518010363.1, 2021-06-01
-  > „Podľa § 76 ods. 1, § 78 ods. 1 Trestného zákona, bol obvinenému uložený ochranný dohľad v trvaní 1 (jedného) roka."
-- *NS SR* ECLI ECLI:SK:NSSR:2021:9520100067.1, 2021-05-14
-  > „Zároveň bol obžalovanému podľa § 76 ods. 1 Trestného zákona v spojení s § 78 ods. 1 Trestného zákona uložený ochranný dohľad v trvaní 1 (jeden) rok."
-- *NS SR* ECLI ECLI:SK:NSSR:2021:8719010425.1, 2021-05-11
-  > „Zároveň mu podľa § 76 ods. 1 Trestného zákona s použitím § 78 ods. 1 Trestného zákona uložil ochranný dohľad na dva roky."
-- *NS SR* ECLI ECLI:SK:NSSR:2021:6118010357.1, 2021-04-30
-  > „Podľa § 76 ods. 1, § 78 ods. 1 Trestného zákona bol obvinenému uložený ochranný dohľad v trvaní 2 (dva) roky."
 
 ### § 80 — Upustenie od výkonu zvyšku ochranného dohľadu
 
@@ -915,16 +1404,37 @@ Detencia je najprísnejším ochranným opatrením, spočívajúcim v umiestnen�
 
 Zhabanie veci je ochranné opatrenie, ktoré dopĺňa trest prepadnutia veci (§ 60) tam, kde tento trest nemožno uložiť — typicky preto, že vec nepatrí páchateľovi alebo páchateľa nemožno (z rôznych dôvodov) odsúdiť. Odsek 1 vymenúva sedem samostatných dôvodov uloženia: vec patrí osobe, ktorú nemožno stíhať alebo odsúdiť (písm. a); vec patrí páchateľovi, u ktorého trestné stíhanie neviedlo k odsúdeniu (upustenie od potrestania, zastavenie, podmienečné zastavenie, schválenie zmieru — písm. b); vec nepatrí páchateľovi, ale je výnosom z trestnej činnosti (písm. c) alebo bola určená či použitá na spáchanie činu (písm. d); ide o neoznačený tovar porušujúci daňové predpisy (písm. e); vec by mohla byť zdrojom financovania terorizmu (písm. f); alebo si to vyžaduje bezpečnosť ľudí, majetku či iný verejný záujem (písm. g) — táto posledná kategória funguje ako všeobecný bezpečnostný korektív. Vlastníctvo prechádza na štát s výhradou medzinárodnej zmluvy (odsek 2). Odsek 3 vylučuje uloženie zhabania, ak by tým bola znemožnená náhrada škody poškodenému, alebo je hodnota veci v zjavnom nepomere k závažnosti prečinu — zrkadlí tak výnimky z prepadnutia veci podľa § 60 ods. 6. Odsek 4 rieši nedosiahnuteľnosť alebo zmiešanie veci rovnako ako § 60 ods. 2 — zhabaním hodnotového ekvivalentu.
 
-**Citácia z odôvodnenia NS SR (dolovaná, nekurátorská):**
+**Zhabanie veci pri hodnotení majetkových následkov rozhodnutia.** Súd prvého stupňa uložil aj ochranné opatrenie podľa § 83 ods. 1 písm. g). Pri preskúmaní primeranosti trestov Najvyšší súd poukázal na to, že súd prvého stupňa sa snažil odčerpať neoprávnený majetkový prospech tak trestami prepadnutia veci, ako aj ochrannými opatreniami zhabania vecí. Odvolanie prokurátorky zamietol.
 
-- *NS SR* ECLI ECLI:SK:NSSR:2018:9515100213.1, 2018-12-17
-  > „Je zrejmé, že uvedené formálne pochybenie konajúcich súdov, spočívajúce v uložení zhabania veci podľa § 83 ods. 1 písm. b) Trestného zákona namiesto podľa písm. g) citovaného ustanovenia, nemalo samo osebe vplyv na zákonnosť aplikácie inštitútu ochranného opatrenia vo forme zhabania predmetnej veci, a preto z neho dovolací súd nevyvodil vo vzťahu k napadnutým rozhodnutiam súdu prvého a druhého stupňa dôsledok vo forme ich zrušenia."
-- *NS SR* ECLI ECLI:SK:NSSR:2021:9519100182.1, 2021-05-19
-  > „Súd nevykonal dokazovanie o návrhu prokurátora na zhabanie veci podľa § 83 ods. 1 písm. g) Trestného zákona, preto rozhodnutie o ochrannom opatrení podľa § 289 ods. 2, ods. 3 Trestného poriadku vyhradil verejnému zasadnutiu."
-- *NS SR* ECLI ECLI:SK:NSSR:2021:9520100090.1, 2021-04-27
-  > „Podľa § 83 ods. 1 písm. g) Trestného zákona obžalovanému uložil ochranné opatrenie, zhabanie veci, ktoré sa vzťahuje na zaistený skladací nôž s čiernym obalom."
-- *NS SR* ECLI ECLI:SK:NSSR:2021:9519100278.1, 2021-03-24
-  > „Súd prvého stupňa zároveň podľa § 83 odsek 1 písmeno g) s poukazom na § 2 ods. 3 Trestného zákona č. 300/2005 Z. z. uložil ochranné opatrenie - zhabanie veci a to: - peňažnej sumy vo výške 20.018.455,98 Sk (664.491,-€) s príslušenstvom, uložených na účte S. D."
+*NS SR, uznesenie zo dňa 24. 3. 2021, [1To/2/2020](https://www.nsud.sk/ws/opendata.php?getDecision&id=124386), ECLI:SK:NSSR:2021:9519100278.1.*
+
+**Zhabanie peňazí prijatých ako úplatok.** Najvyšší súd považoval za potrebné odňať príjemkyni úplatku sumu 200 eur. Keďže peniaze sa podľa súdu nestali jej vlastníctvom, vylúčil prepadnutie veci podľa § 60. V tejto veci označil za jedinú možnosť odčerpania úplatku zhabanie veci a rozhodol podľa § 83 ods. 1 písm. g).
+
+*NS SR, rozsudok zo dňa 17. 5. 2017, [6To/7/2016](https://www.nsud.sk/ws/opendata.php?getDecision&id=146554), ECLI:SK:NSSR:2017:9515100022.1.*
+
+**Zhabanie trička ako samostatný výrok.** Najvyšší súd nezistil pochybenie pri zhabaní trička použitého pri prejave sympatie podľa § 422 ods. 1. Výrok o ochrannom opatrení podľa § 83 ods. 1 písm. g) zostal pri zmene trestu nedotknutý. Vlastníkom trička sa podľa odseku 2 stal štát.
+
+*NS SR, rozsudok zo dňa 17. 6. 2020, [3To/6/2019](https://www.nsud.sk/ws/opendata.php?getDecision&id=125968), ECLI:SK:NSSR:2020:9519100045.1.*
+
+**Pôžička ako podklad záveru o vlastníctve.** Špecializovaný trestný súd odlíšil pôžičku peňazí od výpožičky. Z povinnosti vrátiť veci rovnakého druhu vyvodil nadobudnutie vlastníctva k odovzdanej hotovosti a po zastavení stíhania použil odsek 1 písm. b). Dovolací súd neskôr označil zistenie vlastníctva za nedostatočné pre chýbajúce posúdenie platnosti pôžičky.
+
+*Špecializovaný trestný súd, uznesenie zo dňa 10. 12. 2015, [2Nt/3/2015](https://obcan.justice.sk/content/public/item/8c38a230-e8f0-4ed2-9dbf-f0775a4fadec), ECLI:SK:SSPK:2015:9515100213.2.*
+
+**Vlastníctvo a verejný záujem ako odlišné základy zhabania.** Najvyšší súd vytkol nižším súdom, že pri písmene b) neposúdili platnosť pôžičky ako predbežnú otázku, hoci na absolútnu neplatnosť mali prihliadať aj bez návrhu. Platnosť zmluvy sám definitívne nevyriešil. V tejto veci však považoval za daný verejný záujem podľa vtedajšieho písmena g), pri ktorom sa vlastníctvo páchateľa nevyžadovalo. Použitie nesprávneho písmena preto neviedlo k zrušeniu rozhodnutí.
+
+*NS SR, uznesenie zo dňa 17. 12. 2018, [2TdoV/8/2016](https://www.nsud.sk/ws/opendata.php?getDecision&id=133182), ECLI:SK:NSSR:2018:9515100213.1.*
+
+**Nôž a puzdro.** Popri treste súd na návrh prokurátora uložil podľa ods. 1 písm. g) zhabanie loveckého noža s pätnásťcentimetrovou čepeľou aj koženého puzdra. Vysvetlenie sa obmedzilo na súvislosť s činom. Osobitne nerozviedol, prečo si zhabanie oboch vecí vyžadovala bezpečnosť alebo obdobný verejný záujem.
+
+*Špecializovaný trestný súd, rozsudok zo dňa 17. 7. 2020, [5T/7/2019](https://obcan.justice.sk/content/public/item/74b85c58-fd76-463b-8265-10263375a574), ECLI:SK:SSPK:2020:9519100167.3.*
+
+**Zhabanie a dôkaz o použití veci.** Okresný súd vyslovil zhabanie zaisteného kuchynského noža a prechod vlastníctva na štát. Na tomto noži znalci nezistili použiteľné biologické ani daktyloskopické stopy. Výrok o zhabaní sám osebe nepreukazuje totožnosť zaistenej veci s nástrojom útoku. Súd bližšie nevysvetlil splnenie podmienky vtedajšieho odseku 1 písm. a).
+
+*Okresný súd Košice I, rozsudok zo dňa 30. 7. 2013, [1T/27/2013](https://obcan.justice.sk/content/public/item/5a8ca29e-0439-4fcd-8d87-529b6be3b8d5), ECLI:SK:OSKE1:2013:7113010504.2.*
+
+**Telefón použitý na oznámenie bomby.** Okresný súd rozhodol podľa ods. 1 písm. e) o zhabaní konkrétneho mobilného telefónu. V odôvodnení uviedol, že slúžil na spáchanie trestného činu a patril inej osobe. Ide o stručné skutkové odôvodnenie výroku, z ktorého nemožno vyvodiť všeobecné pravidlo o zhabaní každého požičaného telefónu.
+
+*Okresný súd Nové Mesto nad Váhom, rozsudok zo dňa 30. 1. 2018, [1T/175/2017](https://obcan.justice.sk/content/public/item/d68a08bc-cf9b-4c4a-80ca-59e2cfcaf0b6), ECLI:SK:OSNM:2018:3517010408.7.*
 
 ### § 83a — Zhabanie časti majetku
 
